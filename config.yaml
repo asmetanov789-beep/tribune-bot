@@ -1,0 +1,226 @@
+# Усе, що можна змінювати, знаходиться тут.
+# Токени й ключі сюди НЕ вписуй: репозиторій публічний. Вони зберігаються в GitHub Secrets.
+timezone: Europe/Kyiv
+
+models:
+  select: claude-haiku-5-5    # швидка перевірка заголовків і фото
+  write: claude-sonnet-5-6    # пише пости
+
+# Що означають налаштування каналу:
+#   enabled: false         вимкнути канал
+#   posts.min              стільки постів виходить навіть у тихий день
+#   posts.max              більше виходить, лише якщо новини справді важливі
+#   posts.surge            межа для дня, коли багато термінових подій
+#   hours                  коли виходять звичайні пости (термінові виходять цілодобово)
+#   gap_minutes            пауза між звичайними постами
+#   breaking: true         термінові новини публікуються одразу, без черги й паузи
+#   trust                  official = офіційне, media = видання, osint = позначати «попередньо»
+
+channels:
+
+  # ==================== ФРОНТ ====================
+  - id: front
+    enabled: true
+    name: "Front Tribune | Фронт України"
+    chat: "@front_tribune"
+    posts: {min: 4, max: 12, surge: 15}
+    hours: ["07:30", "23:00"]
+    gap_minutes: 45
+    breaking: true
+    max_age_hours: 8
+    topic: >-
+      війна росії проти України: просування сторін і зміни лінії фронту, бої за напрямками,
+      зведення Генштабу, удари по військових цілях у росії та на окупованих територіях, масовані
+      обстріли, заяви командирів, робота підрозділів, зброя, дрони, військова допомога.
+      Не беремо: політику, відставки, економіку, події інших країн без зв'язку з нашим фронтом,
+      поточні сповіщення про тривогу, рух окремих дронів чи ракет, збори коштів, рекламу бригад
+    urgent: >-
+      значне просування чи звільнення населеного пункту, масований обстріл, успішний удар
+      по великому об'єкту в росії, зміна військового командування, перемир'я чи нова фаза війни
+    length: "1-3 короткі абзаци, разом 120-550 символів."
+    style: |
+      Стиль: одразу до суті, без вступів, сухо й конкретно: місце, відстань, тип зброї, підрозділ, хто заявив.
+      Про наших захисників з повагою, про окупантів жорстко, інколи з сарказмом, але без мату й образ за національністю.
+      «росія», «путін», «москва» пиши з малої літери. Без паніки, зради й пафосу.
+      Про просування завжди вказуй напрямок, хто просунувся і за чиїми даними.
+      Заборонено: розташування, маршрути, чисельність і плани українських військ, робота ППО,
+      точні адреси та наслідки влучань в Україні, яких немає в офіційних повідомленнях.
+      Втрати ворога за даними Генштабу подавай як дані Генштабу.
+    lesson:                     # навчальний пост раз на день
+      time: "12:00"
+      bases:
+        - {name: "TCCC Україна", sitemap: "https://tccc.org.ua/sitemap.xml", match: "https://tccc.org.ua/guide/"}
+        - {name: "Сили ТрО: тактика", page: "https://sprotyvg7.com.ua/lessons/tacktical_lesson", match: "https://sprotyvg7.com.ua/lesson/"}
+        - {name: "Сили ТрО: такмед", page: "https://sprotyvg7.com.ua/lessons/taktichna-medicina", match: "https://sprotyvg7.com.ua/lesson/"}
+        - {name: "Сили ТрО: топографія", page: "https://sprotyvg7.com.ua/lessons/army-topo", match: "https://sprotyvg7.com.ua/lesson/"}
+        - {name: "Сили ТрО: розвідка й дрони", page: "https://sprotyvg7.com.ua/lessons/intelligence-training", match: "https://sprotyvg7.com.ua/lesson/"}
+    sources:
+      - {name: "Генштаб ЗСУ", tg: GeneralStaffZSU, trust: official}
+      - {name: "Повітряні сили", tg: kpszsu, trust: official, limit: 8}
+      - {name: "Міноборони", tg: ministry_of_defense_ua, trust: official}
+      - {name: "Сухопутні війська", tg: landforcesofukraine, trust: official}
+      - {name: "Сирський", tg: osirskiy, trust: official}
+      - {name: "ГУР", tg: DIUkraine, trust: official}
+      - {name: "СБУ", tg: SBUkr, trust: official}
+      - {name: "Сили безпілотних систем", tg: usf_army, trust: official}
+      - {name: "Третій армійський корпус", tg: ab3army, trust: official}
+      - {name: "Мадяр", tg: robert_magyar, trust: official}
+      - {name: "DeepState", tg: DeepStateUA, trust: osint}
+      - {name: "Exilenova+", tg: exilenova_plus, trust: osint}
+      - {name: "АрміяInform", rss: "https://armyinform.com.ua/feed/", trust: official}
+      - {name: "Мілітарний", rss: "https://militarnyi.com/uk/feed/"}
+      - {name: "Цензор", rss: "https://censor.net/includes/news_uk.xml"}
+      - {name: "Українська правда", rss: "https://www.pravda.com.ua/rss/view_news/"}
+      - {name: "Радіо Свобода", rss: "https://www.radiosvoboda.org/api/zrqiteuuir"}
+
+  # ==================== НОВИНИ УКРАЇНИ ====================
+  - id: ukraine
+    enabled: true
+    name: "Ukraine Tribune | Новини України"
+    chat: "@ukraine_tribune"
+    posts: {min: 6, max: 10, surge: 15}
+    hours: ["07:00", "23:00"]
+    gap_minutes: 60
+    breaking: true
+    max_age_hours: 8
+    topic: >-
+      головні загальні новини України та важливі події світу: рішення влади, закони, кадрові зміни,
+      мобілізація, соціальні виплати, енергетика, ціни на пальне й нафту, надзвичайні події, міжнародна
+      політика, дипломатія, великі конфлікти на кшталт США та Куби, технології, що впливають на людей.
+      Не беремо: щоденні бойові зведення та просування на фронті (для них є окремий канал), шоу-бізнес,
+      спорт без загальнонаціонального значення, гороскопи, поради, кримінальні дрібниці
+    urgent: >-
+      початок війни чи удар однієї держави по іншій, масований обстріл України, гучна відставка чи
+      призначення в уряді, велика катастрофа, смерть світового лідера, різка зміна цін на пальне,
+      рішення, що одразу змінює життя мільйонів українців
+    length: "1-3 короткі абзаци, разом 150-600 символів."
+    style: |
+      Стиль: стисло й конкретно, жива розмовна українська без канцеляриту, паніки та клікбейту.
+      Поясни, що це означає для людей, лише якщо це прямо випливає з матеріалів.
+      «росія», «путін» пиши з малої літери. Не розкривай точні адреси та наслідки влучань,
+      яких немає в офіційних повідомленнях.
+    sources:
+      - {name: "Українська правда", rss: "https://www.pravda.com.ua/rss/view_news/"}
+      - {name: "Суспільне", rss: "https://suspilne.media/rss/all.rss"}
+      - {name: "Укрінформ", rss: "https://www.ukrinform.ua/rss/block-lastnews"}
+      - {name: "РБК-Україна", rss: "https://www.rbc.ua/static/rss/all.ukr.rss.xml"}
+      - {name: "NV", rss: "https://nv.ua/ukr/rss/all.xml"}
+      - {name: "BBC Україна", rss: "https://feeds.bbci.co.uk/ukrainian/rss.xml"}
+      - {name: "Радіо Свобода", rss: "https://www.radiosvoboda.org/api/zrqiteuuir"}
+      - {name: "Європейська правда", rss: "https://www.eurointegration.com.ua/rss/view_news/"}
+      - {name: "ТСН", rss: "https://tsn.ua/rss/full.rss", limit: 30}
+      - {name: "Інтерфакс-Україна", rss: "https://ua.interfax.com.ua/news/last.rss"}
+      - {name: "Суспільне TG", tg: suspilnenews}
+      - {name: "Українська правда TG", tg: ukrpravda_news}
+      - {name: "Президент України", tg: V_Zelenskiy_official, trust: official}
+      - {name: "ДСНС", tg: dsns_telegram, trust: official}
+      - {name: "Верховна Рада", tg: verkhovnaradaukrainy, trust: official}
+
+  # ==================== ФІНАНСИ ====================
+  - id: finance
+    enabled: true
+    name: "Finance Tribune | Фінанси України"
+    chat: "@finance_tribune"
+    posts: {min: 5, max: 8, surge: 8}
+    hours: ["08:00", "22:00"]
+    gap_minutes: 75
+    max_age_hours: 12
+    topic: >-
+      гроші, ринки й економіка України та світу: біткоїн і крипта, акції та біржі, нафта, золото, курс
+      валют, НБУ, банки, ціни на пальне й продукти, податки, зарплати, великі компанії, рейтинги,
+      а також корисні можливості для українців: гранти, державні програми, виплати, пільгові кредити.
+      Не беремо: політику без грошового наслідку, рекламу банків, обмінників, казино та криптопроєктів
+    urgent: "обвал чи стрибок великого ринку, банкрутство великого банку, різка зміна курсу гривні"
+    length: >-
+      Звичайна новина: 1-3 короткі абзаци до 500 символів. Різкий рух ринку: 1-2 речення.
+      Звіт компанії, інфляція чи рішення центробанку: 3-5 пунктів, кожен окремим елементом
+      і починається з «• », та абзац «Що це означає», до 750 символів.
+    style: |
+      Стиль: цифра вперед, жива українська, місцями легка іронія. Складні терміни пояснюй двома словами.
+      Пояснюй, як подія впливає на ціни, курс і заощадження, лише якщо це випливає з матеріалів.
+      Ніколи не радь, що купувати, продавати чи тримати в портфелі. Не обіцяй заробітку.
+    sources:
+      - {name: "Економічна правда", rss: "https://www.epravda.com.ua/rss/view_news/"}
+      - {name: "NV Бізнес", rss: "https://nv.ua/ukr/rss/2292.xml"}
+      - {name: "РБК-Україна: економіка", rss: "https://www.rbc.ua/static/rss/ukrnet.economic.ukr.rss.xml"}
+      - {name: "LIGA.net", rss: "https://biz.liga.net/ua/all/rss.xml"}
+      - {name: "Інтерфакс-Україна", rss: "https://ua.interfax.com.ua/news/last.rss"}
+      - {name: "AIN", rss: "https://ain.ua/feed/"}
+      - {name: "Мінфін", tg: minfin_com_ua}
+      - {name: "Cointelegraph", rss: "https://cointelegraph.com/rss"}
+      - {name: "CNBC", rss: "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114"}
+      - {name: "CNBC Finance", rss: "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"}
+      - {name: "MarketWatch", rss: "https://feeds.content.dowjones.io/public/rss/mw_topstories"}
+      - {name: "OilPrice", rss: "https://oilprice.com/rss/main"}
+      - {name: "ФРС США", rss: "https://www.federalreserve.gov/feeds/press_all.xml", trust: official}
+      - {name: "ЄЦБ", rss: "https://www.ecb.europa.eu/rss/press.html", trust: official}
+
+  # ==================== ІГРИ ====================
+  - id: games
+    enabled: true
+    name: "Game Tribune | Ігрові новини"
+    chat: "@gametribune"
+    posts: {min: 6, max: 10, surge: 10}
+    hours: ["09:00", "22:30"]
+    gap_minutes: 60
+    max_age_hours: 20
+    steam_media: true           # брати трейлери та скріншоти зі Steam
+    deals_per_day: 2            # не більше стільки постів про знижки
+    topic: >-
+      ігри на ПК, консолях і телефонах для української аудиторії: анонси, релізи, трейлери, оцінки
+      критиків, продажі, новини студій, системні вимоги, великі оновлення, екранізації ігор, знижки
+      Steam, безкоштовні роздачі, відеокарти й монітори, моди та курйози. Перевага новинам про
+      українську локалізацію й українських розробників.
+      Не беремо: гайди з проходження, підказки до Wordle, кіберспортивні дрібниці, партнерські
+      добірки товарів, загальні статті-думки
+    urgent: "анонс або дата виходу гри, на яку чекають мільйони; закриття великої студії"
+    length: >-
+      2-3 короткі абзаци, разом 200-600 символів. Для системних вимог і знижок можна пункти,
+      кожен окремим елементом і починається з «• ».
+    style: |
+      Стиль: живо, з гумором, як геймер для геймерів. Заголовок може бути дотепним, але зрозумілим.
+      Наприкінці інколи одна іронічна фраза. Без сексуальних жартів.
+      Чутки та інсайди позначай словом «чутки» в заголовку. Дату виходу й платформи вказуй, якщо вони є.
+      Ціни в гривнях бери лише з матеріалів, сам валюту не перераховуй.
+      Для знижки обов'язково: ціна зараз, звичайна ціна, до якої дати, чи є українська мова.
+    digest:                     # добірка ігор одного жанру
+      weekdays: [3, 6]          # 1 = понеділок, 7 = неділя
+      time: "18:00"
+      genres:                   # іде по колу, щоразу наступний жанр
+        - {name: "рольові ігри", tag: 122}
+        - {name: "горори", tag: 1667}
+        - {name: "стратегії", tag: 9}
+        - {name: "кооператив для друзів", tag: 1685}
+        - {name: "виживання", tag: 1662}
+        - {name: "сюжетні ігри", tag: 1742}
+        - {name: "шутери", tag: 1774}
+        - {name: "затишні ігри", tag: 97376}
+        - {name: "souls-like", tag: 29482}
+        - {name: "детективи", tag: 5613}
+        - {name: "роґаліки", tag: 1716}
+        - {name: "містобудування", tag: 4328}
+        - {name: "стелс", tag: 1687}
+        - {name: "перегони", tag: 699}
+        - {name: "відкритий світ", tag: 1695}
+        - {name: "метроїдванії", tag: 1628}
+        - {name: "покрокові стратегії", tag: 1741}
+        - {name: "головоломки", tag: 1664}
+        - {name: "платформери", tag: 1625}
+        - {name: "файтинги", tag: 1743}
+        - {name: "симулятори", tag: 599}
+        - {name: "слешери", tag: 1646}
+    sources:
+      - {name: "PlayUA", rss: "https://playua.net/feed/"}
+      - {name: "ITC Ігри", rss: "https://itc.ua/ua/igri/feed/"}
+      - {name: "GamesRadar", rss: "https://www.gamesradar.com/rss", match: "gamesradar.com/games/"}
+      - {name: "GameDev DOU", rss: "https://gamedev.dou.ua/feed/"}
+      - {name: "IGN", rss: "https://feeds.feedburner.com/ign/news"}
+      - {name: "Eurogamer", rss: "https://www.eurogamer.net/feed/news"}
+      - {name: "PC Gamer", rss: "https://www.pcgamer.com/rss/"}
+      - {name: "VGC", rss: "https://www.videogameschronicle.com/feed/"}
+      - {name: "Gematsu", rss: "https://www.gematsu.com/feed"}
+      - {name: "Rock Paper Shotgun", rss: "https://www.rockpapershotgun.com/feed/news"}
+      - {name: "Pocket Gamer", rss: "https://www.pocketgamer.com/rss/"}
+      - {name: "PlayStation", rss: "https://blog.playstation.com/feed/", trust: official}
+      - {name: "Xbox", rss: "https://news.xbox.com/en-us/feed/", trust: official}
+      - {name: "Знижки Steam", steam: specials, min_discount: 50}

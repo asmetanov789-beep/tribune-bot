@@ -1,0 +1,548 @@
+"""Бот мережі Tribune: новини, фронт, фінанси, ігри.
+
+  python bot.py --check               які джерела працюють (ключі не потрібні)
+  python bot.py --preview             підготувати по одному посту в папку out/, нічого не публікуючи
+  python bot.py --now                 опублікувати по одному посту зараз
+  python bot.py                       звичайний запуск за розкладом
+  --channel front                     лише один канал
+"""
+import argparse
+import html
+import json
+import os
+import re
+import shutil
+import sys
+import tempfile
+import time
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+import requests
+import yaml
+
+import ai as editor
+import media
+import sources
+
+BASE = Path(__file__).resolve().parent
+STATE_FILE = BASE / "state.json"
+OUT_DIR = BASE / "out"
+URGENT, GOOD, FINE = 9, 8, 6     # пороги оцінки: терміново / понад норму / звичайний пост
+TIME_BUDGET = 15 * 60            # після цього нові пости не починаємо, щоб встигнути зберегти стан
+
+
+# ---------- стан ----------
+
+def load_state():
+    state = json.loads(STATE_FILE.read_text(encoding="utf-8")) if STATE_FILE.exists() else {}
+    if state.get("version") != 3:
+        state = {"version": 3, "channels": {}, "published": []}
+    return state
+
+
+def save_state(state):
+    tmp = STATE_FILE.with_suffix(".tmp")
+    tmp.write_text(json.dumps(state, ensure_ascii=False, indent=1), encoding="utf-8")
+    tmp.replace(STATE_FILE)
+
+
+def channel_state(state, channel, local, now):
+    st = state["channels"].setdefault(channel["id"], {})
+    for key, empty in (("scores", {}), ("media", []), ("lessons", []), ("games", [])):
+        st.setdefault(key, empty)
+    if st.get("day") != local.date().isoformat():
+        st.update(day=local.date().isoformat(), count=0, deals=0)
+    old = (now - timedelta(hours=40)).timestamp()
+    month = (now - timedelta(days=30)).timestamp()  # знижки тривають довго, їх пам'ятаємо довше
+    st["scores"] = {k: v for k, v in st["scores"].items()
+                    if v[1] > (month if k.startswith("steam-deal:") else old)}
+    return st
+
+
+# ---------- розклад ----------
+
+def minutes(clock):
+    h, m = clock.split(":")
+    return int(h) * 60 + int(m)
+
+
+def plan(channel, st, local, now):
+    """Повертає мінімальну оцінку новини, з якою зараз можна публікувати, або None."""
+    posts, count = channel["posts"], st["count"]
+    urgent = URGENT if channel.get("breaking") and count < posts["surge"] else None
+    start, end = (minutes(c) for c in channel["hours"])
+    clock = local.hour * 60 + local.minute
+    if not start <= clock < end or count >= posts["max"]:
+        return urgent
+    if now.timestamp() - st.get("last", 0) < channel["gap_minutes"] * 60:
+        return urgent
+    step = (end - start) / posts["min"]
+    due = min(posts["min"], int((clock - start) // step) + 1)
+    return FINE if count < due else GOOD
+
+
+# ---------- текст поста ----------
+
+def rich(text):
+    text = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", html.escape(text.strip(), quote=False))
+    return text.replace("**", "")
+
+
+def visible(markup):
+    """Довжина так, як її рахує Telegram: без тегів, в одиницях UTF-16."""
+    return len(html.unescape(re.sub(r"<[^>]+>", "", markup)).encode("utf-16-le")) // 2
+
+
+def shorten(text, room):
+    if len(text) <= room:
+        return text
+    cut = text[:room]
+    end = max(cut.rfind(". "), cut.rfind("! "), cut.rfind("? "))
+    return cut[:end + 1] if end > 0 else cut.rsplit(" ", 1)[0] + "…"
+
+
+def footer(channel):
+    return f'<a href="https://t.me/{channel["chat"].lstrip("@")}">{html.escape(channel["name"])}</a>'
+
+
+def caption(channel, post, link=None, limit=1000):
+    head = (f"{html.escape(post['emoji'].strip()[:8])} "
+            f"<b>{html.escape(shorten(post['headline'].replace('**', '').rstrip('.'), 170), quote=False)}</b>").strip()
+    paras = [rich(p) for p in post["paragraphs"] if p.strip()]
+    quote = f"<blockquote>{html.escape(post['quote'].strip(' «»\"'), quote=False)}</blockquote>" \
+        if post.get("quote", "").strip() else ""
+    while True:
+        body = ""
+        for p in paras:  # пункти списку йдуть щільно, абзаци через порожній рядок
+            tight = p.startswith("• ") and body.rsplit("\n", 1)[-1].startswith("• ")
+            body += ("\n" if tight else "\n\n" if body else "") + p
+        text = "\n\n".join(x for x in (head, body, quote, link, footer(channel)) if x)
+        if visible(text) <= limit:
+            return text
+        if quote:
+            quote = ""
+        elif len(paras) > 1:
+            paras.pop()
+        else:
+            paras = [rich(shorten(re.sub(r"<[^>]+>", "", html.unescape(paras[0])), 500))]
+            limit = 10 ** 6
+
+
+# ---------- Telegram ----------
+
+class TelegramError(RuntimeError):
+    pass
+
+
+def telegram(method, data, files=None):
+    token = os.environ["TELEGRAM_BOT_TOKEN"]
+    for _ in range(3):
+        opened = {k: open(p, "rb") for k, p in (files or {}).items()}
+        try:
+            r = requests.post(f"https://api.telegram.org/bot{token}/{method}", data=data,
+                              files=opened, timeout=(15, 180))
+        except requests.ReadTimeout:
+            # файл уже передано, пост найімовірніше вийшов: повтор дав би дубль
+            print("  ! Telegram довго не відповідає, вважаю пост опублікованим")
+            return
+        except requests.RequestException as e:
+            # у тексті помилки requests є адреса з токеном, тому в журнал іде лише тип
+            raise RuntimeError(f"немає зв'язку з Telegram ({type(e).__name__})") from None
+        finally:
+            for f in opened.values():
+                f.close()
+        answer = r.json()
+        if answer.get("ok"):
+            return
+        wait = answer.get("parameters", {}).get("retry_after")
+        if not wait:
+            break
+        time.sleep(min(wait, 60) + 1)
+    raise TelegramError(f"Telegram: {answer.get('description')}")
+
+
+def describe(f, key):
+    d = {"type": f["type"], "media": f"attach://{key}"}
+    if f["type"] == "video":
+        d.update(width=f["w"], height=f["h"], duration=int(f["seconds"]), supports_streaming=True)
+    return d
+
+
+def send(chat, text, files):
+    base = {"chat_id": chat, "parse_mode": "HTML"}
+    if not files:
+        return telegram("sendMessage", {**base, "text": text,
+                                        "link_preview_options": '{"is_disabled": true}'})
+    if len(files) == 1:
+        f = files[0]
+        data = {**base, "caption": text}
+        if f["type"] == "video":
+            data.update(width=f["w"], height=f["h"], duration=int(f["seconds"]), supports_streaming="true")
+        method = "sendVideo" if f["type"] == "video" else "sendPhoto"
+        return telegram(method, data, {f["type"]: f["path"]})
+    album = [describe(f, f"file{i}") for i, f in enumerate(files)]
+    album[0].update(caption=text, parse_mode="HTML")
+    telegram("sendMediaGroup", {"chat_id": chat, "media": json.dumps(album, ensure_ascii=False)},
+             {f"file{i}": f["path"] for i, f in enumerate(files)})
+
+
+def send_safely(chat, text, files):
+    """Якщо Telegram не прийняв відео чи альбом, пробує простіший варіант."""
+    photos = [f for f in files if f["type"] == "photo"]
+    variants = [files] + ([photos] if photos and photos != files else []) + ([photos[:1]] if len(photos) > 1 else []) + [[]]
+    for n, v in enumerate(variants):
+        try:
+            return send(chat, text, v)
+        except TelegramError as e:
+            if n == len(variants) - 1 or not files:
+                raise
+            print(f"  ! {e}; пробую простіший варіант")
+
+
+# ---------- робота каналу ----------
+
+class Run:
+    def __init__(self, ai, cfg, state, fetched, mode, folder):
+        self.ai, self.cfg, self.state, self.fetched = ai, cfg, state, fetched
+        self.mode, self.folder = mode, folder
+        self.now = datetime.now(timezone.utc)
+        self.local = self.now.astimezone(ZoneInfo(cfg["timezone"]))
+        self.everything = [i for items, _ in fetched.values() for i in items]
+        self.started, self.serial, self.previews = time.time(), 0, []
+        old = (self.now - timedelta(hours=48)).timestamp()
+        state["published"] = [p for p in state["published"] if p["ts"] > old]
+
+    def late(self):
+        return time.time() - self.started > TIME_BUDGET
+
+    # --- фото та відео ---
+
+    def media_for(self, channel, st, post, candidates, limit=5):
+        self.serial += 1
+        folder = self.folder / str(self.serial)
+        files = media.gather(candidates, folder, set(st["media"]), limit)
+        good = self.check(channel, post, files, folder)
+        if not good and post.get("photo_query"):
+            files = media.gather(media.stock(post["photo_query"]), folder / "stock", set(st["media"]), 3)
+            good = self.check(channel, post, files, folder)[:1]
+        return good
+
+    def check(self, channel, post, files, folder):
+        if not files:
+            return []
+        try:
+            media.contact_sheet(files, folder / "sheet.jpg")
+            return editor.check_media(self.ai, channel, post, files, folder / "sheet.jpg")
+        except Exception as e:  # неперевірене фото не публікуємо
+            print(f"  ! перевірка фото: {e}")
+            return []
+
+    # --- публікація ---
+
+    def publish(self, channel, st, post, files, link=None):
+        text = caption(channel, post, link)
+        kinds = ", ".join(f["type"] for f in files) or "без медіа"
+        if self.mode == "preview":
+            self.previews.append((channel, text, files))
+            print(f"  [чернетка, {kinds}] {post['headline']}")
+            return
+        send_safely(channel["chat"], text, files)
+        ts = self.now.timestamp()
+        st["count"] += 1
+        st["last"] = ts
+        st["media"] = (st["media"] + [f["url"].split("?")[0] for f in files])[-300:]
+        self.state["published"].append(
+            {"ch": channel["name"], "title": post.get("event") or post["headline"], "ts": ts})
+        save_state(self.state)
+        print(f"  опубліковано ({kinds}): {post['headline']}")
+
+    # --- новини ---
+
+    def score_new(self, channel, st, items):
+        new = [i for i in items if i["link"] not in st["scores"]][:90]
+        if not new:
+            return
+        scores = editor.triage(self.ai, channel, new)
+        for n, it in enumerate(new):
+            st["scores"][it["link"]] = [scores.get(n, 0), self.now.timestamp()]
+        print(f"  нових заголовків: {len(new)}, вартих уваги: {sum(s >= FINE for s in scores.values())}")
+
+    def level(self, item, others):
+        if item["trust"] == "official":
+            return "official"
+        return "several" if others else "single"
+
+    def news(self, channel, st, items, floor, limit):
+        pool = [dict(i, score=st["scores"][i["link"]][0]) for i in items
+                if st["scores"].get(i["link"], [0])[0] >= floor]
+        if st["deals"] >= channel.get("deals_per_day", 0):
+            pool = [i for i in pool if i["kind"] != "deal"]
+        pool = sorted(pool, key=lambda i: (i["score"], i["date"]), reverse=True)[:20]
+        if not pool:
+            print("  вартих новин зараз немає")
+            return 0
+        picks, dups = editor.pick(self.ai, channel, pool, self.state["published"])
+        for d in dups:
+            st["scores"][d["link"]][0] = 0
+        done = 0
+        for item in picks[:4]:
+            if done >= limit or self.late():
+                break
+            if self.one_news(channel, st, item):
+                done += 1
+        return done
+
+    def one_news(self, channel, st, item):
+        link, app = None, None
+        if item["kind"] == "deal":
+            app = sources.steam_app(item["appid"])
+            if not app or not (app.get("price_overview") or {}).get("discount_percent"):
+                st["scores"][item["link"]][0] = 0
+                return False
+            item["text"] = sources.steam_text(app)
+            if item["until"]:
+                end = datetime.fromtimestamp(item["until"], ZoneInfo(self.cfg["timezone"]))
+                item["text"] += f"\nЗнижка діє до {end:%d.%m.%Y %H:%M} за Києвом"
+        sources.open_article(item)
+        others = sources.related(item, self.everything)
+        post = {"ok": False, "reason": "замало тексту"}
+        # лише із заголовка не пишемо: ШІ почне вигадувати
+        known = len(item["text"]) + sum(len(o["text"]) for o in others)
+        if known >= (60 if item["kind"] == "tg" else 150):
+            post = editor.write_post(self.ai, channel, item, others, self.level(item, others),
+                                     self.state["published"])
+        if not post["ok"]:
+            score = st["scores"][item["link"]]
+            waits = score[2] if len(score) > 2 else 0
+            waiting = post["reason"].strip().lower().startswith("wait") and waits < 2
+            # непідтверджене лишається в черзі ще на дві перевірки, решту відкидаємо
+            score[:] = [score[0], score[1], waits + 1] if waiting else [0, score[1]]
+            print(f"  {'чекаю підтвердження' if waiting else 'пропуск'}: {item['title'][:80]} ({post['reason'][:80]})")
+            return False
+
+        candidates = list(item["media"])
+        if post["inside_ukraine_strike"] and item["trust"] == "osint":
+            candidates = []  # кадри влучань в Україні лише з офіційних джерел і медіа
+        if channel.get("steam_media") and (app or post["game"].strip()):
+            try:
+                if not app:
+                    found = sources.steam_find(post["game"])
+                    app = sources.steam_app(found) if found else None
+                if app:
+                    extra = sources.steam_media(app, trailer=post["trailer"] or item["kind"] == "deal")
+                    if sources.steam_adult(app):
+                        candidates = [c for c in candidates if c["type"] == "photo"]
+                    candidates = [e for e in extra if e["type"] == "video"] + candidates \
+                        + ([] if candidates else [e for e in extra if e["type"] == "photo"])
+            except Exception as e:
+                print(f"  ! Steam: {type(e).__name__}")
+        if not candidates:
+            for o in others:
+                if o["trust"] != "osint" or not post["inside_ukraine_strike"]:
+                    sources.open_article(o)
+                    candidates += o["media"][:2]
+        files = self.media_for(channel, st, post, candidates)
+
+        if item["kind"] == "deal":
+            link = f'<a href="{sources.STEAM}/app/{item["appid"]}/">Сторінка гри у Steam</a>'
+        elif channel.get("steam_media") and post["trailer"] and item.get("youtube") \
+                and not any(f["type"] == "video" for f in files):
+            link = f'▶️ <a href="{item["youtube"]}">Дивитися трейлер</a>'
+        self.publish(channel, st, post, files, link)
+        st["scores"][item["link"]][0] = 0
+        st["deals"] += item["kind"] == "deal"
+        return True
+
+    # --- рубрики ---
+
+    def lesson(self, channel, st):
+        """Одна навчальна публікація на день."""
+        spec = channel["lesson"]
+        bases = spec["bases"]
+        for shift in range(len(bases)):
+            base = bases[(self.local.toordinal() + shift) % len(bases)]
+            item = sources.find_lesson(base, set(st["lessons"]))
+            if not item:
+                continue
+            post = editor.write_lesson(self.ai, channel, item)
+            st["lessons"].append(item["link"])
+            if not post["ok"]:
+                print(f"  урок не підійшов: {item['title'][:70]} ({post['reason'][:80]})")
+                continue
+            files = self.media_for(channel, st, post, item["media"], limit=1)
+            self.publish(channel, st, post, files)
+            return True
+        return False
+
+    def digest(self, channel, st):
+        """Добірка ігор одного жанру."""
+        genres = channel["digest"]["genres"]
+        n = st.get("genre", 0)
+        genre = genres[n % len(genres)]
+        apps = sources.steam_genre(genre["tag"], set(st["games"]))
+        if len(apps) < 5:
+            st["genre"] = n + 1
+            print(f"  для жанру «{genre['name']}» замало нових ігор")
+            return False
+        draft = editor.write_digest(self.ai, channel, genre["name"], apps,
+                                    [sources.steam_text(a) for a in apps])
+        chosen = [(apps[g["n"]], g["why"]) for g in draft["games"] if 0 <= g["n"] < len(apps)][:7]
+        if len(chosen) < 4:
+            return False
+        head = f"{html.escape(draft['emoji'][:8])} <b>{html.escape(draft['headline'], quote=False)}</b>"
+        rows = []
+        for app, why in chosen:
+            price = app.get("price_overview")
+            cost = "безкоштовно" if app.get("is_free") else f"{price['final'] // 100} грн" if price else ""
+            url = f"{sources.STEAM}/app/{app['steam_appid']}/"
+            rows.append(f'• <a href="{url}">{html.escape(app["name"].strip(), quote=False)}</a>'
+                        f'{f" ({cost})" if cost else ""}: {html.escape(shorten(why, 110), quote=False)}')
+        while True:
+            text = "\n\n".join([head, html.escape(draft["intro"], quote=False), "\n".join(rows), footer(channel)])
+            if visible(text) <= 1000 or len(rows) <= 4:
+                break
+            rows.pop()
+        post = {"headline": draft["headline"], "event": f"Добірка: {genre['name']}",
+                "paragraphs": ["Добірка ігор: " + ", ".join(a["name"] for a, _ in chosen)]}
+        shots = [m for app, _ in chosen[:len(rows)] for m in sources.steam_media(app, trailer=False)[:1]]
+        files = self.media_for(channel, st, post, shots, limit=7)
+        if self.mode == "preview":
+            self.previews.append((channel, text, files))
+            print(f"  [чернетка добірки] {draft['headline']}")
+            return True
+        send_safely(channel["chat"], text, files)
+        st.update(genre=n + 1, count=st["count"] + 1, last=self.now.timestamp(),
+                  games=(st["games"] + [str(a["steam_appid"]) for a, _ in chosen])[-300:])
+        self.state["published"].append({"ch": channel["name"], "title": post["event"], "ts": self.now.timestamp()})
+        save_state(self.state)
+        print(f"  опубліковано добірку: {draft['headline']}")
+        return True
+
+    def rubrics(self, channel, st):
+        """Рубрики за часом. Повертає True, якщо щось вийшло."""
+        today, clock = self.local.date().isoformat(), self.local.strftime("%H:%M")
+        for name in ("lesson", "digest"):
+            spec = channel.get(name)
+            if not spec or st.get(f"{name}_day") == today or clock < spec["time"] or clock > channel["hours"][1]:
+                continue
+            if name == "digest" and self.local.isoweekday() not in spec["weekdays"]:
+                continue
+            tries = f"{name}_tries"
+            if st.get(tries, [today, 0])[0] != today:
+                st[tries] = [today, 0]
+            st.setdefault(tries, [today, 0])
+            if st[tries][1] >= 3:  # не витрачати ліміти на рубрику, яка сьогодні не вдається
+                continue
+            st[tries][1] += 1
+            if getattr(self, name)(channel, st):
+                st[f"{name}_day"] = today
+                return True
+        return False
+
+    # --- один канал ---
+
+    def channel(self, channel):
+        st = channel_state(self.state, channel, self.local, self.now)
+        items = sources.channel_items(channel, self.fetched, self.now)
+        if self.mode in ("preview", "now"):
+            self.score_new(channel, st, items)
+            if self.mode == "preview":
+                for name in ("lesson", "digest"):
+                    if channel.get(name):
+                        getattr(self, name)(channel, st)
+            self.news(channel, st, items, FINE, 1)
+            return
+        posted = self.rubrics(channel, st)
+        floor = plan(channel, st, self.local, self.now)
+        print(f"  сьогодні постів: {st['count']}, поріг оцінки: {floor or 'не час'}")
+        if floor is None:
+            return
+        self.score_new(channel, st, items)
+        if posted:
+            floor = max(floor, URGENT)
+            if not channel.get("breaking"):
+                return
+        self.news(channel, st, items, floor, 2 if floor == URGENT else 1)
+
+
+# ---------- перегляд без публікації ----------
+
+def save_preview(previews):
+    shutil.rmtree(OUT_DIR, ignore_errors=True)
+    OUT_DIR.mkdir()
+    blocks = []
+    for n, (channel, text, files) in enumerate(previews):
+        tags = ""
+        for f in files:
+            name = f"{n}_{Path(f['path']).name}"
+            shutil.copy(f["path"], OUT_DIR / name)
+            tags += f'<video src="{name}" controls></video>' if f["type"] == "video" else f'<img src="{name}">'
+        blocks.append(f"<article><h3>{html.escape(channel['name'])}</h3>{tags}<p>{text}</p>"
+                      f"<small>{visible(text)} символів</small></article>")
+    page = ("<!doctype html><meta charset=utf-8><title>Чернетки</title><style>"
+            "body{background:#0e1621;color:#fff;font:16px/1.4 system-ui;display:flex;flex-wrap:wrap;gap:20px;padding:20px}"
+            "article{background:#182533;border-radius:14px;padding:14px;width:420px}"
+            "img,video{width:100%;border-radius:8px;margin-bottom:6px}p{white-space:pre-wrap}"
+            "a{color:#6ab3f3}h3{margin:0 0 8px;color:#6ab3f3}small{color:#7d8b99}"
+            "blockquote{border-left:3px solid #6ab3f3;margin:0;padding-left:10px}</style>" + "".join(blocks))
+    (OUT_DIR / "index.html").write_text(page, encoding="utf-8")
+
+
+def check_sources(channels, fetched):
+    broken = 0
+    for ch in channels:
+        print(f"\n{ch['name']}")
+        for src in ch["sources"]:
+            items, error = fetched[sources.src_key(src)]
+            broken += not items
+            newest = f"остання {max(i['date'] for i in items):%d.%m %H:%M} UTC" if items else error or "порожньо"
+            print(f"  {'OK ' if items else '?? '} {src['name']}: {len(items)}, {newest}")
+    print(f"\nНе працює джерел: {broken}. Кілька несправних не заважають боту.")
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--check", action="store_true")
+    ap.add_argument("--preview", action="store_true")
+    ap.add_argument("--now", action="store_true")
+    ap.add_argument("--channel", default="all")
+    args = ap.parse_args()
+    cfg = yaml.safe_load((BASE / "config.yaml").read_text(encoding="utf-8"))
+    channels = [c for c in cfg["channels"] if c.get("enabled", True) and args.channel in ("all", c["id"])]
+    if not channels:
+        sys.exit(f"Немає увімкненого каналу: {args.channel}")
+    mode = "preview" if args.preview else "now" if args.now else "auto"
+    if not args.check:
+        if mode != "preview" and not os.environ.get("TELEGRAM_BOT_TOKEN"):
+            sys.exit("Не задано ключ: TELEGRAM_BOT_TOKEN")
+        ai = editor.AI(cfg["models"])
+    fetched = sources.collect_all(channels)
+    if args.check:
+        return check_sources(channels, fetched)
+
+    state, failed = load_state(), False
+    with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as folder:
+        run = Run(ai, cfg, state, fetched, mode, Path(folder))
+        for ch in channels:
+            print(f"\n{ch['name']}")
+            if run.late():
+                print("  не вистачило часу, продовжу наступного запуску")
+                continue
+            try:
+                run.channel(ch)
+            except Exception as e:  # збій в одному каналі не зупиняє решту
+                failed = True
+                print(f"  ПОМИЛКА: {type(e).__name__}: {e}")
+            if mode != "preview":
+                save_state(state)
+        if mode == "preview":
+            save_preview(run.previews)
+    if failed:
+        sys.exit(1)
+
+
+if __name__ == "__main__":
+    sys.stdout.reconfigure(encoding="utf-8", line_buffering=True)
+    main()
