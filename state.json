@@ -3548,7 +3548,7 @@
      1798582413.140023
     ],
     "https://t.me/operativnoZSU/229674": [
-     9,
+     0,
      1798582413.140023,
      1
     ],
@@ -3647,6 +3647,58 @@
     "https://www.pravda.com.ua/news/2026/12/29/8069989/": [
      0,
      1798582413.140023
+    ],
+    "https://t.me/VA_Kyiv/23730": [
+     6,
+     1798584919.876896
+    ],
+    "https://t.me/insiderUKR/141528": [
+     7,
+     1798584919.876896
+    ],
+    "https://censor.net/ua/news/4041267/u-kyievi-prolunaly-vybukhy-rf-atakuie-balistychnymy-raketamy": [
+     7,
+     1798584919.876896
+    ],
+    "https://www.pravda.com.ua/news/2026/12/30/8069999/": [
+     8,
+     1798584919.876896
+    ],
+    "https://t.me/kpszsu/108757": [
+     0,
+     1798584919.876896
+    ],
+    "https://t.me/war_monitor/48565": [
+     0,
+     1798584919.876896
+    ],
+    "https://t.me/insiderUKR/141527": [
+     0,
+     1798584919.876896
+    ],
+    "https://censor.net/ua/news/4041266/to-p-zdets-bl-d-chto-sluchylos-kh-y-poimy-vodii-rosiiskoi-fury-tikaiuchy-vid-drona-kamikadze": [
+     0,
+     1798584919.876896
+    ],
+    "https://t.me/insiderUKR/141526": [
+     0,
+     1798584919.876896
+    ],
+    "https://t.me/war_monitor/48564": [
+     0,
+     1798584919.876896
+    ],
+    "https://t.me/insiderUKR/141524": [
+     7,
+     1798584919.876896
+    ],
+    "https://t.me/operativnoZSU/229676": [
+     5,
+     1798584919.876896
+    ],
+    "https://t.me/war_monitor/48561": [
+     6,
+     1798584919.876896
     ]
    },
    "media": [
@@ -3671,9 +3723,9 @@
    ],
    "games": [],
    "day": "2026-12-30",
-   "count": 1,
+   "count": 2,
    "deals": 0,
-   "last": 1798582413.140023,
+   "last": 1798584919.876896,
    "lesson_tries": [
     "2026-12-29",
     1
@@ -11231,7 +11283,7 @@
      1798582413.140023
     ],
     "https://t.me/operativnoZSU/229674": [
-     9,
+     0,
      1798582413.140023,
      1
     ],
@@ -11494,6 +11546,142 @@
     "https://t.me/VA_Kyiv/23722": [
      6,
      1798582413.140023
+    ],
+    "https://t.me/uniannet/211121": [
+     8,
+     1798584919.876896
+    ],
+    "https://interfax.com.ua/news/general/1259566.html": [
+     0,
+     1798584919.876896
+    ],
+    "https://t.me/VA_Kyiv/23730": [
+     7,
+     1798584919.876896
+    ],
+    "https://t.me/insiderUKR/141528": [
+     8,
+     1798584919.876896
+    ],
+    "https://www.pravda.com.ua/news/2026/12/30/8069999/": [
+     0,
+     1798584919.876896
+    ],
+    "https://www.ukrinform.ua/rubric-regions/4200131-u-dvoh-rajonah-stolici-zafiksovani-naslidki-raketnoi-ataki-klicko.html": [
+     0,
+     1798584919.876896
+    ],
+    "https://t.me/uniannet/211120": [
+     8,
+     1798584919.876896
+    ],
+    "https://nv.ua/ukr/kyiv/ataka-na-kijiv-rf-vdarila-po-mistu-balistikoyu-vluchannya-zafiksovani-u-dvoh-rayonah-50671874.html": [
+     0,
+     1798584919.876896
+    ],
+    "https://t.me/suspilnenews/81862": [
+     0,
+     1798584919.876896
+    ],
+    "https://t.me/kpszsu/108757": [
+     0,
+     1798584919.876896
+    ],
+    "https://www.ukrinform.ua/rubric-polytics/4200122-budanov-pro-vidnosini-z-kitaem-voni-isnuut-ale-na-minimalnomu-rivni.html": [
+     5,
+     1798584919.876896
+    ],
+    "https://interfax.com.ua/news/general/1259564.html": [
+     5,
+     1798584919.876896
+    ],
+    "https://t.me/uniannet/211119": [
+     0,
+     1798584919.876896
+    ],
+    "https://t.me/truexanewsua/151269": [
+     0,
+     1798584919.876896
+    ],
+    "https://t.me/insiderUKR/141527": [
+     0,
+     1798584919.876896
+    ],
+    "https://nv.ua/ukr/world/geopolitics/udar-ssha-po-kubi-tramp-kazhe-pro-droni-a-vlada-u-kvitni-zayavlyala-pro-kuhonni-pliti-y-remont-suden-50671872.html": [
+     8,
+     1798584919.876896
+    ],
+    "https://kyiv.tsn.ua/kyiv/rosiia-atakuvala-kyyiv-balistykoiu-u-stolytsi-prolunaly-vybukhy-3255899.html": [
+     0,
+     1798584919.876896
+    ],
+    "https://nv.ua/ukr/ukraine/politics/zaluzhniy-ne-planuye-rizkih-zayav-shchodo-zelenskogo-prognoz-rahmanina-50671812.html": [
+     0,
+     1798584919.876896
+    ],
+    "https://www.ukrinform.ua/rubric-regions/4200129-u-kievi-prolunala-nizka-potuznih-vibuhiv-stolica-pid-masovanou-raketnou-atakou.html": [
+     0,
+     1798584919.876896
+    ],
+    "https://t.me/insiderUKR/141526": [
+     8,
+     1798584919.876896
+    ],
+    "https://t.me/uniannet/211118": [
+     0,
+     1798584919.876896
+    ],
+    "https://www.rbc.ua/rus/news/rosiya-vdarila-kievu-balistikoyu-stolitsi-1798579295.html": [
+     0,
+     1798584919.876896
+    ],
+    "https://interfax.com.ua/news/general/1259562.html": [
+     6,
+     1798584919.876896
+    ],
+    "https://t.me/insiderUKR/141524": [
+     0,
+     1798584919.876896
+    ],
+    "https://t.me/operativnoZSU/229676": [
+     0,
+     1798584919.876896
+    ],
+    "https://t.me/suspilnenews/81861": [
+     0,
+     1798584919.876896
+    ],
+    "https://www.ukrinform.ua/rubric-regions/4199869-rosia-na-tot-ukraini-posilue-kontrol-za-koristuvacami-internetu-ta-operatorami-zvazku-rozvidka.html": [
+     6,
+     1798584919.876896
+    ],
+    "https://sport.nv.ua/ukr/boxing/oleksandr-usik-rozpoviv-pro-vazhku-hvorobu-v-ditinstvi-porada-svyashchennika-i-sport-50671873.html": [
+     5,
+     1798584919.876896
+    ],
+    "https://t.me/truexanewsua/151268": [
+     0,
+     1798584919.876896
+    ],
+    "https://tsn.ua/other/imenyny-30-hrudnia-khto-sviatkuye-den-anhela-ta-naykrashchi-pryvitannia-3244515.html": [
+     0,
+     1798584919.876896
+    ],
+    "https://tsn.ua/politika/chy-mozna-doviriaty-vitkoffu-ta-kushneru-budanov-pro-rozmovy-za-zachynenymy-dveryma-3255891.html": [
+     6,
+     1798584919.876896
+    ],
+    "https://tsn.ua/other/imenyny-6-sichnia-khto-sviatkuye-den-anhela-ta-naykrashchi-pryvitannia-3250935.html": [
+     0,
+     1798584919.876896
+    ],
+    "https://tsn.ua/other/iake-tserkovne-sviato-v-ukrayini-6-sichnia-3250883.html": [
+     0,
+     1798584919.876896
+    ],
+    "https://tsn.ua/other/6-sichnia-iake-sviato-derzavne-tserkovne-miznarodne-3250859.html": [
+     0,
+     1798584919.876896
     ]
    },
    "media": [
@@ -11523,14 +11711,15 @@
     "https://cdn4.telesco.pe/file/ZigyJgjL_AAC_eBKUPKMTtSHalOUnLOJsZ5rAkhU2mWrLEVcH3BZqEm9EX5vEGAhjWrMZOe6KXChDE4ICQYd8YXnBF-DNK878UTUhRY1hGjeW-ESWQUv-R8SNqhVJwgK0ATus5KevAj0CBzjH8PKl5nS96PjUJr4FeqMXlDaVCcOOXASi6WL3llYPKPVj9QksBKpSh9j8AlhEhwnpQCOmcoXvJXSgbr6UzbcJGXYT7a_tVOX7ZavLmcHFucOrYRQsCPbgZeLEAdO3HJfpyx2vkO7ZwXwEBEcet7sSV2NC7l3gLysdaScgn7Fr1H6Tgx95S49WhKO1PPKTDR1YWR1Mw.jpg",
     "https://cdn4.telesco.pe/file/DBNpQyl73CVJfF8TKCVBCFuGCE8b014soFHy3G09wNWuAqsCDgnGZ-wf67NnILPjslg9cbf8sn3TmlixEM19iJ7iJ84Fc2gcn3idsaPTstSmWhbN-xzyJMjZqlkzERODCD53Qlxylcnxrx_ISFvoPH_azqGLZxmEGB9zRROIxizk8X4utmR6_invHa75SVzbH-BZOR8Yikm-9AgnRo6B5DLKam9xQrs2pEB4l6dTXLAwZkKjRlLJPmpl5FuxqSzEzZ00lo1CQDEDadhR4YzKgavU84tViBXKJKedoPbYBmuOwlKRVj6Z0Me4IaXyjkFKU_fUhc-4B5RgOB0cM7uMog.jpg",
     "https://cdn4.telesco.pe/file/DgQRFhVc_04RpCh19jIpHZ3idYUqB6quQ1dDzAUZheWaw4FcobFBLyZFvW7hmIwmpSAV8penX3Cw_7icn25KcYl0bDXQc9B3XRGjkx1eym9VVBP6wLrU9yPjP467H4_t3OPqImhGYqQkAg0Q3G6r6B7CoPKVk63oyKYeFKOQY8rD1DOIiLkh3vIlQSBQFyn9YiVK4cxBzNL3TaKbLV_exTxTNmbS4Mc3ITBDs2mhyvYll2d1lteXsg1gheq6sn5ME0WyB4UHvzECp-QOSgDSO0XcEO8rEjwn8btKlWFD3PBEWG0lbBukcOA-8oqEwaC-e5Uu0jIvsECgGxBNWA1dHg.jpg",
-    "https://cdn4.telesco.pe/file/QKTlMZHEgBvKIBf8Lkoybq5VjsKYXbrcOv3AmR_oR5_IK8EE1xWslOXzMJsOeQkbN_kstAmTnGv-J1Em_vhcLpXwIbUu4WpSg6P9hWy_Kyj5-Zp9aPSD5Wralrx7Xc7K8cjbsjXSgB5B-zrMNdn-UarR8FmpnMx-tMjIO5nUX9rBQukxQok6XW-ricgzjeXtDiLct9B7L1iRgwvbiD4Gm_TiVel_q11U5yzjlIefKv_XKD1rjj2nuqfQWtlE4dYcb2oi2jRTnmJXmSQ4gBeiBtYqPFHVH2BXogyO0f4_w7o5aZ3Bn0GOGN3be0pz5_kSfVJA4Ip3GE1nRSpF_MqkJQ.jpg"
+    "https://cdn4.telesco.pe/file/QKTlMZHEgBvKIBf8Lkoybq5VjsKYXbrcOv3AmR_oR5_IK8EE1xWslOXzMJsOeQkbN_kstAmTnGv-J1Em_vhcLpXwIbUu4WpSg6P9hWy_Kyj5-Zp9aPSD5Wralrx7Xc7K8cjbsjXSgB5B-zrMNdn-UarR8FmpnMx-tMjIO5nUX9rBQukxQok6XW-ricgzjeXtDiLct9B7L1iRgwvbiD4Gm_TiVel_q11U5yzjlIefKv_XKD1rjj2nuqfQWtlE4dYcb2oi2jRTnmJXmSQ4gBeiBtYqPFHVH2BXogyO0f4_w7o5aZ3Bn0GOGN3be0pz5_kSfVJA4Ip3GE1nRSpF_MqkJQ.jpg",
+    "https://static.nv.ua/shared/system/Article/posters/003/429/333/original/f8b2741dafadd2cf289cef9d08f9be3b.png"
    ],
    "lessons": [],
    "games": [],
    "day": "2026-12-30",
-   "count": 1,
+   "count": 3,
    "deals": 0,
-   "last": 1798582413.140023
+   "last": 1798584919.876896
   },
   "finance": {
    "scores": {
@@ -14120,6 +14309,21 @@
    "ch": "Ukraine Tribune | Новини України",
    "title": "29 грудня удари російських дронів по Люботину та Київському району Харкова: 7 постраждалих",
    "ts": 1798582413.140023
+  },
+  {
+   "ch": "Front Tribune | Фронт України",
+   "title": "У ніч на 30 грудня в повітрі 5 Ту-22М3, пуски Х-22 можливі о 02:00–02:20.",
+   "ts": 1798584919.876896
+  },
+  {
+   "ch": "Ukraine Tribune | Новини України",
+   "title": "Балістичний удар по Києву в ніч на 30 грудня: пошкодження в Дніпровському та Дарницькому районах",
+   "ts": 1798584919.876896
+  },
+  {
+   "ch": "Ukraine Tribune | Новини України",
+   "title": "У ніч на 30 грудня в повітрі 5 Ту-22М3, пуски Х-22 можливі близько 02:00–02:20",
+   "ts": 1798584919.876896
   }
  ]
 }
