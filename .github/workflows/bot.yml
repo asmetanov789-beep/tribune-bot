@@ -1,7 +1,7 @@
 name: tribune-bot
 on:
   schedule:
-    - cron: "9,39 * * * *"   # кожні 30 хвилин, цілодобово
+    - cron: "9,24,39,54 * * * *"   # кожні 30 хвилин, цілодобово
   workflow_dispatch:
     inputs:
       mode:
