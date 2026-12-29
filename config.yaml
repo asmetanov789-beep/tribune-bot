@@ -109,7 +109,7 @@ channels:
     enabled: true
     name: "Ukraine Tribune | Новини України"
     chat: "@ukraine_tribune"
-    posts: {min: 10, max: 20, surge: 28}
+    posts: {min: 10, max: 999, surge: 999}   # 999 = без денного ліміту
     hours: ["07:00", "23:00"]
     gap_minutes: 35
     breaking: true
