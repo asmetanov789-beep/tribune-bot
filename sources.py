@@ -58,10 +58,22 @@ def fetch_rss(src):
 
 # ---------- Telegram ----------
 
+def tg_messages(src):
+    """Останні пости каналу. Одна сторінка це до 20 постів, pages: 2 читає вдвічі глибше."""
+    found, before = [], ""
+    for _ in range(src.get("pages", 1)):
+        r = get(f"https://t.me/s/{src['tg']}{before}", allow_redirects=False)
+        page = BeautifulSoup(r.content, "lxml").select(".tgme_widget_message[data-post]")
+        if not page:
+            break
+        found = page + found
+        before = f"?before={page[0]['data-post'].rsplit('/', 1)[1]}"
+    return found
+
+
 def fetch_tg(src):
-    r = get(f"https://t.me/s/{src['tg']}", allow_redirects=False)
     items = []
-    for msg in BeautifulSoup(r.content, "lxml").select(".tgme_widget_message[data-post]"):
+    for msg in tg_messages(src):
         body = msg.select_one(".tgme_widget_message_text:not(.js-message_reply_text)")
         stamp = msg.select_one("a.tgme_widget_message_date time[datetime]")
         if not body or not stamp:
@@ -69,7 +81,9 @@ def fetch_tg(src):
         for br in body.find_all("br"):
             br.replace_with("\n")
         text = re.sub(r"[ \t]+", " ", body.get_text()).strip()
-        if len(text) < 40:
+        # короткі й відфільтровані пости каналів тривог лишаємо лише як довідку, чи триває загроза
+        minor = len(text) < 40 or bool(src.get("skip") and re.search(src["skip"], text, re.I))
+        if minor and not src.get("alert"):
             continue
         media = []
         for v in msg.select("video[src]"):
@@ -85,6 +99,7 @@ def fetch_tg(src):
             "link": f"https://t.me/{msg['data-post']}", "text": text[:6000],
             "date": datetime.fromisoformat(stamp["datetime"]).astimezone(timezone.utc),
             "media": media, "source": src["name"], "trust": src.get("trust", "media"), "kind": "tg",
+            "alert": src.get("alert", False), "minor": minor,
         })
     return items
 
@@ -271,7 +286,7 @@ def channel_items(channel, fetched, now):
     found = {}
     for src in channel["sources"]:
         items = [i for i in fetched[src_key(src)][0]
-                 if fresh_after <= i["date"] <= now + timedelta(minutes=10)]
+                 if fresh_after <= i["date"] <= now + timedelta(minutes=10) and not i.get("minor")]
         for it in sorted(items, key=lambda x: x["date"], reverse=True)[:src.get("limit", 40)]:
             found.setdefault(it["link"], it)
     return sorted(found.values(), key=lambda x: x["date"], reverse=True)
@@ -279,6 +294,10 @@ def channel_items(channel, fetched, now):
 
 COMMON = {"для", "про", "під", "над", "від", "або", "але", "який", "яка", "які", "може", "буде", "було",
           "росі", "укра", "після", "післ", "через", "чере", "його", "проти", "прот", "the", "and", "for", "with"}
+
+
+def has_video(item):
+    return any(m["type"] == "video" for m in item["media"])
 
 
 def stems(text):
@@ -298,8 +317,8 @@ def related(item, everything, hours=8):
         if common >= 3 and common / max(1, min(len(mine), len(theirs))) >= 0.4:
             out.append((common, other))
     best, names = [], set()
-    for _, o in sorted(out, key=lambda x: -x[0]):
+    for _, o in sorted(out, key=lambda x: -x[0] - has_video(x[1])):  # джерело з відео трохи вище
         if o["source"] not in names:
             names.add(o["source"])
             best.append(o)
-    return best[:4]
+    return best[:6]

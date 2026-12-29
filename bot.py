@@ -30,6 +30,7 @@ BASE = Path(__file__).resolve().parent
 STATE_FILE = BASE / "state.json"
 OUT_DIR = BASE / "out"
 URGENT, GOOD, FINE = 9, 8, 6     # пороги оцінки: терміново / понад норму / звичайний пост
+THREAT = re.compile(r"загроз|стратег\w+ ав[иі]а|ту-?(?:95|160|22)|м[иі]г-?31|бал+[иі]ст|ракетн\w+ удар", re.I)
 TIME_BUDGET = 15 * 60            # після цього нові пости не починаємо, щоб встигнути зберегти стан
 
 
@@ -209,7 +210,11 @@ class Run:
         self.mode, self.folder = mode, folder
         self.now = datetime.now(timezone.utc)
         self.local = self.now.astimezone(ZoneInfo(cfg["timezone"]))
-        self.everything = [i for items, _ in fetched.values() for i in items]
+        everything = [i for items, _ in fetched.values() for i in items]
+        self.everything = [i for i in everything if not i.get("minor")]
+        fresh = self.now - timedelta(minutes=90)
+        self.alerts = sorted({i["link"]: i for i in everything if i.get("alert") and i["date"] >= fresh}.values(),
+                             key=lambda i: i["date"])[-15:]
         self.started, self.serial, self.previews = time.time(), 0, []
         old = (self.now - timedelta(hours=48)).timestamp()
         state["published"] = [p for p in state["published"] if p["ts"] > old]
@@ -274,9 +279,16 @@ class Run:
             return "official"
         return "several" if others else "single"
 
+    def score(self, channel, st, item):
+        """Оцінка новини. За відео +1, але терміновою (9-10) вона від цього не стає."""
+        score = st["scores"].get(item["link"], [0])[0]
+        if channel.get("prefer_video") and FINE <= score < GOOD and sources.has_video(item):
+            score += 1
+        return score
+
     def news(self, channel, st, items, floor, limit):
-        pool = [dict(i, score=st["scores"][i["link"]][0]) for i in items
-                if st["scores"].get(i["link"], [0])[0] >= floor]
+        pool = [dict(i, score=self.score(channel, st, i)) for i in items]
+        pool = [i for i in pool if i["score"] >= floor]
         if st["deals"] >= channel.get("deals_per_day", 0):
             pool = [i for i in pool if i["kind"] != "deal"]
         pool = sorted(pool, key=lambda i: (i["score"], i["date"]), reverse=True)[:20]
@@ -310,21 +322,33 @@ class Run:
         post = {"ok": False, "reason": "замало тексту"}
         # лише із заголовка не пишемо: ШІ почне вигадувати
         known = len(item["text"]) + sum(len(o["text"]) for o in others)
-        if known >= (60 if item["kind"] == "tg" else 150):
+        if known >= (50 if item["kind"] == "tg" else 150):
+            alerts = self.alerts if THREAT.search(f"{item['title']} {item['text']}") else ()
             post = editor.write_post(self.ai, channel, item, others, self.level(item, others),
-                                     self.state["published"])
+                                     self.state["published"], alerts)
+            # застаріле попередження шкідливе: люди вирішать, що загроза саме зараз
+            age = (datetime.now(timezone.utc) - item["date"]).total_seconds() / 60
+            if post["ok"] and post["threat"] and age > channel.get("threat_max_minutes", 90):
+                post.update(ok=False, reason=f"загроза застаріла, минуло {age:.0f} хв")
         if not post["ok"]:
             score = st["scores"][item["link"]]
             waits = score[2] if len(score) > 2 else 0
-            waiting = post["reason"].strip().lower().startswith("wait") and waits < 2
-            # непідтверджене лишається в черзі ще на дві перевірки, решту відкидаємо
+            waiting = post["reason"].strip().lower().startswith("wait") and waits < 4
+            # непідтверджене лишається в черзі ще на чотири перевірки (близько години), решту відкидаємо
             score[:] = [score[0], score[1], waits + 1] if waiting else [0, score[1]]
             print(f"  {'чекаю підтвердження' if waiting else 'пропуск'}: {item['title'][:80]} ({post['reason'][:80]})")
             return False
 
         candidates = list(item["media"])
-        if post["inside_ukraine_strike"] and item["trust"] == "osint":
-            candidates = []  # кадри влучань в Україні лише з офіційних джерел і медіа
+        same = [others[n] for n in dict.fromkeys(post["same_event"]) if 0 <= n < len(others)]
+        # кадри влучань в Україні беремо, лише коли про удар уже повідомили влада чи медіа
+        if post["inside_ukraine_strike"] and all(i["trust"] == "osint" for i in [item, *same]):
+            candidates, same = [], []
+        if post["inside_ukraine_strike"] or post["threat"]:
+            post["photo_query"] = ""  # архівне фото тут вводило б в оману
+        if channel.get("prefer_video") and not any(c["type"] == "video" for c in candidates):
+            for o in same:  # відео тієї самої події з іншого джерела
+                candidates += [m for m in o["media"] if m["type"] == "video"][:1]
         if channel.get("steam_media") and (app or post["game"].strip()):
             try:
                 if not app:
@@ -339,10 +363,9 @@ class Run:
             except Exception as e:
                 print(f"  ! Steam: {type(e).__name__}")
         if not candidates:
-            for o in others:
-                if o["trust"] != "osint" or not post["inside_ukraine_strike"]:
-                    sources.open_article(o)
-                    candidates += o["media"][:2]
+            for o in same:
+                sources.open_article(o)
+                candidates += o["media"][:2]
         files = self.media_for(channel, st, post, candidates)
 
         if item["kind"] == "deal":
