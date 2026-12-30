@@ -3,54 +3,6 @@
  "channels": {
   "front": {
    "scores": {
-    "https://www.pravda.com.ua/news/2026/12/29/8069839/": [
-     0,
-     1798517121.70269
-    ],
-    "https://t.me/kpszsu/108512": [
-     0,
-     1798517121.70269
-    ],
-    "https://t.me/kpszsu/108510": [
-     0,
-     1798517121.70269
-    ],
-    "https://t.me/kpszsu/108509": [
-     0,
-     1798517121.70269
-    ],
-    "https://t.me/kpszsu/108508": [
-     0,
-     1798517121.70269
-    ],
-    "https://t.me/kpszsu/108507": [
-     0,
-     1798517121.70269
-    ],
-    "https://www.pravda.com.ua/news/2026/12/29/8069837/": [
-     0,
-     1798517121.70269
-    ],
-    "https://t.me/kpszsu/108506": [
-     0,
-     1798517121.70269
-    ],
-    "https://t.me/kpszsu/108505": [
-     0,
-     1798517121.70269
-    ],
-    "https://t.me/kpszsu/108504": [
-     0,
-     1798517121.70269
-    ],
-    "https://www.pravda.com.ua/news/2026/12/29/8069836/": [
-     0,
-     1798517121.70269
-    ],
-    "https://www.pravda.com.ua/news/2026/12/29/8069835/": [
-     0,
-     1798517121.70269
-    ],
     "https://www.radiosvoboda.org/a/news-drony-rf-povitrjani-syly/33929762.html": [
      0,
      1798523703.772621
@@ -5693,7 +5645,7 @@
      1798659554.19183
     ],
     "https://www.pravda.com.ua/news/2026/12/30/8070158/": [
-     9,
+     0,
      1798659554.19183
     ],
     "https://t.me/kpszsu/109099": [
@@ -5787,6 +5739,50 @@
     "https://armyinform.com.ua/2026/12/30/vijskovo-morski-syly-povidomyly-pro-znyshhennya-rosijskogo-su-34/": [
      7,
      1798659554.19183
+    ],
+    "https://censor.net/ua/news/4041490/henshtab-pro-sytuatsiiu-na-fronti-vidbulosia-99-boiezitknen-za-dobu": [
+     6,
+     1798662304.650359
+    ],
+    "https://t.me/Tsaplienko/104318": [
+     6,
+     1798662304.650359
+    ],
+    "https://censor.net/ua/news/4041489/bloherku-yaka-poshyriuvala-prorosiiski-naratyvy-ta-bula-pid-chas-sutychok-u-borshchahivtsi-pomityly": [
+     0,
+     1798662304.650359
+    ],
+    "https://t.me/GeneralStaffZSU/43330": [
+     6,
+     1798662304.650359
+    ],
+    "https://censor.net/ua/news/4041488/rosiiskyi-dron-vluchyv-u-kvartyru-v-khersoni-poraneno-12-denne-nemovlia-ta-dvokh-doroslykh": [
+     0,
+     1798662304.650359
+    ],
+    "https://www.radiosvoboda.org/a/news-minenerho-rezhym-prypynennia-vohniu-obiekty-enerhetyky/33930971.html": [
+     5,
+     1798662304.650359
+    ],
+    "https://t.me/insiderUKR/141635": [
+     0,
+     1798662304.650359
+    ],
+    "https://www.pravda.com.ua/news/2026/12/30/8070160/": [
+     0,
+     1798662304.650359
+    ],
+    "https://t.me/Tsaplienko/104317": [
+     5,
+     1798662304.650359
+    ],
+    "https://t.me/insiderUKR/141634": [
+     5,
+     1798662304.650359
+    ],
+    "https://t.me/Tsaplienko/104316": [
+     0,
+     1798662304.650359
     ]
    },
    "media": [
@@ -5823,7 +5819,8 @@
     "https://cdn4.telesco.pe/file/nvU__2H_E0M9HlefByvxxHIP_9zbxcD4smrxQBwaa_yDw-pIbW34k--ZpXo0zQssbeN1I5kOxuNjXFQZ5Cp1iHBhDp-pYlkJcGtQO3Aho1isx82-H3p6SH1oh54J3PEeidcP07410xsyFZJthkE2FsasXumM4VHj5VDGBGdtXq_RcYik1Nw-PCsWjAJEAeAYjqZHXwTXibn6EIv3uP5Tdoi4qD9r2K1TpVwOzQJ5_A5-rvYPimEM-dk-CZCLaTnudzX9NnehIgE5k9MvXDlOEblQbhyqtpQ52p9RkNmURk1oj_PikJIoou-Ky1gYDHjI7zDQHL00wYupN5OOsETuFA.jpg",
     "https://cdn4.telesco.pe/file/AWceOLFTzT7-syJQmlp8_otsZ1tLhjYIk24yGEqz-vxVtYyHw7K608xO1cozPDSEhIj78g518GphlSV8iJ9kcOY9tFQXhriOetSTd-uSTrHc-3yawMCaOKitbRDY7QVJ6oJZfk32-FQesiepmgxlBs3RIO83U77o2RApahoPrkb9PiwDN2RYyORPb0SiHXKgTyWNtlN--YN0orq1V68ln2F5FatpMP52XitmtLefSiMjBQgr2x0PdrPxUhz39WxD3DVmyx0q1VcHLrzC_fLWhBLnmegvEDgjHj4wV6__yueJcgtX3hLwj7PH-YDRbX4m-0o7XvNGqV3N25Bp4D_RyA.jpg",
     "https://images.cnscdn.com/d/6/3/6/d6365f92d2cef2dcd1545af233517353/1200x630.jpg",
-    "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/9/5/987408/950b377debce9d16353234a5c9549e90.jpeg"
+    "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/9/5/987408/950b377debce9d16353234a5c9549e90.jpeg",
+    "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/2/5/987409/2512b21425411c5dd27b2433f3d16eca.jpeg"
    ],
    "lessons": [
     "https://sprotyvg7.com.ua/lesson/rozvidka-ta-skladannya-sxem-miscevosti",
@@ -5835,9 +5832,9 @@
    ],
    "games": [],
    "day": "2026-12-30",
-   "count": 21,
+   "count": 22,
    "deals": 0,
-   "last": 1798659554.19183,
+   "last": 1798662304.650359,
    "lesson_tries": [
     "2026-12-30",
     1
@@ -5846,138 +5843,6 @@
   },
   "ukraine": {
    "scores": {
-    "https://suspilne.media/1471048-kitaj-zasudiv-amerikanski-udari-po-kubi/": [
-     0,
-     1798517121.70269
-    ],
-    "https://tsn.ua/svit/tramp-vlashtuvav-udar-po-kubi-ne-prosto-tak-ekspert-nazvav-spravzniu-metu-prezydenta-ssha-3254987.html": [
-     6,
-     1798517121.70269
-    ],
-    "https://tsn.ua/ukrayina/do-ukrayinm-yde-anomalne-teplo-do-16-iakoiu-bude-pohoda-naprykintsi-hrudnia-ta-na-pochatku-sichnia-3254827.html": [
-     0,
-     1798517121.70269
-    ],
-    "https://styler.rbc.ua/rus/horoscopes/taro-goroskop-29-grudnya-shcho-varto-zrobiti-1798460974.html": [
-     0,
-     1798517121.70269
-    ],
-    "https://www.ukrinform.ua/rubric-vidbudova/4199773-na-trasi-kiiv-cop-zapracuvali-novi-svitlofori.html": [
-     0,
-     1798517121.70269
-    ],
-    "https://nv.ua/ukr/ukraine/events/ukrajinska-balistika-fp-7-i-sapsan-jiji-perspektivi-grabskiy-pro-raketi-yaki-zminyat-trend-viyni-50671564.html": [
-     5,
-     1798517121.70269
-    ],
-    "https://interfax.com.ua/news/general/1259000.html": [
-     0,
-     1798517121.70269
-    ],
-    "https://www.pravda.com.ua/news/2026/12/29/8069839/": [
-     0,
-     1798517121.70269
-    ],
-    "https://www.ukrinform.ua/rubric-regions/4199728-dbr-ogolosilo-pidozru-ocilniku-prokuraturi-dnr-akij-dobivavsa-dovicnogo-dla-ukrainskih-polonenih.html": [
-     6,
-     1798517121.70269
-    ],
-    "https://www.rbc.ua/rus/news/poniya-pomitila-bilya-svoyih-ostroviv-viyskovi-1798512586.html": [
-     6,
-     1798517121.70269
-    ],
-    "https://interfax.com.ua/news/general/1258998.html": [
-     6,
-     1798517121.70269
-    ],
-    "https://styler.rbc.ua/rus/trends/ke-sogodni-svyato-shcho-vidznachayut-ukrayini-1798489040.html": [
-     0,
-     1798517121.70269
-    ],
-    "https://tsn.ua/politika/u-yevropi-spalakhnuv-novyy-konflikt-cherez-rosiiu-tusk-publichno-prysoromyv-fitso-3254983.html": [
-     5,
-     1798517121.70269
-    ],
-    "https://www.ukrinform.ua/rubric-regions/4199766-u-dnipri-likari-vratuvali-odnoricnu-ditinu-vazko-travmovanu-vnaslidok-rosijskoi-ataki.html": [
-     5,
-     1798517121.70269
-    ],
-    "https://t.me/suspilnenews/81809": [
-     5,
-     1798517121.70269
-    ],
-    "https://www.pravda.com.ua/news/2026/12/29/8069837/": [
-     6,
-     1798517121.70269
-    ],
-    "https://tsn.ua/other/batareia-trymatyme-zariad-udvichi-dovshe-shcho-treba-zrobyty-zi-smartfonom-3254995.html": [
-     0,
-     1798517121.70269
-    ],
-    "https://nv.ua/ukr/food/eat/doglyad-za-kuryami-vzimku-yak-zabezpechiti-vodu-korm-i-ventilyaciyu-v-kurniku-50671320.html": [
-     0,
-     1798517121.70269
-    ],
-    "https://tsn.ua/other/try-oryhinalni-salaty-z-pekinskoiu-kapustoiu-na-novorichnyy-stil-prosti-retsepty-3254903.html": [
-     0,
-     1798517121.70269
-    ],
-    "https://www.ukrinform.ua/rubric-society/4199770-u-kiberpolicii-nadali-rekomendacii-batkam-ak-uberegti-ditej-vid-onlajnzagroz.html": [
-     0,
-     1798517121.70269
-    ],
-    "https://nv.ua/ukr/world/geopolitics/kuba-ne-maye-droniv-zdatnih-tochno-atakuvati-cili-u-ssha-ocinki-rozvidki-50671579.html": [
-     5,
-     1798517121.70269
-    ],
-    "https://www.pravda.com.ua/news/2026/12/29/8069836/": [
-     5,
-     1798517121.70269
-    ],
-    "https://www.ukrinform.ua/rubric-ato/4199771-minoboroni-ta-brave1-pracuut-nad-posilennam-zahistu-nrk-vid-fpv-ta-molnij.html": [
-     5,
-     1798517121.70269
-    ],
-    "https://tsn.ua/ato/rosiiany-zakhopyly-selo-za-20-kilometriv-vid-frontu-u-zsu-vykryly-brekhniu-voroha-3254979.html": [
-     0,
-     1798517121.70269
-    ],
-    "https://www.rbc.ua/rus/news/mzs-nazvali-reketom-sprobu-rosiyi-otrimati-1798511655.html": [
-     6,
-     1798517121.70269
-    ],
-    "https://sport.nv.ua/ukr/other-sport/mihael-shumaher-skandali-pislya-tragediji-v-alpah-ohoronec-vikrav-foto-a-shi-stvoriv-interv-yu-50671482.html": [
-     0,
-     1798517121.70269
-    ],
-    "https://www.ukrinform.ua/rubric-ato/4199559-hocu-zit-i-1j-okremij-sturmovij-polk-zapustili-proekt-dla-zdaci-vijskovih-rf-u-polon.html": [
-     0,
-     1798517121.70269
-    ],
-    "https://nv.ua/ukr/ukraine/politics/bronyuvannya-vid-mobilizaciji-shcho-zminitsya-naslidki-ta-yaki-perspektivi-zaluzhnogo-novini-ukrajini-50671444.html": [
-     6,
-     1798517121.70269
-    ],
-    "https://www.ukrinform.ua/rubric-society/4199764-na-bukovini-za-ucasti-oleni-zelenskoi-vidkrili-drugu-v-ukraini-simejnu-domivku.html": [
-     0,
-     1798517121.70269
-    ],
-    "https://suspilne.media/1471047-vidanna-golos-ameriki-zakrite-trampom-castkovo-vidnovilo-robotu-cerez-ataku-na-kubu/": [
-     5,
-     1798517121.70269
-    ],
-    "https://tsn.ua/svit/pislia-udariv-po-kubi-tramp-vybukhnuv-pohrozamy-na-adresu-shche-odniyeyi-krayiny-3254975.html": [
-     6,
-     1798517121.70269
-    ],
-    "https://www.pravda.com.ua/news/2026/12/29/8069835/": [
-     5,
-     1798517121.70269
-    ],
-    "https://www.ukrinform.ua/rubric-world/4199762-u-cehii-tema-vijni-v-ukraini-postupaetsa-problemi-konfliktiv-miz-blizkimi-ludmi.html": [
-     0,
-     1798517121.70269
-    ],
     "https://www.ukrinform.ua/rubric-regions/4199791-udar-po-sostkinskij-gromadi-zaginuli-troe-ludej-vosmero-postrazdalih.html": [
      0,
      1798523703.772621
@@ -18193,7 +18058,7 @@
      1798659554.19183
     ],
     "https://interfax.com.ua/news/general/1260188.html": [
-     9,
+     0,
      1798659554.19183
     ],
     "https://www.ukrinform.ua/rubric-regions/4200471-u-slovansku-rosiani-atakuvali-dronom-mikroavtobus-patero-poranenih.html": [
@@ -18439,6 +18304,178 @@
     "https://t.me/insiderUKR/141585": [
      0,
      1798659554.19183
+    ],
+    "https://interfax.com.ua/news/general/1260203.html": [
+     5,
+     1798662304.650359
+    ],
+    "https://interfax.com.ua/news/general/1260201.html": [
+     6,
+     1798662304.650359
+    ],
+    "https://t.me/uniannet/211243": [
+     6,
+     1798662304.650359
+    ],
+    "https://life.nv.ua/ukr/krasota-i-moda/trendi-manikyuru-2027-yaki-kolori-ta-vizerunki-obrati-ideji-dlya-korotkih-i-dovgih-nigtiv-foto-50671140.html": [
+     0,
+     1798662304.650359
+    ],
+    "https://www.ukrinform.ua/rubric-regions/4200478-u-kievi-40-buvetiv-pidednali-do-generatoriv.html": [
+     6,
+     1798662304.650359
+    ],
+    "https://www.rbc.ua/rus/news/kim-chen-in-obitsyae-rosiyi-povnu-pidtrimku-1798661742.html": [
+     7,
+     1798662304.650359
+    ],
+    "https://nv.ua/ukr/ukraine/politics/kontrsposterezhennya-dlya-kravchenka-ta-arahamiji-organizovuvav-vyazmikin-z-grupi-monako-tkach-50672147.html": [
+     5,
+     1798662304.650359
+    ],
+    "https://sport.nv.ua/ukr/football/dzheyms-bidl-zabiv-gol-za-birmingem-golkiper-vidznachivsya-v-matchi-z-kardiff-siti-50672191.html": [
+     0,
+     1798662304.650359
+    ],
+    "https://www.ukrinform.ua/rubric-regions/4200477-vnaslidok-obstrilu-centru-hersona-postrazdali-troe-doroslih-ta-12denne-nemovla.html": [
+     0,
+     1798662304.650359
+    ],
+    "https://t.me/novynylive/226132": [
+     5,
+     1798662304.650359
+    ],
+    "https://interfax.com.ua/news/general/1260199.html": [
+     6,
+     1798662304.650359
+    ],
+    "https://nv.ua/ukr/blogs/shcho-podivitisya-naykrashchi-filmi-2026-roku-na-dumku-eksperta-drami-gorori-animaciya-50672163.html": [
+     0,
+     1798662304.650359
+    ],
+    "https://tsn.ua/svit/cherez-rybu-tsile-selyshche-zalyshylosia-bez-svitla-iak-take-mozlyvo-video-3256711.html": [
+     5,
+     1798662304.650359
+    ],
+    "https://t.me/suspilnenews/81947": [
+     8,
+     1798662304.650359
+    ],
+    "https://www.ukrinform.ua/rubric-world/4200319-avstria-nazvala-tri-prioriteti-svogo-clenstva-v-radi-bezpeki-oon.html": [
+     0,
+     1798662304.650359
+    ],
+    "https://t.me/uniannet/211242": [
+     7,
+     1798662304.650359
+    ],
+    "https://interfax.com.ua/news/general/1260195.html": [
+     5,
+     1798662304.650359
+    ],
+    "https://tsn.ua/glamur/donka-mera-dnipra-filatova-vahitna-pervistkom-i-pokazala-pomitno-okruhlyy-zyvotyk-3256719.html": [
+     0,
+     1798662304.650359
+    ],
+    "https://t.me/novynylive/226131": [
+     6,
+     1798662304.650359
+    ],
+    "https://interfax.com.ua/news/general/1260194.html": [
+     7,
+     1798662304.650359
+    ],
+    "https://tsn.ua/ukrayina/chy-zmoze-rf-rozdilyty-enerhosystemu-ukrayiny-na-livyy-i-pravyy-berehy-ekspert-otsinyv-zahrozu-3256715.html": [
+     6,
+     1798662304.650359
+    ],
+    "https://sport.nv.ua/ukr/football/chelsi-zaboroniv-gravcyam-i-spivrobitnikam-klubu-grati-u-fentezi-futbol-cherez-vitik-informaciji-50672190.html": [
+     0,
+     1798662304.650359
+    ],
+    "https://sport.nv.ua/ukr/other-sport/magnus-karlsen-vigrav-chempionat-svitu-z-blicu-2026-50672188.html": [
+     0,
+     1798662304.650359
+    ],
+    "https://t.me/ukrpravda_news/88654": [
+     7,
+     1798662304.650359
+    ],
+    "https://www.radiosvoboda.org/a/news-minenerho-rezhym-prypynennia-vohniu-obiekty-enerhetyky/33930971.html": [
+     7,
+     1798662304.650359
+    ],
+    "https://www.ukrinform.ua/rubric-regions/4200473-zagarbniki-vdarili-po-kompleksu-vidpocinku-v-zaporizzi-e-postrazdalij.html": [
+     6,
+     1798662304.650359
+    ],
+    "https://nv.ua/ukr/ukraine/politics/shmigal-pro-ataku-na-energetiku-30-grudnya-rosiya-bila-po-ges-i-pidstanciyah-50672186.html": [
+     7,
+     1798662304.650359
+    ],
+    "https://t.me/novynylive/226130": [
+     7,
+     1798662304.650359
+    ],
+    "https://t.me/insiderUKR/141635": [
+     7,
+     1798662304.650359
+    ],
+    "https://www.rbc.ua/rus/news/rosiyskiy-dron-vdariv-kvartiri-tsentri-hersona-1798659583.html": [
+     0,
+     1798662304.650359
+    ],
+    "https://www.pravda.com.ua/news/2026/12/30/8070160/": [
+     7,
+     1798662304.650359
+    ],
+    "https://www.eurointegration.com.ua/news/2026/12/30/7253087/": [
+     5,
+     1798662304.650359
+    ],
+    "https://nv.ua/ukr/ukraine/events/obmin-polonenimi-30-grudnya-biyci-azovu-ne-povernulis-dodomu-50672184.html": [
+     7,
+     1798662304.650359
+    ],
+    "https://t.me/novynylive/226129": [
+     5,
+     1798662304.650359
+    ],
+    "https://t.me/uniannet/211241": [
+     7,
+     1798662304.650359
+    ],
+    "https://nv.ua/ukr/ukraine/events/ataka-na-herson-30-grudnya-novonarodzhennaya-divchinka-otrimala-tyazhki-travmi-vnaslidok-udaru-rf-50672189.html": [
+     0,
+     1798662304.650359
+    ],
+    "https://t.me/truexanewsua/151380": [
+     7,
+     1798662304.650359
+    ],
+    "https://tsn.ua/politika/budanov-vidpoviv-chy-zakinchytsia-viyna-2027-roku-3256707.html": [
+     0,
+     1798662304.650359
+    ],
+    "https://t.me/insiderUKR/141634": [
+     7,
+     1798662304.650359
+    ],
+    "https://www.rbc.ua/rus/news/genshtabi-zsu-zvernulis-ukrayintsiv-pered-1798659434.html": [
+     6,
+     1798662304.650359
+    ],
+    "https://sport.nv.ua/ukr/football/yamal-mendesh-zayaviv-shcho-vinger-provede-vsyu-kar-yeru-v-barseloni-50672187.html": [
+     0,
+     1798662304.650359
+    ],
+    "https://techno.nv.ua/ukr/popscience/davni-igrashki-viyavili-u-skelnih-grobnicyah-sogmatara-znahidki-bronzovoji-dobi-50672015.html": [
+     5,
+     1798662304.650359
+    ],
+    "https://nv.ua/ukr/ukraine/events/obmin-polonenimi-mizh-ukrajinoyu-ta-rf-350-zahisnikiv-vzhe-povernulisya-dodomu-50672185.html": [
+     7,
+     1798662304.650359
     ]
    },
    "media": [
@@ -18487,14 +18524,15 @@
     "https://www.rbc.ua/static/img/_/b/_blekaut_foto_vitaliy_nosach_rbk_ukrayina_94_898bb34570fd6a137f30f917dd12ac05_1300x820.jpg",
     "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/4/3/987270/434b8e73ad35e6016a18bb0326c5e919.jpeg",
     "https://ichef.bbci.co.uk/news/1200/branded_ukrainian/cca3/live/0cbe6b30-0474-11f2-922a-7dfd0ce134df.jpg",
-    "https://cdn4.telesco.pe/file/VThnsRv0X8G89kef_Xcnc8_Lh2BxSxEzU83UBORJHF9mHN28dEC8oMBmEboeZdGNhsq4nkbbp6MclGFVDTqTRKDkuLX9h1_-ezOrvDk01zy6ORTBC7fP2r6GTUehDMsKoiXYXVH-dMaNN4FVLQ8HqY0QdwsCM4LjYh1LZnzHXB3poy3PayvTV_w4EcnG60zizzHRkTSWa0FSl4pg1BMtB3VYMXC40iPPAL5hiMql4_EOC-ni2JfMCBBKQ5Wpp1J537c0iNuv1F8D4txA8zAPngnmfiDbptdq693MLJwP3s1BIWhOOYyLsZn1NVFdC14bZrEbvIULgUX80bu1qgHJ7g.jpg"
+    "https://cdn4.telesco.pe/file/VThnsRv0X8G89kef_Xcnc8_Lh2BxSxEzU83UBORJHF9mHN28dEC8oMBmEboeZdGNhsq4nkbbp6MclGFVDTqTRKDkuLX9h1_-ezOrvDk01zy6ORTBC7fP2r6GTUehDMsKoiXYXVH-dMaNN4FVLQ8HqY0QdwsCM4LjYh1LZnzHXB3poy3PayvTV_w4EcnG60zizzHRkTSWa0FSl4pg1BMtB3VYMXC40iPPAL5hiMql4_EOC-ni2JfMCBBKQ5Wpp1J537c0iNuv1F8D4txA8zAPngnmfiDbptdq693MLJwP3s1BIWhOOYyLsZn1NVFdC14bZrEbvIULgUX80bu1qgHJ7g.jpg",
+    "https://static.nv.ua/shared/system/Article/posters/003/430/021/original/2df5f040dccb0dc64b9ba52b46162c20.png"
    ],
    "lessons": [],
    "games": [],
    "day": "2026-12-30",
-   "count": 22,
+   "count": 23,
    "deals": 0,
-   "last": 1798659554.19183
+   "last": 1798662304.650359
   },
   "finance": {
    "scores": {
@@ -21732,6 +21770,10 @@
     "https://www.gamesradar.com/games/final-fantasy/final-fantasy-7-lead-who-suggested-the-jrpgs-famous-death-worried-that-hed-done-the-wrong-thing-but-the-devs-didnt-want-to-see-any-more-fake-outs/": [
      0,
      1798656766.16934
+    ],
+    "https://www.ign.com/articles/first-playstation-plus-games-for-2027-confirmed": [
+     6,
+     1798662304.650359
     ]
    },
    "media": [
@@ -21769,16 +21811,6 @@
   }
  },
  "published": [
-  {
-   "ch": "Front Tribune | Фронт України",
-   "title": "Генштаб: у ніч на 28 грудня уражено «Панцирь-С2» біля Адлера, дронопорт у Донецьку та живу силу біля Рубленого.",
-   "ts": 1798487557.05681
-  },
-  {
-   "ch": "Finance Tribune | Фінанси України",
-   "title": "Умови гранту «Власна справа 2.0»: до 2,5 млн грн на масштабування бізнесу, до 500 тис. на старт",
-   "ts": 1798487557.05681
-  },
   {
    "ch": "Front Tribune | Фронт України",
    "title": "Вечірнє зведення Генштабу за 28.12: 156 боїв за добу, 37 на Покровському напрямку.",
@@ -22218,6 +22250,16 @@
    "ch": "Ukraine Tribune | Новини України",
    "title": "Генштаб: 30 грудня о 23:01 починається новорічний режим припинення вогню до 1 січня.",
    "ts": 1798659554.19183
+  },
+  {
+   "ch": "Front Tribune | Фронт України",
+   "title": "Генштаб: 30 грудня о 23:01 починається новорічне припинення вогню до 23:01 1 січня.",
+   "ts": 1798662304.650359
+  },
+  {
+   "ch": "Ukraine Tribune | Новини України",
+   "title": "30 грудня дрон рф влучив у квартиру в центрі Херсона: поранені 12-денна дівчинка і троє дорослих",
+   "ts": 1798662304.650359
   }
  ]
 }
