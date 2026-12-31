@@ -3,78 +3,6 @@
  "channels": {
   "front": {
    "scores": {
-    "https://censor.net/ua/news/4041278/kharkiv-ta-oblast-povnistiu-znestrumleni-miskrada": [
-     0,
-     1798608632.995558
-    ],
-    "https://www.pravda.com.ua/news/2026/12/30/8070012/": [
-     6,
-     1798608632.995558
-    ],
-    "https://t.me/kpszsu/108880": [
-     0,
-     1798608632.995558
-    ],
-    "https://t.me/kpszsu/108879": [
-     0,
-     1798608632.995558
-    ],
-    "https://t.me/operativnoZSU/229680": [
-     0,
-     1798608632.995558
-    ],
-    "https://www.radiosvoboda.org/a/news-apostol-zaporizhzhya-kaby/33930274.html": [
-     6,
-     1798608632.995558
-    ],
-    "https://censor.net/ua/news/4041277/bilsha-chastyna-odesy-bez-svitla-tepla-ta-vody-cherez-vorozhi-obstrily": [
-     0,
-     1798608632.995558
-    ],
-    "https://t.me/operativnoZSU/229679": [
-     5,
-     1798608632.995558
-    ],
-    "https://t.me/insiderUKR/141552": [
-     0,
-     1798608632.995558
-    ],
-    "https://censor.net/ua/news/4041276/blekaut-v-kryvomu-rozi-svitlo-pochaly-povertaty-ale-ye-velyki-strybky-napruhy": [
-     6,
-     1798608632.995558
-    ],
-    "https://www.pravda.com.ua/news/2026/12/30/8070011/": [
-     7,
-     1798608632.995558
-    ],
-    "https://www.radiosvoboda.org/a/news-obmin-viyskovopolonenymy/33930500.html": [
-     0,
-     1798608632.995558
-    ],
-    "https://censor.net/ua/news/4041275/vybukh-bilia-aerodromu-khanska-v-adyhei-ymovirno-poshkodzheno-systemu-ppo-zmi": [
-     0,
-     1798608632.995558
-    ],
-    "https://www.pravda.com.ua/news/2026/12/30/8070010/": [
-     6,
-     1798608632.995558
-    ],
-    "https://t.me/operativnoZSU/229678": [
-     5,
-     1798608632.995558
-    ],
-    "https://www.pravda.com.ua/news/2026/12/30/8070009/": [
-     0,
-     1798608632.995558
-    ],
-    "https://censor.net/ua/news/4041274/vtraty-voroha-na-30-hrudnia-minus-2-144-okupanty-12-bbm-2-rszv-ta-30-artsystem-za-dobu": [
-     6,
-     1798608632.995558
-    ],
-    "https://www.radiosvoboda.org/a/news-boryspil-ataka-rf/33930494.html": [
-     7,
-     1798608632.995558
-    ],
     "https://censor.net/ua/news/4041283/rf-atakuvala-kyiv-dronamy-u-dniprovskomu-raioni-postrazhdala-liudyna-poshkodzheno-avtivky": [
      7,
      1798611932.297268
@@ -4852,6 +4780,54 @@
     "https://t.me/operativnoZSU/229849": [
      7,
      1798750733.61326
+    ],
+    "https://censor.net/ua/news/4041637/zelenskyi-vystupaie-iz-novorichnym-zvernenniam-do-ukraintsiv": [
+     0,
+     1798753180.270861
+    ],
+    "https://t.me/insiderUKR/141671": [
+     0,
+     1798753180.270861
+    ],
+    "https://censor.net/ua/news/4041649/raketnyi-kompleks-neptun-u-hirliandakh-zdiisnyv-sviatkovyi-pusk-novorichne-pryvitannia-vid-vms-zsu": [
+     6,
+     1798753180.270861
+    ],
+    "https://www.radiosvoboda.org/a/news-bilorus-perelik-kiberzlochyniv-dyskredytatsia-lukashenka/33931419.html": [
+     0,
+     1798753180.270861
+    ],
+    "https://censor.net/ua/news/4041648/viriu-shcho-ukraintsi-u-2027-rotsi-nareshti-pochuiut-bazhane-viina-zakinchylas-zaluzhnyi": [
+     0,
+     1798753180.270861
+    ],
+    "https://censor.net/ua/news/4041647/stolychni-patrulni-pratsiuiut-u-posylenomu-rezhymi-kyian-zaklykaly-dotrymuvatysia-pravyl-v": [
+     0,
+     1798753180.270861
+    ],
+    "https://t.me/Tsaplienko/104357": [
+     0,
+     1798753180.270861
+    ],
+    "https://t.me/landforcesofukraine/34994": [
+     0,
+     1798753180.270861
+    ],
+    "https://censor.net/ua/news/4041646/my-maiemo-tisni-krovni-uzy-si-tszinpin-u-novorichnomu-zvernenni-zaklykav-taivan-do-vozziednannia": [
+     0,
+     1798753180.270861
+    ],
+    "https://t.me/operativnoZSU/229851": [
+     0,
+     1798753180.270861
+    ],
+    "https://www.pravda.com.ua/news/2026/12/31/8070302/": [
+     7,
+     1798753180.270861
+    ],
+    "https://www.radiosvoboda.org/a/news-komanduvannia-zsu-96-boiezitknen-protiahom-dnia/33931417.html": [
+     7,
+     1798753180.270861
     ]
    },
    "media": [
@@ -4906,7 +4882,9 @@
     "https://cdn4.telesco.pe/file/iM3Y2DJtou1XcK5Ae-VSJMDj-5Lkog5SJS54E0e-MIyW2h8H8vy6c35FTqKzmi5M6th3vdagxrJBidks7rRHvMFv1msc9CSZCZ9qQ5TdYAyfztDiUZhK2Zd_fFMXlszzAxBXZKWZLcRhNulWK54VtHXDJvNig9jXuhxzdpEB32KMC-FpXDaqh05r72XcDpnKWeBSwUHieXp7SdJwP1iYwFVDZ_nkOur9B4EvO4mjmyS_ulqIGMJNFeLLWYqwtrIfnAWgVtEqIHM7Vn9h97PbGRVqN1t55ol5C2MbhUOhGv8qSgIvSudp6D6VOaGzul0ULVV3cOu6JFqZaH6rqyD1XQ.jpg",
     "https://cdn4.telesco.pe/file/VBK_6ccflKuFBgRpnOV27TA9lBPwgwjamzzAekoABlKpVcQ1kYOQErtbAicJ7dGVOkfzsmD1wVrPJlqDqLI-yLlP1LVJPhZAqzoRn2AbghJOzGLx67FPkD2Nc4Zowc9oJxxWiyLDSRmP80ANqxODPgMFKQT3jCzS4qrIMQKtJmi3oH4RN7NW1rMcOySHg9-PVEudCqy-078YYhlFUIoRyrkvK9fbrrZjuffzDWSXLB-_1vpxXO1OePbyG5szMIGOCTsYbv6LvjZnoUCoHt_NBq_gkmlqHVNrwXA2g9gax5Wgd_sPGAbytmhkbLuiHq2jqxgfVoYMugvU92KjoLPTaw.jpg",
     "https://cdn4.telesco.pe/file/l9nYOkQZ1KDvwafdYYak9HRyGm5SRYnn1qvTk2xmjlFi7PKRgteRX6HlEBKDYTtfoGbX613EyVWBdoiXTsqJ295G47n89F7fF7MIIwWCn78F5NK0VWs0C1nWVEpk8mVXjcEoIRV65G07t61RJXX8DWBjFq5hugDbLBUHJxxagF_141ZjbqWZfceGR0o1Incz-k8M-fu2-F6H1Dka9rTDNCD6Xjpb0rxNo4UwmVsmxy0bvIXZSWqKzvkm3ue7BHjOMIdlLUl5YD-P6GgIaQOuCWbUJPeBjqf8sbE8RygSS4NI3h5HHx7_SuNb1ERxdhugiuJ1ddPrgSr8ssIWHDej3Q.jpg",
-    "https://cdn4.telesco.pe/file/cvPvVHlkGxgTLN0IUTSJqr4XelM9ib_7Um7r-J9arsi8lvH87PGNTctiOwiCajCHWVTmySVomgOjFQM2aUZ6gmE9BJ_LCSSCG1UKUlEPXixijbfJBLIYnDFt7pc2XULZ7SHjCSZDq-BPufUuipC81DoKlC5lhTmyksjENKUNpMCx3MuJa6_f2neGua7jCTnVS_0pYEhUojfZyJ3hNmlyJd3PfkoqyRzoqOhsc8AOHE3C2lfevHQdM-mfOD8UAi8Htu8omcDxQ0Vfe-RbDhPw4iWO-55R5e3ULq6ixDvne_s5JvkqXFvl3ttrvfjVBl58vRFreZjb3qr0AELjREm8FA.jpg"
+    "https://cdn4.telesco.pe/file/cvPvVHlkGxgTLN0IUTSJqr4XelM9ib_7Um7r-J9arsi8lvH87PGNTctiOwiCajCHWVTmySVomgOjFQM2aUZ6gmE9BJ_LCSSCG1UKUlEPXixijbfJBLIYnDFt7pc2XULZ7SHjCSZDq-BPufUuipC81DoKlC5lhTmyksjENKUNpMCx3MuJa6_f2neGua7jCTnVS_0pYEhUojfZyJ3hNmlyJd3PfkoqyRzoqOhsc8AOHE3C2lfevHQdM-mfOD8UAi8Htu8omcDxQ0Vfe-RbDhPw4iWO-55R5e3ULq6ixDvne_s5JvkqXFvl3ttrvfjVBl58vRFreZjb3qr0AELjREm8FA.jpg",
+    "https://cdn4.telesco.pe/file/VMAENjS8ZOdLoT-v3QRDleNg6YstQofEPhu8dedmmsmC4LvXcujbsZslwx0A9PJ4CBaDX9D0-1bQ2uvdXISpqeUKOvZEZa48YhQiXRtIUJB8bedBLhLikFPWJersl--5n37jZRtZY657CIE3pEHSEHoyQSyJ1SM1FUjIC9erkVTOvfVCwP4g0EkSC6yCJoMRVkoAxmijxw5YkqhUJyhdvhh4lvNMam8E7dBWDLBoKrcGiI3XPl4N-XJpQ1jF94u4ixzJUWklrfYlIfLNiVimn2qaqUuzJsvWK4gzep8pF2eei9utq5C6yVRh5i5_SXcqRFC0pnpg-E5Ky_dtECO9eg.jpg",
+    "https://cdn4.telesco.pe/file/habbKmbXg3WcHx6XR6jGGn-Jh90xQgbPY4jyO5nYm3OG6RdekucrCT7UsJ7lOFf0aRXFDJB-YB5HYHMi3YqMCvGfQNncICljY9FRDQy-a6nEgScxfCr_en5NFX8ikTcPd15zMmBC5GF-GXEHjyfiD5STdal-1VRj-vmlt05ljgg5C9nO_hKQACnsAQiqmxz8rt41BWNm7-kquLUZR1chqEkpfwPGqbmNAZmkfb8IWthK3DRCF-Z55keSG_nZnHaUNprqF0-XerZ8hlPwUFQT-KBgLYT-6X1sTgLDZbmd-R99qilm2ThfIRiQPqoEe2sXkJ4OFFVFTvXOyAwIzuzDvw.jpg"
    ],
    "lessons": [
     "https://sprotyvg7.com.ua/lesson/rozvidka-ta-skladannya-sxem-miscevosti",
@@ -4919,9 +4897,9 @@
    ],
    "games": [],
    "day": "2026-12-31",
-   "count": 14,
+   "count": 15,
    "deals": 0,
-   "last": 1798745408.40648,
+   "last": 1798753180.270861,
    "lesson_tries": [
     "2026-12-31",
     1
@@ -4930,202 +4908,6 @@
   },
   "ukraine": {
    "scores": {
-    "https://techno.nv.ua/ukr/it-industry/google-pidtverdila-zlom-modeley-gemini-4-hydrogen-i-4-carbon-hakeri-vkrali-kod-50671867.html": [
-     5,
-     1798608632.995558
-    ],
-    "https://t.me/truexanewsua/151288": [
-     0,
-     1798608632.995558
-    ],
-    "https://t.me/uniannet/211139": [
-     7,
-     1798608632.995558
-    ],
-    "https://t.me/suspilnenews/81869": [
-     0,
-     1798608632.995558
-    ],
-    "https://www.pravda.com.ua/news/2026/12/30/8070012/": [
-     6,
-     1798608632.995558
-    ],
-    "https://t.me/novynylive/225988": [
-     6,
-     1798608632.995558
-    ],
-    "https://nv.ua/ukr/food/eat/yaycya-korist-dlya-snidanku-ta-pozhivnist-u-shchodennomu-racioni-50671743.html": [
-     0,
-     1798608632.995558
-    ],
-    "https://t.me/kpszsu/108880": [
-     0,
-     1798608632.995558
-    ],
-    "https://tsn.ua/ukrayina/zrannia-rf-atakuye-dronamy-i-zapustyla-rakety-z-tushok-shcho-vidomo-pro-nebezpeku-mapa-3255971.html": [
-     0,
-     1798608632.995558
-    ],
-    "https://www.ukrinform.ua/rubric-world/4199842-v-estonii-ne-planuut-vvoditi-obovazkovu-vijskovu-sluzbu-dla-zinok-ale-hocut-vnesti-ihni-dani-do-reestru.html": [
-     5,
-     1798608632.995558
-    ],
-    "https://nv.ua/ukr/opinion/geopolitichniy-prognoz-na-2027-rik-do-chogo-prizvede-impichment-trampa-shcho-chekaye-na-rosiyu-ta-ukrajinu-50671805.html": [
-     0,
-     1798608632.995558
-    ],
-    "https://www.rbc.ua/rus/news/droni-atakuvali-okupovaniy-sevastopol-spalahnula-1798607577.html": [
-     5,
-     1798608632.995558
-    ],
-    "https://t.me/kpszsu/108879": [
-     0,
-     1798608632.995558
-    ],
-    "https://t.me/operativnoZSU/229680": [
-     0,
-     1798608632.995558
-    ],
-    "https://interfax.com.ua/news/general/1259586.html": [
-     7,
-     1798608632.995558
-    ],
-    "https://styler.rbc.ua/rus/deliciously/chi-mozhna-zberigati-yizhu-balkoni-vzimku-1798544687.html": [
-     0,
-     1798608632.995558
-    ],
-    "https://www.radiosvoboda.org/a/news-apostol-zaporizhzhya-kaby/33930274.html": [
-     5,
-     1798608632.995558
-    ],
-    "https://t.me/uniannet/211138": [
-     0,
-     1798608632.995558
-    ],
-    "https://t.me/operativnoZSU/229679": [
-     6,
-     1798608632.995558
-    ],
-    "https://t.me/suspilnenews/81868": [
-     0,
-     1798608632.995558
-    ],
-    "https://nv.ua/ukr/food/eat/chomu-zhinki-p-yaniyut-shvidshe-za-cholovikiv-yak-ce-poyasnyuyut-naukovci-ta-shcho-varto-znati-50669976.html": [
-     0,
-     1798608632.995558
-    ],
-    "https://t.me/uniannet/211137": [
-     7,
-     1798608632.995558
-    ],
-    "https://t.me/insiderUKR/141552": [
-     0,
-     1798608632.995558
-    ],
-    "https://t.me/truexanewsua/151287": [
-     0,
-     1798608632.995558
-    ],
-    "https://tsn.ua/ukrayina/masovanyy-obstril-ukrayiny-ta-yoho-naslidky-holovni-novyny-nochi-30-hrudnia-2026-roku-3255967.html": [
-     0,
-     1798608632.995558
-    ],
-    "https://t.me/novynylive/225986": [
-     0,
-     1798608632.995558
-    ],
-    "https://sport.rbc.ua/rus/othersport/p-yat-finaliv-dva-trofeyi-ta-osin-mezhi-provalu-1798576644.html": [
-     0,
-     1798608632.995558
-    ],
-    "https://www.rbc.ua/rus/news/doshch-mokriy-snig-ta-ozheleditsya-koyu-bude-1798564980.html": [
-     0,
-     1798608632.995558
-    ],
-    "https://www.pravda.com.ua/news/2026/12/30/8070011/": [
-     8,
-     1798608632.995558
-    ],
-    "https://nv.ua/ukr/ukraine/events/vtrati-rosiyan-u-tehnici-ta-osobovomu-skladi-novi-dani-vid-genshtabu-zsu-50671881.html": [
-     0,
-     1798608632.995558
-    ],
-    "https://www.ukrinform.ua/rubric-society/4200072-v-ukraini-vikrili-zlocinnu-grupu-aka-osukuvala-gromadan-polsi-za-dopomogou-deepfake.html": [
-     6,
-     1798608632.995558
-    ],
-    "https://tsn.ua/other/bez-dukhovky-i-zayvoho-klopotu-try-deserty-na-novyy-rik-iaki-mozna-pryhotuvaty-zazdalehid-3255815.html": [
-     0,
-     1798608632.995558
-    ],
-    "https://t.me/uniannet/211136": [
-     0,
-     1798608632.995558
-    ],
-    "https://www.radiosvoboda.org/a/news-obmin-viyskovopolonenymy/33930500.html": [
-     0,
-     1798608632.995558
-    ],
-    "https://www.pravda.com.ua/news/2026/12/30/8070010/": [
-     0,
-     1798608632.995558
-    ],
-    "https://www.rbc.ua/rus/news/tsini-azs-30-grudnya-skilki-koshtue-benzin-1798605914.html": [
-     5,
-     1798608632.995558
-    ],
-    "https://www.ukrinform.ua/rubric-world/4199999-u-litvi-zatrimali-patoh-osib-za-pidozrou-u-pidrivi-bezpeki-kraini-ta-dopomogu-rf-obhoditi-sankcii.html": [
-     6,
-     1798608632.995558
-    ],
-    "https://nv.ua/ukr/world/geopolitics/oleksiy-gavrish-stane-poslom-ukrajini-v-ssha-rahmanin-rozpoviv-shcho-pro-nogo-znaye-50671833.html": [
-     6,
-     1798608632.995558
-    ],
-    "https://sport.nv.ua/ukr/other-sport/kora-shumaher-viklyuchaye-sina-devida-zi-spadshchini-konflikt-cherez-odruzhennya-50671875.html": [
-     0,
-     1798608632.995558
-    ],
-    "https://t.me/operativnoZSU/229678": [
-     0,
-     1798608632.995558
-    ],
-    "https://www.ukrinform.ua/rubric-regions/4200160-harkiv-povnistu-znestrumleno-elektrotransport-ne-kursue.html": [
-     0,
-     1798608632.995558
-    ],
-    "https://t.me/novynylive/225984": [
-     5,
-     1798608632.995558
-    ],
-    "https://www.pravda.com.ua/news/2026/12/30/8070009/": [
-     6,
-     1798608632.995558
-    ],
-    "https://www.rbc.ua/rus/news/es-nazvali-tsinichnimi-udari-rosiyi-mizh-1798605409.html": [
-     6,
-     1798608632.995558
-    ],
-    "https://nv.ua/ukr/world/countries/chi-vidpovist-kuba-trampu-viyskovi-ssha-vidstezhuyut-marshrut-santi-ta-pro-shcho-shche-pishut-svitovi-zmi-50671735.html": [
-     0,
-     1798608632.995558
-    ],
-    "https://www.ukrinform.ua/rubric-regions/4199956-sogodni-v-ukraini-ocikuetsa-do-7-na-pivnoci-nevelikij-dos.html": [
-     0,
-     1798608632.995558
-    ],
-    "https://tsn.ua/zbroya/ukrayina-zrobyla-proryv-na-iakyy-chekaly-rokamy-tymochko-rozkryv-shcho-teper-moze-zminytysia-u-viyni-3255951.html": [
-     0,
-     1798608632.995558
-    ],
-    "https://www.radiosvoboda.org/a/news-boryspil-ataka-rf/33930494.html": [
-     0,
-     1798608632.995558
-    ],
-    "https://nv.ua/ukr/world/geopolitics/obmin-polonenimi-ukrajina-rosiya-shche-1400-viyskovih-povernut-dodomu-50671880.html": [
-     0,
-     1798608632.995558
-    ],
     "https://interfax.com.ua/news/general/1259622.html": [
      0,
      1798611932.297268
@@ -17491,6 +17273,118 @@
     "https://suspilne.media/donbas/1472339-nutrii-svini-kiska-ta-sobaki-z-kramatorskogo-rajonu-volonteri-evakuuvali-210-tvarin/": [
      5,
      1798750733.61326
+    ],
+    "https://t.me/uniannet/211319": [
+     7,
+     1798753180.270861
+    ],
+    "https://t.me/novynylive/226260": [
+     7,
+     1798753180.270861
+    ],
+    "https://t.me/insiderUKR/141671": [
+     6,
+     1798753180.270861
+    ],
+    "https://t.me/suspilnenews/82009": [
+     5,
+     1798753180.270861
+    ],
+    "https://www.radiosvoboda.org/a/news-bilorus-perelik-kiberzlochyniv-dyskredytatsia-lukashenka/33931419.html": [
+     5,
+     1798753180.270861
+    ],
+    "https://sport.nv.ua/ukr/football/artem-dovbik-natyaknuv-na-perehid-do-valensiji-peregovori-z-romoyu-50672427.html": [
+     0,
+     1798753180.270861
+    ],
+    "https://suspilne.media/donbas/1472384-pid-cas-ogolosenogo-peremira-31-grudna-v-kramatorskij-gromadi-e-poranenij-vnaslidok-obstrilu/": [
+     7,
+     1798753180.270861
+    ],
+    "https://t.me/novynylive/226259": [
+     0,
+     1798753180.270861
+    ],
+    "https://nv.ua/ukr/ukraine/events/sili-oboroni-ukrajini-zneshkodili-ponad-561-tisyachu-rosiyskih-bpla-u-2026-roci-50672428.html": [
+     5,
+     1798753180.270861
+    ],
+    "https://www.ukrinform.ua/rubric-ato/4200818-ukraina-u-novomu-roci-prodovzit-posiluvati-oboronnu-promislovist-hmara.html": [
+     5,
+     1798753180.270861
+    ],
+    "https://t.me/ukrpravda_news/88690": [
+     7,
+     1798753180.270861
+    ],
+    "https://tsn.ua/other/koly-vesillia-chy-dity-iak-vidpovidaty-na-nezruchni-zapytannia-za-sviatkovym-stolom-shchob-ne-peresvarytysia-3255499.html": [
+     0,
+     1798753180.270861
+    ],
+    "https://t.me/uniannet/211318": [
+     0,
+     1798753180.270861
+    ],
+    "https://t.me/ukrpravda_news/88689": [
+     7,
+     1798753180.270861
+    ],
+    "https://www.rbc.ua/rus/news/zelenskiy-hoche-pidpisati-drone-deal-irlandieyu-1798750217.html": [
+     5,
+     1798753180.270861
+    ],
+    "https://t.me/ukrpravda_news/88688": [
+     5,
+     1798753180.270861
+    ],
+    "https://t.me/novynylive/226258": [
+     6,
+     1798753180.270861
+    ],
+    "https://t.me/operativnoZSU/229851": [
+     0,
+     1798753180.270861
+    ],
+    "https://www.pravda.com.ua/news/2026/12/31/8070302/": [
+     6,
+     1798753180.270861
+    ],
+    "https://suspilne.media/donbas/1472378-troh-bijciv-tro-doneccini-ta-voina-24-ombr-zvilnili-z-polonu-pid-cas-obminu-31-grudna/": [
+     0,
+     1798753180.270861
+    ],
+    "https://www.radiosvoboda.org/a/news-komanduvannia-zsu-96-boiezitknen-protiahom-dnia/33931417.html": [
+     0,
+     1798753180.270861
+    ],
+    "https://www.ukrinform.ua/rubric-world/4200822-kristersson-pripustiv-so-zbita-u-finlandii-rosijska-raketa-mogla-letiti-do-svecii.html": [
+     6,
+     1798753180.270861
+    ],
+    "https://techno.nv.ua/ukr/medicine/klitinne-starinnya-noviy-metod-diagnostiki-za-dopomogoyu-dnk-aptameriv-50672290.html": [
+     0,
+     1798753180.270861
+    ],
+    "https://tsn.ua/other/nohy-shvydko-merznut-tsi-shkarpetky-vzymku-krashche-ne-nosyty-3255167.html": [
+     0,
+     1798753180.270861
+    ],
+    "https://nv.ua/ukr/world/geopolitics/tps-dlya-ukrajinciv-u-ssha-prodovzhili-do-19-kvitnya-2027-shcho-vidomo-50672425.html": [
+     6,
+     1798753180.270861
+    ],
+    "https://nv.ua/ukr/world/geopolitics/kitay-i-rosiya-pogliblennya-viyskovogo-partnerstva-ta-obmin-tehnologiyami-50672426.html": [
+     6,
+     1798753180.270861
+    ],
+    "https://tsn.ua/politika/chy-zakinchytsia-viyna-ta-iakym-bude-svit-2027-roku-velykyy-prohnoz-financial-times-3257427.html": [
+     0,
+     1798753180.270861
+    ],
+    "https://tsn.ua/tsikavinki/iak-finy-perezyvaiut-dovhu-moroznu-zymu-10-zvychok-iaki-varto-zapozychyty-ukrayintsiam-3248011.html": [
+     0,
+     1798753180.270861
     ]
    },
    "media": [
@@ -20649,26 +20543,6 @@
  "published": [
   {
    "ch": "Front Tribune | Фронт України",
-   "title": "Трамп оголосив про новорічне перемир’я з 30 грудня 23:01 та обмін полоненими 700 на 700 30–31 грудня.",
-   "ts": 1798579653.63397
-  },
-  {
-   "ch": "Front Tribune | Фронт України",
-   "title": "29 грудня ввечері група стратегічних бомбардувальників Ту-160 злетіла з аеродрому «Українка»",
-   "ts": 1798579653.63397
-  },
-  {
-   "ch": "Ukraine Tribune | Новини України",
-   "title": "29 грудня у дворі багатоповерхівки в центрі Дніпра сталися вибухи: 1 загиблий, 5 травмованих.",
-   "ts": 1798579653.63397
-  },
-  {
-   "ch": "Ukraine Tribune | Новини України",
-   "title": "Удар російського дрона по гуртожитку в Запоріжжі 29 грудня: 2 загиблих, 9 поранених.",
-   "ts": 1798579653.63397
-  },
-  {
-   "ch": "Front Tribune | Фронт України",
    "title": "29 грудня авіабомба влучила в п'ятиповерхівку в Шахтарському: 1 загибла, 5 постраждалих.",
    "ts": 1798582413.140023
   },
@@ -21156,6 +21030,11 @@
    "ch": "Ukraine Tribune | Новини України",
    "title": "Кількість загиблих після вибухів 12 грудня на заводі «Прва Іскра» в Сербії зросла до 21.",
    "ts": 1798750733.61326
+  },
+  {
+   "ch": "Front Tribune | Фронт України",
+   "title": "Полковник Олександр Борщ очолив 5-ту окрему важку механізовану бригаду замість Руслана Габінета.",
+   "ts": 1798753180.270861
   }
  ]
 }
