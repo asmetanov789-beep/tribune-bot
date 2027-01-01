@@ -3,34 +3,6 @@
  "channels": {
   "front": {
    "scores": {
-    "https://censor.net/ua/news/4041507/ssha-prodovzhuiut-monitorynh-peremyria-mizh-rosiieiu-ta-ukrainoiu-komanduvannia": [
-     5,
-     1798692059.215817
-    ],
-    "https://armyinform.com.ua/2026/12/31/hvylyamy-do-slavy-prolyagaye-bojovyj-shlyah-2-go-bataljonu-brygady-morpihiv-imeni-myhajla-bilynskogo/": [
-     5,
-     1798692059.215817
-    ],
-    "https://t.me/GeneralStaffZSU/43331": [
-     0,
-     1798692059.215817
-    ],
-    "https://censor.net/ua/news/4041506/voroh-maie-prosuvannia-bilia-bilytskoho-na-donechchyni-deepstate": [
-     0,
-     1798692059.215817
-    ],
-    "https://armyinform.com.ua/2026/12/31/zberegty-vyrobnycztvo-sogodni-shhob-rozvynuty-jogo-zavtra-veteran-myhajlo-pysanecz-pro-shamotnu-keramiku-na-sonyachnij-energiyi/": [
-     0,
-     1798692059.215817
-    ],
-    "https://www.pravda.com.ua/news/2026/12/31/8070175/": [
-     0,
-     1798692059.215817
-    ],
-    "https://www.pravda.com.ua/news/2026/12/31/8070174/": [
-     0,
-     1798692059.215817
-    ],
     "https://t.me/dnipropetrovskaODA/34368": [
      0,
      1798695605.783611
@@ -3264,6 +3236,34 @@
     "https://t.me/dsns_telegram/84524": [
      5,
      1798833802.702599
+    ],
+    "https://t.me/Tsaplienko/104397": [
+     0,
+     1798836130.483467
+    ],
+    "https://censor.net/ua/news/4041752/klychko-v-novorichnu-nich-tradytsiino-vidvidav-zakhysnykiv-na-fronti-ta-pryviz-14-500-bezpilotnykiv": [
+     5,
+     1798836130.483467
+    ],
+    "https://censor.net/ua/news/4041751/44-boiezitknennia-zafiksovano-na-peredovii-rf-zdiisnyla-761-obstril": [
+     7,
+     1798836130.483467
+    ],
+    "https://www.radiosvoboda.org/a/news-finliandia-systema-povitranoho-sposterezhennia-nato/33931803.html": [
+     0,
+     1798836130.483467
+    ],
+    "https://www.pravda.com.ua/news/2027/01/01/8070399/": [
+     7,
+     1798836130.483467
+    ],
+    "https://t.me/GeneralStaffZSU/43353": [
+     7,
+     1798836130.483467
+    ],
+    "https://t.me/Tsaplienko/104396": [
+     0,
+     1798836130.483467
     ]
    },
    "media": [
@@ -3353,106 +3353,6 @@
   },
   "ukraine": {
    "scores": {
-    "https://suspilne.media/1472012-aponia-stratila-dvoh-colovikiv-sered-nih-vbivca-19-ludej/": [
-     5,
-     1798692059.215817
-    ],
-    "https://www.ukrinform.ua/rubric-society/4200517-za-tizden-na-grvi-zahvorili-ponad-113-tisac-osib-moz.html": [
-     5,
-     1798692059.215817
-    ],
-    "https://styler.rbc.ua/rus/useful/dityam-invalidnistyu-pidvishchuyut-viplati-1798638184.html": [
-     7,
-     1798692059.215817
-    ],
-    "https://www.rbc.ua/rus/news/materi-p-yatoh-ditey-otrimayut-bilshu-doplatu-1798634730.html": [
-     5,
-     1798692059.215817
-    ],
-    "https://www.ukrinform.ua/rubric-regions/4200508-rosijski-okupanti-zdatni-zabezpeciti-zitlom-lise-koznu-sotu-ditinusirotu-v-lnr-ova.html": [
-     0,
-     1798692059.215817
-    ],
-    "https://www.pravda.com.ua/news/2026/12/31/8070175/": [
-     5,
-     1798692059.215817
-    ],
-    "https://t.me/suspilnenews/81953": [
-     0,
-     1798692059.215817
-    ],
-    "https://tsn.ua/tsikavinki/zamist-olivye-myska-lokshyny-4-zatyshni-ideyi-sviatkuvannia-novoho-roku-z-riznykh-krayin-3255479.html": [
-     0,
-     1798692059.215817
-    ],
-    "https://www.rbc.ua/rus/news/niderlandi-zbuduyut-modulne-mistechko-ukrayintsiv-1798690201.html": [
-     6,
-     1798692059.215817
-    ],
-    "https://tsn.ua/astrologiya/uviydut-u-2027-rik-iz-novymy-mozlyvostiamy-chotyry-znaky-kytayskoho-zodiaku-iakym-usmikhnetsia-dolia-3256579.html": [
-     0,
-     1798692059.215817
-    ],
-    "https://sport.rbc.ua/rus/football/chelsi-vlashtuvav-rozgrom-ostannomu-matchi-1798690070.html": [
-     0,
-     1798692059.215817
-    ],
-    "https://www.ukrinform.ua/rubric-society/4200433-ak-ubezpeciti-pitnu-vodu-pid-cas-avarijnih-vidklucen.html": [
-     6,
-     1798692059.215817
-    ],
-    "https://techno.nv.ua/ukr/medicine/virus-yakiy-ye-mayzhe-v-usih-naukovci-z-yelya-poyasnili-yak-infekciya-zapuskaye-rozsiyaniy-skleroz-50671928.html": [
-     5,
-     1798692059.215817
-    ],
-    "https://tsn.ua/svit/rosiia-vtrachaye-vazlyvoho-pokuptsia-turechchyna-pozbulasia-s-400-i-khoche-otrymaty-f-35-3256823.html": [
-     6,
-     1798692059.215817
-    ],
-    "https://tsn.ua/ukrayina/chy-bude-snih-u-novorichnu-nich-synoptyky-zrobyly-nespodivanyy-prohnoz-pohody-dlia-vsiyeyi-ukrayiny-ta-poperedyly-pro-nebezpeku-3256619.html": [
-     5,
-     1798692059.215817
-    ],
-    "https://tsn.ua/zdorovya/ne-omynayte-yikh-u-mahazyni-8-konserviv-iaki-dopomozut-kontroliuvaty-vysokyy-tysk-3232483.html": [
-     0,
-     1798692059.215817
-    ],
-    "https://styler.rbc.ua/rus/horoscopes/taro-goroskop-31-grudnya-shcho-varto-zrobiti-1798628530.html": [
-     0,
-     1798692059.215817
-    ],
-    "https://www.ukrinform.ua/rubric-regions/4200265-u-krimu-nastupnogo-roku-ne-prijmatimut-ditej-u-sanatorii-j-tabori.html": [
-     0,
-     1798692059.215817
-    ],
-    "https://interfax.com.ua/news/general/1260220.html": [
-     6,
-     1798692059.215817
-    ],
-    "https://sport.rbc.ua/rus/football/liverpul-vidigravsya-0-2-ta-rozgromiv-aston-1798688945.html": [
-     0,
-     1798692059.215817
-    ],
-    "https://nv.ua/ukr/world/geopolitics/novorichne-peremir-ya-ssha-stezhat-za-dotrimannyam-rezhimu-pripinennya-vognyu-mizh-ukrajinoyu-ta-rf-50672212.html": [
-     6,
-     1798692059.215817
-    ],
-    "https://www.pravda.com.ua/news/2026/12/31/8070174/": [
-     0,
-     1798692059.215817
-    ],
-    "https://www.ukrinform.ua/rubric-vidbudova/4200512-agentstvo-vidnovlenna-gotue-do-rekonstrukcii-pat-punktiv-propusku.html": [
-     0,
-     1798692059.215817
-    ],
-    "https://www.rbc.ua/rus/news/pfu-poyasnili-chi-mozhna-oformiti-subsidiyu-1798637967.html": [
-     0,
-     1798692059.215817
-    ],
-    "https://nv.ua/ukr/world/geopolitics/putin-ne-dosyag-strategichnih-ciley-2027-rosiya-vvazhaye-perelomnim-rokom-gricak-novini-ukrajini-50672011.html": [
-     5,
-     1798692059.215817
-    ],
     "https://suspilne.media/kropyvnytskiy/1471975-zminili-grafik-vidklucenna-elektriki-dla-kirovogradsini-na-31-grudna/": [
      6,
      1798695605.783611
@@ -14169,6 +14069,98 @@
     "https://t.me/dsns_telegram/84524": [
      6,
      1798833802.702599
+    ],
+    "https://www.ukrinform.ua/rubric-ato/4201048-na-fronti-stalosa-44-zitknenna-najbilse-na-pokrovskomu-napramku.html": [
+     0,
+     1798836130.483467
+    ],
+    "https://suspilne.media/donbas/1471369-rik-pokazav-so-pocinaemo-zvilnati-ak-zminuvavsa-front-u-2026-mu-j-ukrainski-vijska-zirvali-plani-rosii-video/": [
+     0,
+     1798836130.483467
+    ],
+    "https://t.me/suspilnenews/82042": [
+     7,
+     1798836130.483467
+    ],
+    "https://t.me/ukrpravda_news/88726": [
+     0,
+     1798836130.483467
+    ],
+    "https://t.me/uniannet/211375": [
+     0,
+     1798836130.483467
+    ],
+    "https://tsn.ua/svit/pislia-intsydentu-z-raketoiu-rf-finliandiia-pryyednalasia-do-systemy-ppo-nato-shcho-zminytsia-3257823.html": [
+     6,
+     1798836130.483467
+    ],
+    "https://www.rbc.ua/rus/news/rf-mozhe-perenapraviti-udari-energetitsi-1798834404.html": [
+     6,
+     1798836130.483467
+    ],
+    "https://tsn.ua/ukrayina/rf-vdaryla-dronom-po-avtivtsi-u-velykomu-misti-pid-chas-peremyria-ye-zahyblyy-3257819.html": [
+     7,
+     1798836130.483467
+    ],
+    "https://styler.rbc.ua/rus/holostyak/lyubov-konate-vidpovila-chutki-roman-iz-kravtsovim-1798834848.html": [
+     0,
+     1798836130.483467
+    ],
+    "https://nv.ua/ukr/world/geopolitics/kuba-terminovo-hotila-otrimati-droni-dopomogli-kitay-i-ymovirno-rosiya-50672552.html": [
+     6,
+     1798836130.483467
+    ],
+    "https://www.radiosvoboda.org/a/news-finliandia-systema-povitranoho-sposterezhennia-nato/33931803.html": [
+     6,
+     1798836130.483467
+    ],
+    "https://www.pravda.com.ua/news/2027/01/01/8070399/": [
+     0,
+     1798836130.483467
+    ],
+    "https://www.ukrinform.ua/rubric-sports/4201047-kubok-svitu-z-biatlonu-ogolosili-sklad-komandi-ukraini-na-estafeti-cetvertogo-etapu.html": [
+     0,
+     1798836130.483467
+    ],
+    "https://suspilne.media/sport/1472654-povazati-faniv-ce-obovazok-saudivskij-klub-zasudiv-dii-ekstrenera-sahtara-i-anonsuvav-neobhidni-zahodi/": [
+     0,
+     1798836130.483467
+    ],
+    "https://t.me/ukrpravda_news/88725": [
+     7,
+     1798836130.483467
+    ],
+    "https://suspilne.media/lutsk/1472461-vtrati-volini-u-boah-na-doneccini-polagli-se-cetvero-zahisnikiv/": [
+     0,
+     1798836130.483467
+    ],
+    "https://t.me/truexanewsua/151451": [
+     0,
+     1798836130.483467
+    ],
+    "https://suspilne.media/1472656-u-lvovi-projsla-smoloskipna-hoda-do-dna-narodzenna-stepana-banderi-video/": [
+     0,
+     1798836130.483467
+    ],
+    "https://suspilne.media/donbas/1472651-ratuvalnika-vladislava-gosteva-posmertno-nagorodili-ordenom-za-muznist/": [
+     0,
+     1798836130.483467
+    ],
+    "https://suspilne.media/lviv/1471815-narodivsa-u-pridnistrovi-j-stav-na-zahist-ukraini-istoria-artilerista-brigadi-lubart/": [
+     5,
+     1798836130.483467
+    ],
+    "https://suspilne.media/zaporizhzhia/1472639-u-zaporizzi-zareestruvali-peticiu-z-prohannam-zapustiti-avtobusnij-marsrut-z-piskiv-do-oblasnoi-likarni/": [
+     0,
+     1798836130.483467
+    ],
+    "https://suspilne.media/sumy/1472652-sedruvali-j-zasivali-ucasniki-sadu-vertepiv-vidvidali-lebedinsku-gromadu-na-sumsini/": [
+     0,
+     1798836130.483467
+    ],
+    "https://suspilne.media/ivano-frankivsk/1472645-svobodu-ne-berut-svobodu-zdobuvaut-u-frankivsku-vidbulasa-smoloskipna-hoda-do-dna-narodzenna-stepana-banderi/": [
+     0,
+     1798836130.483467
     ]
    },
    "media": [
@@ -16401,16 +16393,6 @@
   }
  },
  "published": [
-  {
-   "ch": "Front Tribune | Фронт України",
-   "title": "Генштаб: 30 грудня о 23:01 починається новорічне припинення вогню до 23:01 1 січня.",
-   "ts": 1798662304.650359
-  },
-  {
-   "ch": "Ukraine Tribune | Новини України",
-   "title": "30 грудня дрон рф влучив у квартиру в центрі Херсона: поранені 12-денна дівчинка і троє дорослих",
-   "ts": 1798662304.650359
-  },
   {
    "ch": "Front Tribune | Фронт України",
    "title": "30 грудня ввечері удари FPV-дронів по Дніпропетровщині: 1 загиблий, 1 постраждала в Нікополі",
