@@ -3,10 +3,6 @@
  "channels": {
   "front": {
    "scores": {
-    "https://www.pravda.com.ua/news/2026/12/31/8070170/": [
-     0,
-     1798682382.333851
-    ],
     "https://www.pravda.com.ua/news/2026/12/31/8070172/": [
      0,
      1798685663.001574
@@ -3104,6 +3100,38 @@
     "https://censor.net/biz/news/4041717/kilkist-atak-rosii-po-obiektakh-naftohazu-v-2026-rotsi-zrosla-bilshe-nizh-udvichi": [
      5,
      1798826038.863101
+    ],
+    "https://t.me/operativnoZSU/229890": [
+     7,
+     1798827999.333666
+    ],
+    "https://censor.net/ua/news/4041742/okupanty-na-druhyi-den-peremyria-vdaryly-dronom-po-tsyvilnomu-avto-u-sloviansku-ye-zahyblyi-ta": [
+     0,
+     1798827999.333666
+    ],
+    "https://t.me/ButusovPlus/35968": [
+     0,
+     1798827999.333666
+    ],
+    "https://www.pravda.com.ua/news/2027/01/01/8070389/": [
+     0,
+     1798827999.333666
+    ],
+    "https://censor.net/ua/news/4041741/kndr-modernizuie-prohramu-rozvytku-bpla-pislia-vtrat-u-viini-proty-ukrainy-na-botsi-rf-reuters": [
+     5,
+     1798827999.333666
+    ],
+    "https://www.pravda.com.ua/news/2027/01/01/8070385/": [
+     6,
+     1798827999.333666
+    ],
+    "https://censor.net/biz/news/4041726/v-ukraini-pochalasia-kampaniia-deklaruvannia-dokhodiv-koho-tse-stosuietsia-ta-yak-podaty": [
+     0,
+     1798827999.333666
+    ],
+    "https://www.radiosvoboda.org/a/news-trump-zakon-proty-komunizmu-kuba/33931792.html": [
+     0,
+     1798827999.333666
     ]
    },
    "media": [
@@ -3166,7 +3194,8 @@
     "https://sprotyvg7.com.ua/wp-content/uploads/2022/04/такмед762183_1602515507.jpg",
     "https://images.cnscdn.com/9/b/c/1/9bc1b783eb7fa94d24a6d232043b9fbf/528x330.jpg",
     "https://videos.cnscdn.com/4/c/8/3/4c83ccb7a6fda491dd7b8d05ea478b15/original.mp4",
-    "https://images.cnscdn.com/1/c/7/9/1c790cd92e96d34c1872ff488e9db5c6/1200x630.jpg"
+    "https://images.cnscdn.com/1/c/7/9/1c790cd92e96d34c1872ff488e9db5c6/1200x630.jpg",
+    "https://images.cnscdn.com/c/b/5/c/cb5ca82d6660b3ab2f5058bfbc6d607a/528x330.jpg"
    ],
    "lessons": [
     "https://sprotyvg7.com.ua/lesson/rozvidka-ta-skladannya-sxem-miscevosti",
@@ -3180,9 +3209,9 @@
    ],
    "games": [],
    "day": "2027-01-01",
-   "count": 7,
+   "count": 8,
    "deals": 0,
-   "last": 1798823947.384433,
+   "last": 1798827999.333666,
    "lesson_tries": [
     "2027-01-01",
     1
@@ -3191,42 +3220,6 @@
   },
   "ukraine": {
    "scores": {
-    "https://www.rbc.ua/rus/news/rosiyan-shtrafuvatimut-zyomku-ta-publikatsiyu-1798681732.html": [
-     5,
-     1798682382.333851
-    ],
-    "https://www.ukrinform.ua/rubric-world/4200509-tramp-rozgladae-mozlivist-novoi-masstabnoi-operacii-proti-iranu-nyt.html": [
-     7,
-     1798682382.333851
-    ],
-    "https://www.ukrinform.ua/rubric-regions/4200507-u-lnr-zagarbniki-vimuseno-podovzili-termin-perereestracii-majna-za-zakonami-rf.html": [
-     3,
-     1798682382.333851
-    ],
-    "https://tsn.ua/svit/hotuye-vsi-umovy-dlia-vtorhnennia-estoniia-rozkryla-shcho-rosiia-buduye-bilia-kordoniv-nato-3256807.html": [
-     5,
-     1798682382.333851
-    ],
-    "https://nv.ua/ukr/ukraine/events/vidklyuchennya-svitla-na-kijivshchini-oblast-povertayetsya-do-grafikiv-vidklyuchen-50672210.html": [
-     0,
-     1798682382.333851
-    ],
-    "https://www.ukrinform.ua/rubric-society/4200492-z-rosijskogo-polonu-povernuvsa-volodimir-safroskin-iz-verhovinsini-akij-znik-bezvisti-na-doneccini.html": [
-     6,
-     1798682382.333851
-    ],
-    "https://nv.ua/ukr/world/geopolitics/operaciya-ssha-proti-kubi-chogo-tramp-navchivsya-v-putina-ta-yaki-naslidki-dlya-ukrajini-50672079.html": [
-     5,
-     1798682382.333851
-    ],
-    "https://www.pravda.com.ua/news/2026/12/31/8070170/": [
-     0,
-     1798682382.333851
-    ],
-    "https://www.rbc.ua/rus/news/merts-novorichnomu-zvernenni-poyasniv-nimtsyam-1798679950.html": [
-     4,
-     1798682382.333851
-    ],
     "https://suspilne.media/1472011-v-ugorsini-colovik-zastriliv-9-ricnu-divcinku-romskogo-pohodzenna/": [
      4,
      1798685663.001574
@@ -13643,6 +13636,202 @@
     "https://tsn.ua/politika/vyrishalnyy-rik-dlia-ukrayiny-rf-ta-ssha-cnn-sprohnozuvalo-iak-moze-zakinchytysia-viyna-3257779.html": [
      0,
      1798826038.863101
+    ],
+    "https://t.me/operativnoZSU/229890": [
+     5,
+     1798827999.333666
+    ],
+    "https://suspilne.media/lutsk/1472613-u-centri-lucka-prikrasili-alinki-fotografiami-polonenih-i-zniklih-bijciv/": [
+     6,
+     1798827999.333666
+    ],
+    "https://suspilne.media/dnipro/1472644-grafiki-pogodinnih-vimknen-svitla-na-dnipropetrovsini-2-sicna/": [
+     6,
+     1798827999.333666
+    ],
+    "https://t.me/novynylive/226344": [
+     5,
+     1798827999.333666
+    ],
+    "https://suspilne.media/kharkiv/1472601-vid-251-u-lutomu-do-377-u-serpni-ta-iz-posuhou-pogodni-pidsumki-2026-roku-na-harkivsini/": [
+     0,
+     1798827999.333666
+    ],
+    "https://www.ukrinform.ua/rubric-economy/4201035-u-2026-roci-ukrainska-energetika-vitrimala-ponad-10-tisac-vorozih-udariv.html": [
+     5,
+     1798827999.333666
+    ],
+    "https://suspilne.media/chernihiv/1471358-u-2026-roci-na-cernigivsini-poprosalisa-z-sonajmense-1-028-voinami-aki-viddali-svoe-zitta-v-rosijsko-ukrainskij-vijni/": [
+     5,
+     1798827999.333666
+    ],
+    "https://suspilne.media/mykolaiv/1472606-simejni-zustrici-narodzenna-ditej-ta-feerverki-ak-vidsvatkuvali-novij-rik-ziteli-mikolaivsini/": [
+     0,
+     1798827999.333666
+    ],
+    "https://t.me/ukrpravda_news/88724": [
+     7,
+     1798827999.333666
+    ],
+    "https://www.rbc.ua/rus/news/svyatoshinskomu-rayoni-kieva-spalahnula-pozhezha-1798826604.html": [
+     6,
+     1798827999.333666
+    ],
+    "https://t.me/zaxidnet/46297": [
+     5,
+     1798827999.333666
+    ],
+    "https://www.pravda.com.ua/news/2027/01/01/8070389/": [
+     6,
+     1798827999.333666
+    ],
+    "https://styler.rbc.ua/rus/holostyak/gornyak-i-zainchukovska-vlashtuvali-skandal-1798827350.html": [
+     0,
+     1798827999.333666
+    ],
+    "https://suspilne.media/1472642-rozvidka-ssa-u-listi-do-kongresu-zaavila-pro-rozvitok-sferi-droniv-na-kubi-axios/": [
+     6,
+     1798827999.333666
+    ],
+    "https://techno.nv.ua/ukr/innovations/optimus-gen-3-tretye-pokolinnya-robota-tesla-pokazalo-futbolni-navichki-u-video-50672509.html": [
+     4,
+     1798827999.333666
+    ],
+    "https://suspilne.media/rivne/1472638-rivnenski-sinoptiki-dali-prognoz-pogodi-na-2-4-sicna/": [
+     0,
+     1798827999.333666
+    ],
+    "https://t.me/uniannet/211361": [
+     7,
+     1798827999.333666
+    ],
+    "https://suspilne.media/sport/1472633-24-ricnij-brazilskij-futbolist-pomer-cerez-travmu-otrimanu-na-trenuvanni/": [
+     0,
+     1798827999.333666
+    ],
+    "https://nv.ua/ukr/world/geopolitics/dopomoga-norvegiji-ukrajini-norvegiya-vidilit-ukrajini-7-milyardiv-yevro-na-oboronu-u-2027-roci-50672545.html": [
+     7,
+     1798827999.333666
+    ],
+    "https://styler.rbc.ua/rus/horoscopes/p-yat-znakiv-zodiaku-opinyatsya-sered-favoritiv-1798476783.html": [
+     0,
+     1798827999.333666
+    ],
+    "https://t.me/ukrpravda_news/88723": [
+     6,
+     1798827999.333666
+    ],
+    "https://suspilne.media/uzhhorod/1472615-persi-nemovlata-2027-roku-v-uzgorodi-ak-minula-nic-u-pologovomu/": [
+     0,
+     1798827999.333666
+    ],
+    "https://www.ukrinform.ua/rubric-world/4200968-papa-rimskij-u-novoricnomu-zvernenni-zaklikav-ne-pokladati-nadij-na-silu.html": [
+     5,
+     1798827999.333666
+    ],
+    "https://t.me/novynylive/226343": [
+     6,
+     1798827999.333666
+    ],
+    "https://interfax.com.ua/news/economic/1260944.html": [
+     5,
+     1798827999.333666
+    ],
+    "https://suspilne.media/kropyvnytskiy/1472618-dva-svata-v-odin-den-u-kropivnickomu-naperedodni-ta-v-persij-den-novogo-roku-narodilisa-patero-nemovlat/": [
+     0,
+     1798827999.333666
+    ],
+    "https://www.rbc.ua/rus/news/kndr-modernizue-svoyi-droni-pislya-vtrat-1798826426.html": [
+     5,
+     1798827999.333666
+    ],
+    "https://www.pravda.com.ua/news/2027/01/01/8070385/": [
+     5,
+     1798827999.333666
+    ],
+    "https://t.me/suspilnenews/82038": [
+     6,
+     1798827999.333666
+    ],
+    "https://www.eurointegration.com.ua/news/2027/01/1/7253157/": [
+     6,
+     1798827999.333666
+    ],
+    "https://tsn.ua/other/vony-vam-bilshe-ne-potribni-piat-rechey-iaki-varto-nehayno-vykynuty-z-domu-3255547.html": [
+     0,
+     1798827999.333666
+    ],
+    "https://tsn.ua/svit/snihovi-zamety-ta-viter-do-160-kmhod-bilia-kordoniv-ukrayiny-vyruye-nehoda-3257791.html": [
+     0,
+     1798827999.333666
+    ],
+    "https://suspilne.media/donbas/1472585-sob-nasi-hlopci-zahistili-doneccinu-i-povernutis-rodini-biznes-i-ribi-v-evakuacii-dola-geroiv-suspilne-donbas/": [
+     0,
+     1798827999.333666
+    ],
+    "https://www.radiosvoboda.org/a/news-trump-zakon-proty-komunizmu-kuba/33931792.html": [
+     7,
+     1798827999.333666
+    ],
+    "https://suspilne.media/kharkiv/1460823-vtrati-harkivsini-u-grudni-2026-roku-zgaduemo-zagiblih-zahisnikiv-poimenno/": [
+     0,
+     1798827999.333666
+    ],
+    "https://www.eurointegration.com.ua/news/2027/01/1/7253156/": [
+     0,
+     1798827999.333666
+    ],
+    "https://suspilne.media/chernihiv/1472526-na-cernigivsini-poprosalisa-z-cotirma-voinami-akih-vvazali-zniklimi-bezvisti/": [
+     0,
+     1798827999.333666
+    ],
+    "https://suspilne.media/kharkiv/1422909-na-harkivsini-30-diatimut-pogodinni-vidklucenna-svitla-grafik/": [
+     6,
+     1798827999.333666
+    ],
+    "https://suspilne.media/1472635-norvegia-vidilit-ukraini-7-mlrd-evro-na-oboronu-u-2027-roci-zelenskij/": [
+     6,
+     1798827999.333666
+    ],
+    "https://suspilne.media/ivano-frankivsk/1472628-ganni-turlukivskij-z-ivano-frankivsini-vipovnilosa-105-rokiv/": [
+     0,
+     1798827999.333666
+    ],
+    "https://suspilne.media/vinnytsia/1472138-ukrainska-pisna-zila-i-bude-ziti-na-vinniccini-ansambl-sokolivcanka-zberigae-rizdvani-tradicii/": [
+     0,
+     1798827999.333666
+    ],
+    "https://suspilne.media/cherkasy/1472512-grafiki-vidklucenna-elektropostacanna-dla-cerkasini-na-2-sicna-opriludnili-v-oblenergo/": [
+     6,
+     1798827999.333666
+    ],
+    "https://suspilne.media/lviv/1472607-u-lvovi-1-sicna-vidbulasa-smoloskipna-hoda-do-dna-narodzenna-stepana-banderi/": [
+     0,
+     1798827999.333666
+    ],
+    "https://suspilne.media/lutsk/1468082-vdvici-mense-niz-torik-skilki-cerkov-u-2026-roci-perejslo-v-pcu-na-volini/": [
+     5,
+     1798827999.333666
+    ],
+    "https://suspilne.media/odesa/1472634-v-odesi-policia-perevirae-povidomlenna-pro-zapusk-feerverka/": [
+     0,
+     1798827999.333666
+    ],
+    "https://suspilne.media/zhytomyr/1471201-kohanna-zi-specnazivcem-zi-sri-lanki-piven-u-kvartiri-ta-protez-dla-kurki-top-10-suzetiv-suspilne-zitomir/": [
+     0,
+     1798827999.333666
+    ],
+    "https://suspilne.media/zaporizhzhia/1472597-z-rosijskogo-polonu-povernuvsa-artist-zaporizkoi-oblasnoi-filarmonii-mikita-koval/": [
+     7,
+     1798827999.333666
+    ],
+    "https://suspilne.media/ternopil/1472630-u-ternopoli-vsanuvali-pamat-stepana-banderi-v-den-jogo-118-ricca/": [
+     0,
+     1798827999.333666
+    ],
+    "https://suspilne.media/kropyvnytskiy/1472619-castina-sina-prodovzue-ziti-mama-donora-z-kirovogradsini-poznajomilasa-z-zinkami-akim-peresadili-organi/": [
+     5,
+     1798827999.333666
     ]
    },
    "media": [
@@ -15772,6 +15961,22 @@
     "https://playua.net/dzhejms-kemeron-ta-inshi-kinematografisty-rozpovily-yak-shtuchnyj-intelekt-zminyuye-gollivud/": [
      0,
      1798820773.988359
+    ],
+    "https://www.gamesradar.com/games/the-meaning-of-death-dying-is-an-inevitable-part-of-games-but-when-it-happens-so-often-how-can-devs-make-it-have-an-impact/": [
+     0,
+     1798827999.333666
+    ],
+    "https://www.pcgamer.com/hardware/what-we-expect-to-see-at-ces-2027-from-next-gen-intel-and-amd-cpus-to-stunning-new-oled-gaming-monitors-im-off-to-vegas-to-cover-the-lot/": [
+     5,
+     1798827999.333666
+    ],
+    "https://www.pcgamer.com/games/the-elder-scrolls/its-happening-skyblivion-finally-has-a-release-date/": [
+     0,
+     1798827999.333666
+    ],
+    "https://www.ign.com/articles/mattel-reveals-an-epic-lineup-of-dc-comics-figures-for-2027": [
+     0,
+     1798827999.333666
     ]
    },
    "media": [
@@ -15797,7 +16002,8 @@
     "https://playua.net/wp-content/uploads/2027/01/koreya.playua-og.jpg",
     "https://cdn.itc.ua/uploads/2026/12/crimson-desert-art.jpg",
     "https://video.akamai.steamstatic.com/store_trailers/4732690/671816833/bae7ed52984dd837436d9268042f5f2eb23b567e/1795505976/hls_264_master.m3u8",
-    "https://media.pocketgamer.com/artwork/na-33994-1798810586/arknights-endfield-version-2.0-release-keyart.jpg"
+    "https://media.pocketgamer.com/artwork/na-33994-1798810586/arknights-endfield-version-2.0-release-keyart.jpg",
+    "https://cdn.mos.cms.futurecdn.net/faqUvjRi9B8N4ZNshXGQ7o-2560-80.jpg"
    ],
    "lessons": [],
    "games": [
@@ -15810,9 +16016,9 @@
     "3513350"
    ],
    "day": "2027-01-01",
-   "count": 5,
+   "count": 6,
    "deals": 0,
-   "last": 1798820773.988359,
+   "last": 1798827999.333666,
    "digest_tries": [
     "2026-12-30",
     2
@@ -15822,11 +16028,6 @@
   }
  },
  "published": [
-  {
-   "ch": "Ukraine Tribune | Новини України",
-   "title": "Після розмови путіна й Трампа 30 грудня анонсовано новий раунд переговорів в Абу-Дабі в січні 2027.",
-   "ts": 1798653761.19876
-  },
   {
    "ch": "Ukraine Tribune | Новини України",
    "title": "30 грудня блекаут у Києві (7 із 10 районів без світла), зупинки метро в Києві та Харкові після ударів рф",
@@ -16211,6 +16412,16 @@
    "ch": "Finance Tribune | Фінанси України",
    "title": "Мінфін: надходження військового збору у 2026 році склали 202,12 млрд грн (+23,5%).",
    "ts": 1798823947.384433
+  },
+  {
+   "ch": "Front Tribune | Фронт України",
+   "title": "1 січня о 8:10 FPV-дрон рф вдарив по цивільному авто у Слов'янську: 1 загиблий, 2 поранені",
+   "ts": 1798827999.333666
+  },
+  {
+   "ch": "Геймпад",
+   "title": "Мод Skyblivion (ремейк Oblivion на рушії Skyrim) отримав дату релізу — 20 березня 2027 року.",
+   "ts": 1798827999.333666
   }
  ]
 }
