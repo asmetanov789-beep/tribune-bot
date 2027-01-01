@@ -3,14 +3,6 @@
  "channels": {
   "front": {
    "scores": {
-    "https://t.me/DeepStateUA/24355": [
-     0,
-     1798678676.41745
-    ],
-    "https://t.me/DeepStateUA/24354": [
-     0,
-     1798678676.41745
-    ],
     "https://www.pravda.com.ua/news/2026/12/31/8070170/": [
      0,
      1798682382.333851
@@ -2602,7 +2594,7 @@
      1798808078.693322
     ],
     "https://t.me/Tsaplienko/104381": [
-     6,
+     0,
      1798808078.693322
     ],
     "https://censor.net/ua/news/4041694/ruslana-habineta-pryznachyly-nachalnykom-upravlinnia-bezpilotnykh-system-sukhoputnykh-viisk-zsu": [
@@ -2946,7 +2938,7 @@
      1798820773.988359
     ],
     "https://armyinform.com.ua/2027/01/01/%c2%abczej-rik-maye-staty-rokom-zapusku-nashoyi-antybalistyky%c2%bb-volodymyr-zelenskyj-okreslyv-oboronnyj-priorytet-ukrayiny/": [
-     6,
+     0,
      1798820773.988359
     ],
     "https://censor.net/biz/news/4041710/yakym-maie-buty-dokhid-simi-dlia-otrymannia-pilhy-na-komunalku-v-2027-rotsi": [
@@ -2980,6 +2972,94 @@
     "https://censor.net/biz/news/4041688/import-syriv-v-ukrainu-zris-na-16-yaki-krainy-postachaiut-naibilshe-produktsii": [
      0,
      1798820773.988359
+    ],
+    "https://www.pravda.com.ua/news/2027/01/01/8070379/": [
+     7,
+     1798823947.384433
+    ],
+    "https://censor.net/ua/news/4041737/rosiiany-znialy-feikovu-evakuatsiiu-poranenoho-okupanta-shchob-zvynuvatyty-ukrainu-v-porushenni": [
+     5,
+     1798823947.384433
+    ],
+    "https://t.me/DeepStateUA/24360": [
+     0,
+     1798823947.384433
+    ],
+    "https://www.radiosvoboda.org/a/news-putin-novyi-prokuror-okupovanoho-krymu/33931786.html": [
+     0,
+     1798823947.384433
+    ],
+    "https://www.pravda.com.ua/news/2027/01/01/8070376/": [
+     0,
+     1798823947.384433
+    ],
+    "https://t.me/operativnoZSU/229888": [
+     0,
+     1798823947.384433
+    ],
+    "https://armyinform.com.ua/2027/01/01/trenujtes-i-regulyarno-pereviryajte-svoyi-aptechky-bojovyj-medyk-%c2%abapteka%c2%bb-pro-dosvid-evakuacziyi-ta-porady-pobratymam/": [
+     0,
+     1798823947.384433
+    ],
+    "https://t.me/Tsaplienko/104392": [
+     0,
+     1798823947.384433
+    ],
+    "https://t.me/ButusovPlus/35963": [
+     0,
+     1798823947.384433
+    ],
+    "https://censor.net/ua/news/4041736/norvehiia-vydilyt-7-mlrd-yevro-na-oboronu-ukrainy-u-2027-rotsi-zelenskyi": [
+     0,
+     1798823947.384433
+    ],
+    "https://t.me/robert_magyar/3105": [
+     0,
+     1798823947.384433
+    ],
+    "https://t.me/insiderUKR/141699": [
+     0,
+     1798823947.384433
+    ],
+    "https://t.me/insiderUKR/141697": [
+     0,
+     1798823947.384433
+    ],
+    "https://armyinform.com.ua/2027/01/01/znyshhyly-czilyj-rosijskyj-polk-i-majzhe-5-tysyach-droniv-pidsumky-roku-66-ombr-na-lymanshhyni/": [
+     6,
+     1798823947.384433
+    ],
+    "https://www.radiosvoboda.org/a/news-zelensky-frederiksen-ievropeiska-antybalistyka/33931783.html": [
+     5,
+     1798823947.384433
+    ],
+    "https://t.me/operativnoZSU/229887": [
+     6,
+     1798823947.384433
+    ],
+    "https://censor.net/ua/news/4041733/u-lvovi-vidbulasia-tradytsiina-shchorichna-smoloskypna-khoda-na-chest-dnia-narodzhennia-stepana": [
+     0,
+     1798823947.384433
+    ],
+    "https://www.pravda.com.ua/news/2027/01/01/8070372/": [
+     0,
+     1798823947.384433
+    ],
+    "https://censor.net/ua/news/4041732/rf-namahaietsia-vtiahnuty-inshi-krainy-u-viinu-vykorystovuiuchy-yikhniu-infrastrukturu-sybiha": [
+     0,
+     1798823947.384433
+    ],
+    "https://t.me/VA_Kyiv/23819": [
+     0,
+     1798823947.384433
+    ],
+    "https://censor.net/biz/news/4041712/skilky-raziv-ukraintsi-skorystalysia-portalom-diia-u-2026-rotsi": [
+     0,
+     1798823947.384433
+    ],
+    "https://censor.net/biz/news/4041727/u-subotu-svitla-bude-bilshe-obmezhuvatymut-vid-0-5-do-3-cherh-ukrenerho": [
+     0,
+     1798823947.384433
     ]
    },
    "media": [
@@ -3056,9 +3136,9 @@
    ],
    "games": [],
    "day": "2027-01-01",
-   "count": 6,
+   "count": 7,
    "deals": 0,
-   "last": 1798817818.099288,
+   "last": 1798823947.384433,
    "lesson_tries": [
     "2027-01-01",
     1
@@ -3067,82 +3147,6 @@
   },
   "ukraine": {
    "scores": {
-    "https://interfax.com.ua/news/general/1260218.html": [
-     6,
-     1798678676.41745
-    ],
-    "https://www.ukrinform.ua/rubric-world/4200502-tramp-obgovorit-z-komandou-nacbezpeki-mozlivist-novih-udariv-po-iranu-axios.html": [
-     0,
-     1798678676.41745
-    ],
-    "https://tsn.ua/politika/tsilkovytyy-tsynizm-nimechchyna-zorstko-vidreahuvala-na-udary-rosiyi-po-enerhetytsi-ukrayiny-3256803.html": [
-     6,
-     1798678676.41745
-    ],
-    "https://www.ukrinform.ua/rubric-regions/4200506-v-ukraini-vidkrili-kriminalne-provadzenna-za-faktom-sprob-rf-privlasniti-castinu-azovosivaskogo-nacparku.html": [
-     5,
-     1798678676.41745
-    ],
-    "https://suspilne.media/1472009-kerivnik-kompanii-vlasnika-gucci-vibacivsa-za-te-so-nazvav-ii-klientiv-dijnimi-korovami/": [
-     0,
-     1798678676.41745
-    ],
-    "https://nv.ua/ukr/world/geopolitics/ukrajinski-ataki-dronami-na-rosiyu-zrostannya-u-10-tisyach-raziv-z-2023-roku-50672090.html": [
-     0,
-     1798678676.41745
-    ],
-    "https://t.me/suspilnenews/81952": [
-     0,
-     1798678676.41745
-    ],
-    "https://www.ukrinform.ua/rubric-ato/4200504-sili-oboroni-za-gruden-znisili-ponad-55-tisaci-povitranih-cilej.html": [
-     5,
-     1798678676.41745
-    ],
-    "https://nv.ua/ukr/food/eat/shcho-prinesti-na-rizdvo-ta-noviy-rik-ideji-strav-i-poradi-dlya-svyatkovogo-stolu-50669246.html": [
-     0,
-     1798678676.41745
-    ],
-    "https://nv.ua/ukr/ukraine/events/ataka-rf-na-hersonshchinu-u-seli-dudchani-vnaslidok-udaru-drona-zaginuv-cholovik-shche-odin-poraneniy-50672209.html": [
-     5,
-     1798678676.41745
-    ],
-    "https://tsn.ua/politika/tramp-i-si-hotovi-zalyshyty-ukrayinu-ale-ye-niuans-portnykov-poiasnyv-riznytsiu-z-planamy-putina-3256799.html": [
-     0,
-     1798678676.41745
-    ],
-    "https://www.ukrinform.ua/rubric-world/4200503-tramp-nadislav-do-kongresu-oficijne-povidomlenna-pro-udari-po-kubi.html": [
-     0,
-     1798678676.41745
-    ],
-    "https://suspilne.media/1472003-yak-ne-pereisty-na-novyi-rik-porady/": [
-     0,
-     1798678676.41745
-    ],
-    "https://suspilne.media/kyiv/1472002-dtek-kiiv-povertaetsa-do-grafikiv-vidklucenna-svitla/": [
-     7,
-     1798678676.41745
-    ],
-    "https://suspilne.media/sumy/1459649-ak-vimikaut-svitlo-na-sumsini-u-grudni-3/": [
-     6,
-     1798678676.41745
-    ],
-    "https://suspilne.media/donbas/1459605-novij-etap-vivaldi-prosuvanna-bila-velikoi-novosilki-front-na-doneccini-ta-lugansini-31-grudna-2026-roku/": [
-     0,
-     1798678676.41745
-    ],
-    "https://suspilne.media/1471986-pocatok-peremira-vidbudetsa-se-odin-etap-velikogo-obminu-polonenimi-1772-den-vijni/": [
-     0,
-     1798678676.41745
-    ],
-    "https://suspilne.media/kropyvnytskiy/1471972-vidklucenna-elektriki-na-kirovogradsini-akim-bude-grafik-v-ostannij-den-2026-roku/": [
-     6,
-     1798678676.41745
-    ],
-    "https://suspilne.media/zaporizhzhia/1471999-pogodinni-vimknenna-svitla-v-zaporizzi-ta-oblasti-grafik-na-31-grudna/": [
-     6,
-     1798678676.41745
-    ],
     "https://www.rbc.ua/rus/news/rosiyan-shtrafuvatimut-zyomku-ta-publikatsiyu-1798681732.html": [
      5,
      1798682382.333851
@@ -12909,7 +12913,7 @@
      1798820773.988359
     ],
     "https://t.me/suspilnenews/82034": [
-     8,
+     0,
      1798820773.988359
     ],
     "https://t.me/operativnoZSU/229886": [
@@ -13187,6 +13191,322 @@
     "https://suspilne.media/1472583-z-1-sicna-u-britanii-zaboroneno-prodavati-sigareti-narodzenim-z-2009-roku/": [
      5,
      1798820773.988359
+    ],
+    "https://suspilne.media/poltava/1472631-vimknenna-svitla-2-sicna-grafiki-na-poltavsini/": [
+     7,
+     1798823947.384433
+    ],
+    "https://t.me/uniannet/211359": [
+     6,
+     1798823947.384433
+    ],
+    "https://www.pravda.com.ua/news/2027/01/01/8070379/": [
+     0,
+     1798823947.384433
+    ],
+    "https://suspilne.media/kropyvnytskiy/1472619-castina-sina-prodovzue-ziti-mama-donora-z-kirovogradsini-poznajomilasa-zinkami-akim-peresadili-organi/": [
+     6,
+     1798823947.384433
+    ],
+    "https://interfax.com.ua/news/economic/1260940.html": [
+     7,
+     1798823947.384433
+    ],
+    "https://suspilne.media/dnipro/1472191-u-pritulku-na-dnipropetrovsini-meskae-simvol-roku-kozel-kostik-evakujovanij-iz-druzkivki/": [
+     0,
+     1798823947.384433
+    ],
+    "https://suspilne.media/sport/1472616-hokeist-zbirnoi-ukraini-pidpisav-kontrakt-z-volodarem-kubka-polsi/": [
+     0,
+     1798823947.384433
+    ],
+    "https://t.me/ukrpravda_news/88719": [
+     6,
+     1798823947.384433
+    ],
+    "https://suspilne.media/odesa/1472117-dva-centri-vladi-ta-misaci-bez-sesij-akim-buv-politicnij-rik-v-odesi/": [
+     0,
+     1798823947.384433
+    ],
+    "https://sport.rbc.ua/rus/football/misyats-kurtua-kih-matchah-reala-mozhe-zigrati-1798809586.html": [
+     0,
+     1798823947.384433
+    ],
+    "https://www.eurointegration.com.ua/news/2027/01/1/7253155/": [
+     6,
+     1798823947.384433
+    ],
+    "https://www.rbc.ua/rus/news/nimechchina-pidozryue-rosiyanku-masshtabniy-1798822670.html": [
+     6,
+     1798823947.384433
+    ],
+    "https://suspilne.media/1472629-2-sicna-v-ukraini-diatimut-grafiki-vidklucenna-svitla-2/": [
+     7,
+     1798823947.384433
+    ],
+    "https://suspilne.media/donbas/1472626-maksimalna-dronova-aktivnist-na-doneccini-1-sicna-okupanti-urazili-3-masini-ratuvalnikiv/": [
+     5,
+     1798823947.384433
+    ],
+    "https://techno.nv.ua/ukr/popscience/mitarafilin-vcheni-rozkrili-mehanizm-prirodnogo-utvorennya-ridkisnoji-molekuli-50672324.html": [
+     0,
+     1798823947.384433
+    ],
+    "https://www.radiosvoboda.org/a/news-putin-novyi-prokuror-okupovanoho-krymu/33931786.html": [
+     0,
+     1798823947.384433
+    ],
+    "https://t.me/novynylive/226340": [
+     0,
+     1798823947.384433
+    ],
+    "https://www.pravda.com.ua/news/2027/01/01/8070376/": [
+     5,
+     1798823947.384433
+    ],
+    "https://suspilne.media/kherson/1470664-za-persoi-nagodi-prihodimo-sudi-u-hersoni-pereselenciv-vcili-vigotovlati-novoricni-kuli-z-pobazannami/": [
+     0,
+     1798823947.384433
+    ],
+    "https://wave.rbc.ua/rus/stars/vidma-abo-roksolana-ku-rol-kino-mrie-zigrati-1798628805.html": [
+     0,
+     1798823947.384433
+    ],
+    "https://tsn.ua/food/salaty/ia-perestala-hotuvaty-kartopliu-zvychaynym-sposobom-tsey-salat-pidkoryv-mene-z-pershoyi-lozky-3251871.html": [
+     0,
+     1798823947.384433
+    ],
+    "https://t.me/UA_National_Police/85700": [
+     0,
+     1798823947.384433
+    ],
+    "https://interfax.com.ua/news/economic/1260939.html": [
+     0,
+     1798823947.384433
+    ],
+    "https://t.me/operativnoZSU/229888": [
+     0,
+     1798823947.384433
+    ],
+    "https://suspilne.media/kropyvnytskiy/1472582-davajte-pocnemo-novij-rik-razom-u-kropivnickomu-v-persij-den-novogo-roku-vlastuvali-probizku/": [
+     0,
+     1798823947.384433
+    ],
+    "https://nv.ua/ukr/ukraine/events/118-ta-richnicya-narodzhennya-stepana-banderi-smoloskipna-hoda-u-lvovi-50672539.html": [
+     0,
+     1798823947.384433
+    ],
+    "https://suspilne.media/mykolaiv/1466449-bez-sportu-duze-tazko-vijskovosluzbovec-dmitro-sabin-zdobuv-tri-medali-na-cempionati-evropi-z-adaptivnogo-sportu/": [
+     0,
+     1798823947.384433
+    ],
+    "https://www.rbc.ua/rus/news/norvegiya-vidilit-ukrayini-7-mlrd-evro-oboronu-1798822423.html": [
+     7,
+     1798823947.384433
+    ],
+    "https://www.rbc.ua/rus/news/vid-3-30-rokiv-ki-profesiyi-ukrayini-mozhut-1798822413.html": [
+     0,
+     1798823947.384433
+    ],
+    "https://suspilne.media/1472627-zelenskij-obgovoriv-z-prezidentom-litvi-golovuvanna-u-es/": [
+     5,
+     1798823947.384433
+    ],
+    "https://www.ukrinform.ua/rubric-polytics/4201026-norvegia-cogoric-vidilit-7-milardiv-na-zahist-ukraini-zelenskij.html": [
+     7,
+     1798823947.384433
+    ],
+    "https://nv.ua/ukr/ukraine/events/u-slov-yansku-vnaslidok-udaru-fpv-drona-po-avtomobilyu-zaginuv-cholovik-50672541.html": [
+     0,
+     1798823947.384433
+    ],
+    "https://interfax.com.ua/news/general/1260937.html": [
+     5,
+     1798823947.384433
+    ],
+    "https://suspilne.media/cherkasy/1472119-spersu-svatij-mikolaj-a-pisla-nogo-santa-klaus-hto-prinosit-ditam-podarunki-na-rizdvano-novoricni-svata/": [
+     0,
+     1798823947.384433
+    ],
+    "https://www.rbc.ua/rus/news/svitla-bude-bilshe-ukrenergo-rozkrili-grafiki-1798820637.html": [
+     7,
+     1798823947.384433
+    ],
+    "https://www.ukrinform.ua/rubric-world/4201025-spivzasnovnik-ceskoi-iniciativi-podarunok-dla-putina-sukaemo-stari-svidki-dla-ukraini-po-vsij-evropi.html": [
+     0,
+     1798823947.384433
+    ],
+    "https://styler.rbc.ua/rus/deliciously/k-rozigriti-vchorashne-zapechene-m-yaso-poradi-1798726006.html": [
+     0,
+     1798823947.384433
+    ],
+    "https://t.me/zaxidnet/46295": [
+     0,
+     1798823947.384433
+    ],
+    "https://t.me/suspilnenews/82035": [
+     6,
+     1798823947.384433
+    ],
+    "https://suspilne.media/ivano-frankivsk/1472617-kozaki-cakluni-ta-musketeri-u-pistini-na-frankivsini-proveli-blagodijnu-malanku/": [
+     0,
+     1798823947.384433
+    ],
+    "https://t.me/uniannet/211358": [
+     7,
+     1798823947.384433
+    ],
+    "https://tsn.ua/other/iak-pochaty-rik-iz-novymy-sylamy-5-prostykh-zvychok-iaki-zrobliat-dni-produktyvnymy-3257415.html": [
+     0,
+     1798823947.384433
+    ],
+    "https://t.me/novynylive/226339": [
+     6,
+     1798823947.384433
+    ],
+    "https://tsn.ua/ukrayina/anomalne-teplo-i-khurtovyny-synoptyky-daly-nespodivanyy-prohnoz-pohody-na-2-sichnia-mapy-3257775.html": [
+     0,
+     1798823947.384433
+    ],
+    "https://t.me/insiderUKR/141699": [
+     7,
+     1798823947.384433
+    ],
+    "https://interfax.com.ua/news/general/1260936.html": [
+     6,
+     1798823947.384433
+    ],
+    "https://t.me/truexanewsua/151445": [
+     7,
+     1798823947.384433
+    ],
+    "https://suspilne.media/chernihiv/1471700-mene-vitagli-z-togo-svitu-u-cernigovi-proveli-skladni-operacii-na-serci-legenah-ta-trahei/": [
+     5,
+     1798823947.384433
+    ],
+    "https://www.eurointegration.com.ua/news/2027/01/1/7253154/": [
+     0,
+     1798823947.384433
+    ],
+    "https://t.me/insiderUKR/141697": [
+     0,
+     1798823947.384433
+    ],
+    "https://suspilne.media/donbas/1471967-udari-po-donecku-pontonni-perepravi-ta-uragan-aki-obekti-rf-urazili-sili-oboroni-na-donbasi-u-grudni/": [
+     0,
+     1798823947.384433
+    ],
+    "https://www.rbc.ua/rus/news/kuba-posilila-viyskovi-mozhlivosti-vikoristannya-1798820884.html": [
+     5,
+     1798823947.384433
+    ],
+    "https://www.radiosvoboda.org/a/news-zelensky-frederiksen-ievropeiska-antybalistyka/33931783.html": [
+     5,
+     1798823947.384433
+    ],
+    "https://interfax.com.ua/news/general/1260933.html": [
+     5,
+     1798823947.384433
+    ],
+    "https://www.bbc.com/ukrainian/articles/cr1ee6ngj3lpo?at_medium=RSS&at_campaign=rss": [
+     0,
+     1798823947.384433
+    ],
+    "https://www.ukrinform.ua/rubric-polytics/4201024-ukraina-bude-sered-prioritetiv-pid-cas-golovuvanna-litvi-u-radi-es-zelenskij-pogovoriv-iz-nausedou.html": [
+     5,
+     1798823947.384433
+    ],
+    "https://t.me/operativnoZSU/229887": [
+     7,
+     1798823947.384433
+    ],
+    "https://www.pravda.com.ua/news/2027/01/01/8070372/": [
+     6,
+     1798823947.384433
+    ],
+    "https://nv.ua/ukr/ukraine/events/ukrajinski-maystrini-manikyuru-ta-kosmetologini-doluchayutsya-do-skladannya-udarnih-bpla-50672537.html": [
+     0,
+     1798823947.384433
+    ],
+    "https://interfax.com.ua/news/political/1260932.html": [
+     5,
+     1798823947.384433
+    ],
+    "https://suspilne.media/ternopil/1472623-na-ternopilsini-v-ostannu-dorogu-proveli-voina-vitalia-savuka/": [
+     0,
+     1798823947.384433
+    ],
+    "https://t.me/novynylive/226338": [
+     7,
+     1798823947.384433
+    ],
+    "https://www.ukrinform.ua/rubric-world/4201023-posilenna-operacij-proti-iranu-j-kubi-poglibit-deficit-amerikanskih-boepripasiv-ekspert.html": [
+     5,
+     1798823947.384433
+    ],
+    "https://www.ukrinform.ua/rubric-economy/4193861-v-ukraini-z-1-sicna-zroste-tarif-na-peredacu-elektroenergii.html": [
+     6,
+     1798823947.384433
+    ],
+    "https://www.rbc.ua/rus/news/kiyivskiy-biznes-platitime-bilshe-vodu-shcho-1798819432.html": [
+     6,
+     1798823947.384433
+    ],
+    "https://tsn.ua/ukrayina/iak-vidkliuchatymut-svitlo-2-sichnia-prohnoz-ukrenerho-dlia-ukrayintsiv-hrafky-3257771.html": [
+     7,
+     1798823947.384433
+    ],
+    "https://t.me/VA_Kyiv/23819": [
+     0,
+     1798823947.384433
+    ],
+    "https://tsn.ua/other/dodayte-lozku-soli-v-zasib-dlia-myttia-posudu-navishcho-nimtsi-vykorystovuiut-tsey-triuk-3251859.html": [
+     0,
+     1798823947.384433
+    ],
+    "https://tsn.ua/ukrayina/rosiiany-pustyly-avtomobili-zaliznytseiu-iakyy-vyhliad-maye-poshkodzenyy-krymskyy-mist-foto-video-3257767.html": [
+     6,
+     1798823947.384433
+    ],
+    "https://suspilne.media/kherson/1472611-ridnim-zagiblih-bijciv-z-hersonsini-pavla-zmakina-ta-mihajla-putickogo-peredali-ih-derzavni-nagorodi/": [
+     0,
+     1798823947.384433
+    ],
+    "https://www.eurointegration.com.ua/news/2027/01/1/7253153/": [
+     5,
+     1798823947.384433
+    ],
+    "https://suspilne.media/1472608-ssa-pidvisili-mita-na-avtomobili-z-kanadi/": [
+     5,
+     1798823947.384433
+    ],
+    "https://www.eurointegration.com.ua/news/2027/01/1/7253152/": [
+     0,
+     1798823947.384433
+    ],
+    "https://www.eurointegration.com.ua/news/2027/01/1/7253151/": [
+     0,
+     1798823947.384433
+    ],
+    "https://www.eurointegration.com.ua/news/2027/01/1/7253150/": [
+     5,
+     1798823947.384433
+    ],
+    "https://www.eurointegration.com.ua/news/2027/01/1/7253149/": [
+     6,
+     1798823947.384433
+    ],
+    "https://www.eurointegration.com.ua/news/2027/01/1/7253148/": [
+     0,
+     1798823947.384433
+    ],
+    "https://www.eurointegration.com.ua/news/2027/01/1/7253147/": [
+     0,
+     1798823947.384433
+    ],
+    "https://www.eurointegration.com.ua/news/2027/01/1/7253146/": [
+     0,
+     1798823947.384433
     ]
    },
    "media": [
@@ -13269,14 +13589,15 @@
     "https://cdn4.telesco.pe/file/DteGZCoHFK2Gf32vpqhFlYXdnGzAJL8kh8WpNOYg8_7WRcyNPoXcIgcrWDrtXcK-Z0VWVhQv_MTbOCkmyV7rgSw8Sdvzh8tXnkACS9VfK0Nf1lmxGQDYbeT4WbahzPdOh2N0l15svd8TY6dPaEZDoTkUgrxGsD7SVf67lm8--cVtREpRS0iYGuoINNGqWKRGqIugbao64HkZmYLnJd6qMHv40MJ4qiiPio9amYvGOYaz-HX8D6J5mjx8TRsNXLBJ7oj1urs01yBEO8uJADCRgDjozgUOYfEyuW-YVF3kkHj5EQVlT-dgDJZh323jxaDuZKRVUf1GdAnLWtDb46rOxw.jpg",
     "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Exchange_of_prisoners_event_with_people_welcoming_them_home_in_Ukraine_on_23_May_2025_-_6.jpg/1280px-Exchange_of_prisoners_event_with_people_welcoming_them_home_in_Ukraine_on_23_May_2025_-_6.jpg",
     "https://cdn4.telesco.pe/file/Ub92s_DKz9KcPFgIflSDWPBRmbbyCq6S_eWpRy8KI7btdrEj6OpLceEjVXUOJWY8exN556cL4DcP4RTOd37C0XLbaO_FUAfc_S8zxaoyEYVJW_d2Pd1iCzGo_ibAr-Ei0N1SkN9rLEmzHTDhM9NyxgyD4itegwq0PrHSdKZguALXt-pLdysFpvld-dy5hxMg1UORzcMMg6nlZMs7b6KOzi-IoM6U5YOcqnDP2YCOFWQ32mk6PWe7WX01QDk-F3dqI9fSpoGH3P35NXiuBSr22HSWh2pr4ZC4lEjRgnLOFdt2ty9ldMB5aZdlKHYZ32HwouwoDtlgn4bZ-unzXeAnFw.jpg",
-    "https://www.rbc.ua/static/img/i/m/imgonline_com_ua_resize_j5hkd0ew86rpy2m6_7cd0ff9153c5cbf19cccbe3573de7f3c_1300x820.jpg"
+    "https://www.rbc.ua/static/img/i/m/imgonline_com_ua_resize_j5hkd0ew86rpy2m6_7cd0ff9153c5cbf19cccbe3573de7f3c_1300x820.jpg",
+    "https://static.nv.ua/shared/system/Article/posters/003/430/783/original/9613277f176b5c951fccac7e4a498756.png"
    ],
    "lessons": [],
    "games": [],
    "day": "2027-01-01",
-   "count": 9,
+   "count": 10,
    "deals": 0,
-   "last": 1798820773.988359
+   "last": 1798823947.384433
   },
   "finance": {
    "scores": {
@@ -14869,7 +15190,7 @@
      1798820773.988359
     ],
     "https://t.me/Minfin_com_ua/30736": [
-     7,
+     0,
      1798820773.988359
     ],
     "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories": [
@@ -14917,12 +15238,48 @@
      1798820773.988359
     ],
     "https://www.rbc.ua/rus/news/1-sichnya-biznesu-ukrayini-startuvala-obov-1798815338.html": [
-     7,
+     0,
      1798820773.988359
     ],
     "https://www.rbc.ua/rus/news/kitay-obitsyae-rishuchi-kontrzahodi-zaboronu-1798814762.html": [
      6,
      1798820773.988359
+    ],
+    "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories": [
+     0,
+     1798823947.384433
+    ],
+    "https://interfax.com.ua/news/economic/1260940.html": [
+     0,
+     1798823947.384433
+    ],
+    "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": [
+     0,
+     1798823947.384433
+    ],
+    "https://t.me/Minfin_com_ua/30737": [
+     0,
+     1798823947.384433
+    ],
+    "https://interfax.com.ua/news/economic/1260939.html": [
+     0,
+     1798823947.384433
+    ],
+    "https://interfax.com.ua/news/general/1260937.html": [
+     0,
+     1798823947.384433
+    ],
+    "https://interfax.com.ua/news/general/1260936.html": [
+     0,
+     1798823947.384433
+    ],
+    "https://interfax.com.ua/news/general/1260933.html": [
+     0,
+     1798823947.384433
+    ],
+    "https://interfax.com.ua/news/political/1260932.html": [
+     0,
+     1798823947.384433
     ]
    },
    "media": [
@@ -14944,14 +15301,15 @@
     "https://cdn4.telesco.pe/file/C-1vfy5he8ukO8V0md2qFcH1OnXVn5ZUSDlpoi7vkKAKh17lbLksJqHGYhwHcPprt2YUzIVY_qoCUewOorZo6cXr97MurkgNbmsPL84AAjK-0sPM0sOzulA8ob4N1wK5RJXkGFTdRfzx4Bs7oL3zCqEZOVSjHZFv_qEwBVqHOCMx1BQSkLPKkw2T2fYgCemlHkPX-yn9aSJnN3zey0RckxMv4vB_kLd1QC5PrkfwNefqle_7muNcjw59x7YXp1DLX_L8TiLOlWiIQyxsQ6fizHNhoMdJVqNpz-K_xUzwl7HaITehRGDhHPUULktJ5eK1soavZPYC9cWmmn6Dd5okEA.jpg",
     "https://media.interfax.com.ua/media/thumbs/images/2025/05/hadgx/oAcHIqF7XtuV.jpg",
     "https://cdn4.telesco.pe/file/XJ6oOZ9I8ZfRJmgAFHz28EK3B5UPTDsvpLEu_bO2ZU1ZLsAQWGubYMBBuaib4QFymcOBHY2pcVrApOfgDwlpIOIPz15spEpiIX4-fuCuB8gc4zIMISR4teB4dcbhgHdYzIPlEmq6ig4gimkNA5K8nSDLNDg31NRE49T4NI1SLYZztHCbYvM3S_sUTOAEFOP8Akb6F5XihbC1nhA278z4vpghYFgUeRCx0Z9UnTei9Q9xet6id9ySyIgjW7hDponpnJX10jBIpxpp_57X7tHPm3OA96pmdMAgzlp2AurC9zAeOxVehEB9w0A1O9qLUh-Qop3jUcizTSE37C5a5XkQSQ.jpg",
-    "https://cdn4.telesco.pe/file/l89ASNrDvwLH-mtbDHX8AVyyoQTLH1o6ql8s71AVxhjzPZUU3w5iBY-jOGx_9W5u1vykQguy-pZq1RulKbzZDHuMXQJ7WL_9oCrzaaonUinpG6gPyPYpEt7JLfh8EHS9cMsRTdAHAT-RU24YnevpanCaKD6pz9fPh2OGfHs3sMY9RoErf54HPB1YCQLIMEEkRECypB7SPqbQagZN-qvkz30G414SzYUVHE3cQxzxQPmF2TonwhID98hXxyw_6Neyv_ZV3M0V6sHvelOBIE5rCR-iiE9gG-iU0pfpIXovTDVW4cQXhbXxOiykfnLLnfjo9CbPettDbw5eb_awRNcNkw.jpg"
+    "https://cdn4.telesco.pe/file/l89ASNrDvwLH-mtbDHX8AVyyoQTLH1o6ql8s71AVxhjzPZUU3w5iBY-jOGx_9W5u1vykQguy-pZq1RulKbzZDHuMXQJ7WL_9oCrzaaonUinpG6gPyPYpEt7JLfh8EHS9cMsRTdAHAT-RU24YnevpanCaKD6pz9fPh2OGfHs3sMY9RoErf54HPB1YCQLIMEEkRECypB7SPqbQagZN-qvkz30G414SzYUVHE3cQxzxQPmF2TonwhID98hXxyw_6Neyv_ZV3M0V6sHvelOBIE5rCR-iiE9gG-iU0pfpIXovTDVW4cQXhbXxOiykfnLLnfjo9CbPettDbw5eb_awRNcNkw.jpg",
+    "https://media.interfax.com.ua/media/thumbs/images/2025/06/nkhwv/wArc7690yS26.jpg"
    ],
    "lessons": [],
    "games": [],
    "day": "2027-01-01",
-   "count": 4,
+   "count": 5,
    "deals": 0,
-   "last": 1798815153.722553
+   "last": 1798823947.384433
   },
   "games": {
    "scores": {
@@ -15328,11 +15686,6 @@
   }
  },
  "published": [
-  {
-   "ch": "Ukraine Tribune | Новини України",
-   "title": "Україна й росія домовилися про додатковий обмін полоненими 500 на 500 орієнтовно 7 січня 2027 року",
-   "ts": 1798648339.784971
-  },
   {
    "ch": "Ukraine Tribune | Новини України",
    "title": "30 грудня після атак рф блекаут у 8 областях: знеструмлені Харків, Чернігівщина, Кривий Ріг",
@@ -15722,6 +16075,21 @@
    "ch": "Геймпад",
    "title": "Arknights: Endfield отримає оновлення 2.0 «The Pallid's End» 7 січня 2027 року.",
    "ts": 1798820773.988359
+  },
+  {
+   "ch": "Front Tribune | Фронт України",
+   "title": "Монітори попередили про підвищену балістичну загрозу в ніч на 2 січня після 23:00 1 січня.",
+   "ts": 1798823947.384433
+  },
+  {
+   "ch": "Ukraine Tribune | Новини України",
+   "title": "1 січня о 8:10 FPV-дрон рф вдарив по цивільному авто у Слов'янську: загинув чоловік, дві жінки поранені",
+   "ts": 1798823947.384433
+  },
+  {
+   "ch": "Finance Tribune | Фінанси України",
+   "title": "Мінфін: надходження військового збору у 2026 році склали 202,12 млрд грн (+23,5%).",
+   "ts": 1798823947.384433
   }
  ]
 }
