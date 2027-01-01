@@ -3,42 +3,6 @@
  "channels": {
   "front": {
    "scores": {
-    "https://t.me/dnipropetrovskaODA/34368": [
-     0,
-     1798695605.783611
-    ],
-    "https://t.me/landforcesofukraine/34963": [
-     5,
-     1798695605.783611
-    ],
-    "https://censor.net/ua/news/4041510/dva-litaky-z-ukrainskymy-viiskovopolonenymy-pryzemlylysia-v-biloruskomu-homeli-biloruski-zmi": [
-     0,
-     1798695605.783611
-    ],
-    "https://censor.net/ua/news/4041509/nimechchyna-ne-prypynyt-dopomohu-ukraini-novorichne-zvernennia-mertsa": [
-     5,
-     1798695605.783611
-    ],
-    "https://armyinform.com.ua/2026/12/31/vtraty-okupantiv-za-dobu-sklaly-1933-vijskovyh-genshtab-zsu/": [
-     0,
-     1798695605.783611
-    ],
-    "https://t.me/operativnoZSU/229770": [
-     0,
-     1798695605.783611
-    ],
-    "https://armyinform.com.ua/2026/12/31/inzheneriya-dushi-yak-uchytel-tehnologij-z-chernigova-gotuye-fpv-rozrahunky-dlya-tro/": [
-     5,
-     1798695605.783611
-    ],
-    "https://censor.net/ua/news/4041508/vtraty-voroha-na-31-hrudnia-minus-1-933-okupanty-14-bbm-ta-24-artsystemy-za-dobu-infohrafika": [
-     0,
-     1798695605.783611
-    ],
-    "https://www.pravda.com.ua/news/2026/12/31/8070176/": [
-     0,
-     1798695605.783611
-    ],
     "https://armyinform.com.ua/2026/12/31/geroyi-ukrayiny-ta-ridni-zagyblyh-voyiniv-otrymaly-20-sertyfikativ-na-kvartyry-2/": [
      0,
      1798699321.005716
@@ -3348,6 +3312,42 @@
     "https://www.radiosvoboda.org/a/news-kyiv-pozhezha-v-hurtozhytku-zahyblyi/33931806.html": [
      0,
      1798838573.81921
+    ],
+    "https://t.me/kpszsu/109119": [
+     0,
+     1798840661.220287
+    ],
+    "https://t.me/kpszsu/109118": [
+     6,
+     1798840661.220287
+    ],
+    "https://censor.net/ua/news/4041757/odrazu-pislia-sviatkovoho-peremyria-rf-zapustyla-udarni-bpla-po-ukraini-de-letiat-drony": [
+     7,
+     1798840661.220287
+    ],
+    "https://t.me/Tsaplienko/104403": [
+     0,
+     1798840661.220287
+    ],
+    "https://t.me/operativnoZSU/229894": [
+     0,
+     1798840661.220287
+    ],
+    "https://www.pravda.com.ua/news/2027/01/01/8070403/": [
+     0,
+     1798840661.220287
+    ],
+    "https://censor.net/ua/news/4041756/putin-pryznachyv-prokurorom-okupovanoho-krymu-vykhidtsia-z-ufy": [
+     0,
+     1798840661.220287
+    ],
+    "https://www.radiosvoboda.org/a/news-shmyhal-naimashtabnisha-remontna-kampaniia-enerhetyka/33931809.html": [
+     0,
+     1798840661.220287
+    ],
+    "https://t.me/Tsaplienko/104402": [
+     6,
+     1798840661.220287
     ]
    },
    "media": [
@@ -3437,170 +3437,6 @@
   },
   "ukraine": {
    "scores": {
-    "https://suspilne.media/kropyvnytskiy/1471975-zminili-grafik-vidklucenna-elektriki-dla-kirovogradsini-na-31-grudna/": [
-     6,
-     1798695605.783611
-    ],
-    "https://suspilne.media/kharkiv/1472022-u-kupansku-na-vezi-vstanovili-alinku-prikrasenu-sevronami-101-i-okremoi-brigadi/": [
-     0,
-     1798695605.783611
-    ],
-    "https://suspilne.media/zaporizhzhia/1472021-na-zaporizzi-armia-rf-zavdala-1018-udariv-po-teritorii-53-naselenih-punktiv-e-poraneni/": [
-     6,
-     1798695605.783611
-    ],
-    "https://sport.rbc.ua/rus/basketball/mihaylyuk-vlashtuvav-shou-matchi-nyu-yorkom-1798695199.html": [
-     0,
-     1798695605.783611
-    ],
-    "https://t.me/dnipropetrovskaODA/34368": [
-     6,
-     1798695605.783611
-    ],
-    "https://suspilne.media/donbas/1471786-cerez-rozbiti-perepravi-ta-z-domasnimi-tvarinami-ak-evakuuutsa-ziteli-cerkaskoi-gromadi-na-doneccini-video/": [
-     5,
-     1798695605.783611
-    ],
-    "https://tsn.ua/glamur/viktoru-pavliku-61-iak-zminiuvavsia-zukhvalyy-roker-iz-dovhymy-kucheriamy-za-40-rokiv-na-stseni-3256391.html": [
-     0,
-     1798695605.783611
-    ],
-    "https://www.ukrinform.ua/rubric-ato/4200526-armia-rf-vtratila-na-vijni-proti-ukraini-se-1933-vijskovih-i-litak.html": [
-     0,
-     1798695605.783611
-    ],
-    "https://www.rbc.ua/rus/news/prezident-kubi-kinuv-viklik-trampu-pislya-1798694866.html": [
-     0,
-     1798695605.783611
-    ],
-    "https://t.me/novynylive/226141": [
-     0,
-     1798695605.783611
-    ],
-    "https://suspilne.media/1472017-ssa-prodovzuut-spriati-monitoringu-rezimu-pripinenna-vognu-miz-ukrainou-ta-rf-useucom/": [
-     0,
-     1798695605.783611
-    ],
-    "https://tsn.ua/politika/putin-vysunuv-trampu-novyy-ultymatum-shchodo-ukrayiny-kreml-zazadav-shche-kilka-oblastey-shokuvalni-detali-3256835.html": [
-     8,
-     1798695605.783611
-    ],
-    "https://interfax.com.ua/news/general/1260224.html": [
-     0,
-     1798695605.783611
-    ],
-    "https://tsn.ua/other/iak-finy-zihrivaiut-oseli-v-liuti-morozy-shcho-varto-pereyniaty-ukrayintsiam-3250359.html": [
-     0,
-     1798695605.783611
-    ],
-    "https://t.me/truexanewsua/151386": [
-     0,
-     1798695605.783611
-    ],
-    "https://nv.ua/ukr/world/countries/drugiy-etap-obminu-z-rf-do-gomelya-pribuli-dva-litaki-z-ukrajinskimi-viyskovopolonenimi-derzhzmi-bilorusi-50672219.html": [
-     0,
-     1798695605.783611
-    ],
-    "https://interfax.com.ua/news/general/1260228.html": [
-     0,
-     1798695605.783611
-    ],
-    "https://suspilne.media/kharkiv/1423805-na-harkivsini-9-diatimut-pogodinni-vidklucenna-svitla-grafik/": [
-     6,
-     1798695605.783611
-    ],
-    "https://t.me/novynylive/226139": [
-     0,
-     1798695605.783611
-    ],
-    "https://www.ukrinform.ua/rubric-world/4200518-v-ispanii-narodna-partia-vox-ne-garantue-vhodzenna-do-novogo-uradu.html": [
-     5,
-     1798695605.783611
-    ],
-    "https://styler.rbc.ua/rus/deliciously/shcho-robiti-kshcho-kachka-abo-kurka-pidgorila-1798659342.html": [
-     0,
-     1798695605.783611
-    ],
-    "https://tsn.ua/exclusive/ydemo-na-rekord-iak-za-10-rokiv-zminylysia-tsiny-na-bazovyy-koshyk-produktiv-v-ukrayini-3255235.html": [
-     0,
-     1798695605.783611
-    ],
-    "https://interfax.com.ua/news/general/1260222.html": [
-     0,
-     1798695605.783611
-    ],
-    "https://t.me/operativnoZSU/229770": [
-     0,
-     1798695605.783611
-    ],
-    "https://t.me/novynylive/226138": [
-     0,
-     1798695605.783611
-    ],
-    "https://suspilne.media/mykolaiv/1471895-prognoz-pogodi-u-mikolaevi-ta-oblasti-na-31-grudna/": [
-     0,
-     1798695605.783611
-    ],
-    "https://suspilne.media/vinnytsia/1471826-porivi-vitru-ta-do-7-gradusiv-tepla-akou-bude-pogoda-na-vinniccini-31-grudna/": [
-     0,
-     1798695605.783611
-    ],
-    "https://www.rbc.ua/rus/news/shche-dva-roki-viyni-chomu-mirni-peregovori-1798666941.html": [
-     5,
-     1798695605.783611
-    ],
-    "https://www.rbc.ua/rus/news/pogoda-ukrayini-daleko-perednovorichna-de-1798638784.html": [
-     0,
-     1798695605.783611
-    ],
-    "https://nv.ua/ukr/ukraine/events/vtrati-armiji-rf-u-tehnici-ta-osobovomu-skladi-onovleni-dani-vid-genshtabu-zsu-50672216.html": [
-     0,
-     1798695605.783611
-    ],
-    "https://nv.ua/ukr/ukraine/politics/sbu-zlivaye-dani-detektiviv-nabu-a-konverti-v-radi-ydut-cherez-arahamiyu-rozmova-nv-z-kalenyuk-50672038.html": [
-     6,
-     1798695605.783611
-    ],
-    "https://www.ukrinform.ua/rubric-regions/4200519-deputatu-harkivskoi-oblradi-povidomili-pro-pidozru-u-vnesenni-do-deklaracii-nedostovirnih-vidomostej-sap.html": [
-     0,
-     1798695605.783611
-    ],
-    "https://tsn.ua/ukrayina/stabilizatsiia-sytuatsiyi-v-enerhetytsi-rosiia-hotuyetsia-do-napadu-na-krayiny-baltiyi-holovni-novyny-nochi-31-hrudnia-2026-roku-3256831.html": [
-     0,
-     1798695605.783611
-    ],
-    "https://www.rbc.ua/rus/news/tsini-azs-31-grudnya-skilki-koshtue-benzin-1798692458.html": [
-     6,
-     1798695605.783611
-    ],
-    "https://suspilne.media/1472013-ak-mi-zustrili-zvilnenih-z-polonu-reportaz-suspilnogo-video/": [
-     0,
-     1798695605.783611
-    ],
-    "https://www.ukrinform.ua/rubric-society/4200513-v-ukraini-za-9-misaciv-zafiksovano-624-tisaci-zvernen-pro-domasne-nasilstvo-lubinec.html": [
-     0,
-     1798695605.783611
-    ],
-    "https://www.pravda.com.ua/news/2026/12/31/8070176/": [
-     0,
-     1798695605.783611
-    ],
-    "https://nv.ua/ukr/world/countries/udari-ssha-po-kubi-biliy-dim-oficiyno-povidomiv-kongres-pro-viyskovu-operaciyu-50672214.html": [
-     0,
-     1798695605.783611
-    ],
-    "https://tsn.ua/svit/novi-sanktsiyi-yes-i-brytaniyi-vdaryly-po-rosiyi-shche-do-startu-tankery-skupchylysia-bilia-norvehiyi-3256827.html": [
-     5,
-     1798695605.783611
-    ],
-    "https://tsn.ua/exclusive/miz-viynoiu-ta-rishenniamy-zakhodu-iakym-bude-2027-rik-dlia-ukrayinskoyi-ekonomiky-3251943.html": [
-     0,
-     1798695605.783611
-    ],
-    "https://suspilne.media/dnipro/1472018-grafiki-pogodinnih-vimknen-svitla-na-dnipropetrovsini-31-grudna/": [
-     6,
-     1798695605.783611
-    ],
     "https://nv.ua/ukr/world/geopolitics/udari-ssha-po-kubi-gavana-zayavila-shcho-ne-sdastsya-posolstvo-zaklikalo-amerikanciv-vijizditi-50672223.html": [
      0,
      1798699321.005716
@@ -14361,6 +14197,74 @@
     "https://www.radiosvoboda.org/a/news-kyiv-pozhezha-v-hurtozhytku-zahyblyi/33931806.html": [
      5,
      1798838573.81921
+    ],
+    "https://t.me/kpszsu/109119": [
+     0,
+     1798840661.220287
+    ],
+    "https://t.me/kpszsu/109118": [
+     0,
+     1798840661.220287
+    ],
+    "https://t.me/uniannet/211380": [
+     0,
+     1798840661.220287
+    ],
+    "https://t.me/operativnoZSU/229894": [
+     0,
+     1798840661.220287
+    ],
+    "https://www.rbc.ua/rus/news/tramp-virishiv-vidnoviti-masshtabni-udari-1798839928.html": [
+     8,
+     1798840661.220287
+    ],
+    "https://tsn.ua/ato/shakhedy-iaki-rozrizaiut-metal-flesh-poperedyv-pro-novu-zahrozu-3257843.html": [
+     6,
+     1798840661.220287
+    ],
+    "https://www.pravda.com.ua/news/2027/01/01/8070403/": [
+     0,
+     1798840661.220287
+    ],
+    "https://tsn.ua/svit/kremlivski-kuranty-zamovkly-rosiiany-zahovoryly-pro-lykhe-peredvistia-3257839.html": [
+     0,
+     1798840661.220287
+    ],
+    "https://www.ukrinform.ua/rubric-world/4201049-britania-timcasovo-vidklikae-svoih-diplomativ-z-iranu.html": [
+     7,
+     1798840661.220287
+    ],
+    "https://suspilne.media/1472663-u-evrosouzi-pocala-diati-povna-zaborona-na-import-rosijskogo-skraplenogo-gazu/": [
+     7,
+     1798840661.220287
+    ],
+    "https://suspilne.media/donbas/1472402-ataki-rf-popri-novoricne-peremira-front-na-doneccini-ta-lugansini-2-sicna-2027-roku/": [
+     0,
+     1798840661.220287
+    ],
+    "https://www.radiosvoboda.org/a/news-shmyhal-naimashtabnisha-remontna-kampaniia-enerhetyka/33931809.html": [
+     6,
+     1798840661.220287
+    ],
+    "https://t.me/uniannet/211379": [
+     0,
+     1798840661.220287
+    ],
+    "https://suspilne.media/vinnytsia/1472662-valerij-vojtovskij-z-vinniccini-povernuvsa-z-rosijskogo-polonu/": [
+     7,
+     1798840661.220287
+    ],
+    "https://tsn.ua/ukrayina/v-ukrayini-raketna-nebezpeka-u-pershu-khvylynu-pislia-peremyria-kudy-letiat-rakety-3257831.html": [
+     0,
+     1798840661.220287
+    ],
+    "https://life.nv.ua/ukr/znamenitosti/holostyak-postshou-v-yacheslav-kravcov-i-diana-zotova-buduyut-stosunki-pislya-finalu-y-dosi-razom-foto-50672551.html": [
+     0,
+     1798840661.220287
+    ],
+    "https://suspilne.media/sport/1472658-al-nasr-kristianu-ronaldu-perervav-rekordnu-svitovu-seriu-komanda-vperse-za-104-matci-ne-zabila-v-cempionati/": [
+     0,
+     1798840661.220287
     ]
    },
    "media": [
