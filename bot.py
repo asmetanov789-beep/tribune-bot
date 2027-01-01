@@ -105,7 +105,7 @@ def shorten(text, room):
 
 
 def footer(channel):
-    return f'<a href="https://t.me/{channel["chat"].lstrip("@")}">{html.escape(channel["name"])}</a>'
+    return f'<a href="https://t.me/{channel["chat"].lstrip("@")}">{html.escape(channel.get("footer") or channel["name"])}</a>'
 
 
 def caption(channel, post, link=None, limit=1000):
