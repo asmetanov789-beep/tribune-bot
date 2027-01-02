@@ -452,11 +452,13 @@ class Run:
                         + ([] if candidates else [e for e in extra if e["type"] == "photo"])
             except Exception as e:
                 print(f"  ! Steam: {type(e).__name__}")
-        if not candidates:
-            for o in same:
+        files = []
+        if candidates:  # запасне фото з архіву шукаємо, лише якщо не підійде нічого про саму подію
+            files = self.media_for(channel, st, {**post, "photo_query": ""} if same else post, candidates)
+        if not files and (same or not candidates):
+            for o in same[:3]:
                 sources.open_article(o)
-                candidates += o["media"][:2]
-        files = self.media_for(channel, st, post, candidates)
+            files = self.media_for(channel, st, post, [m for o in same[:3] for m in o["media"][:2]])
 
         if item["kind"] == "deal":
             link = f'<a href="{sources.STEAM}/app/{item["appid"]}/">Сторінка гри у Steam</a>'
