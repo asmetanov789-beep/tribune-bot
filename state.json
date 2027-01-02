@@ -3,54 +3,6 @@
  "channels": {
   "front": {
    "scores": {
-    "https://censor.net/ua/news/4041637/zelenskyi-vystupaie-iz-novorichnym-zvernenniam-do-ukraintsiv": [
-     0,
-     1798753180.270861
-    ],
-    "https://t.me/insiderUKR/141671": [
-     0,
-     1798753180.270861
-    ],
-    "https://censor.net/ua/news/4041649/raketnyi-kompleks-neptun-u-hirliandakh-zdiisnyv-sviatkovyi-pusk-novorichne-pryvitannia-vid-vms-zsu": [
-     6,
-     1798753180.270861
-    ],
-    "https://www.radiosvoboda.org/a/news-bilorus-perelik-kiberzlochyniv-dyskredytatsia-lukashenka/33931419.html": [
-     0,
-     1798753180.270861
-    ],
-    "https://censor.net/ua/news/4041648/viriu-shcho-ukraintsi-u-2027-rotsi-nareshti-pochuiut-bazhane-viina-zakinchylas-zaluzhnyi": [
-     0,
-     1798753180.270861
-    ],
-    "https://censor.net/ua/news/4041647/stolychni-patrulni-pratsiuiut-u-posylenomu-rezhymi-kyian-zaklykaly-dotrymuvatysia-pravyl-v": [
-     0,
-     1798753180.270861
-    ],
-    "https://t.me/Tsaplienko/104357": [
-     0,
-     1798753180.270861
-    ],
-    "https://t.me/landforcesofukraine/34994": [
-     0,
-     1798753180.270861
-    ],
-    "https://censor.net/ua/news/4041646/my-maiemo-tisni-krovni-uzy-si-tszinpin-u-novorichnomu-zvernenni-zaklykav-taivan-do-vozziednannia": [
-     0,
-     1798753180.270861
-    ],
-    "https://t.me/operativnoZSU/229851": [
-     0,
-     1798753180.270861
-    ],
-    "https://www.pravda.com.ua/news/2026/12/31/8070302/": [
-     7,
-     1798753180.270861
-    ],
-    "https://www.radiosvoboda.org/a/news-komanduvannia-zsu-96-boiezitknen-protiahom-dnia/33931417.html": [
-     7,
-     1798753180.270861
-    ],
     "https://t.me/operativnoZSU/229859": [
      0,
      1798755909.579399
@@ -2794,7 +2746,7 @@
      1798896902.331074
     ],
     "https://t.me/Tsaplienko/104435": [
-     9,
+     0,
      1798896902.331074
     ],
     "https://t.me/ButusovPlus/35979": [
@@ -2804,6 +2756,94 @@
     "https://www.radiosvoboda.org/a/news-iran-internet/33932190.html": [
      0,
      1798896902.331074
+    ],
+    "https://censor.net/ua/news/4041814/zelenskyi-proviv-rozmovu-z-trampom-obhovoryly-tretii-etap-peremyria-ta-postachannia": [
+     0,
+     1798899332.988084
+    ],
+    "https://www.pravda.com.ua/news/2027/01/02/8070464/": [
+     0,
+     1798899332.988084
+    ],
+    "https://t.me/insiderUKR/141742": [
+     0,
+     1798899332.988084
+    ],
+    "https://t.me/ssternenko/68041": [
+     7,
+     1798899332.988084
+    ],
+    "https://t.me/synegubov/29067": [
+     0,
+     1798899332.988084
+    ],
+    "https://censor.net/ua/news/4041813/rashyst-namahavsia-zbyty-ukrainskyi-dron-iz-prychepa-a-v-rezultati-zalyshyvsia-na-uzbichchi-bez": [
+     6,
+     1798899332.988084
+    ],
+    "https://militarnyi.com/uk/news/tramp-vidnovyv-viynu-z-iranom-shchob-zavershyty-yiyi-z-pozytsiyi-syly-axios/": [
+     0,
+     1798899332.988084
+    ],
+    "https://www.pravda.com.ua/news/2027/01/02/8070462/": [
+     0,
+     1798899332.988084
+    ],
+    "https://t.me/operativnoZSU/229919": [
+     0,
+     1798899332.988084
+    ],
+    "https://t.me/VA_Kyiv/23831": [
+     9,
+     1798899332.988084
+    ],
+    "https://t.me/insiderUKR/141741": [
+     0,
+     1798899332.988084
+    ],
+    "https://censor.net/ua/news/4041811/fond-poroshenka-vykupyv-u-vyrobnyka-ves-obsiah-ekskavatoriv-dlia-zsu-na-tsei-rik": [
+     0,
+     1798899332.988084
+    ],
+    "https://www.pravda.com.ua/news/2027/01/02/8070456/": [
+     6,
+     1798899332.988084
+    ],
+    "https://www.radiosvoboda.org/a/news-iran-udary-ssha-izrailu-zahybli/33932211.html": [
+     0,
+     1798899332.988084
+    ],
+    "https://t.me/dnipropetrovskaODA/34401": [
+     5,
+     1798899332.988084
+    ],
+    "https://censor.net/ua/news/4041809/iran-atakuvav-posolstva-ssha-ziavylysia-kadry-ymovirnoho-udaru-po-amerykanskomu-dyppredstavnytstvu": [
+     0,
+     1798899332.988084
+    ],
+    "https://censor.net/ua/news/4041808/nova-avariia-v-enerhosystemi-na-zaporizhzhi-vzhe-vidnovyly-enerhopostachannia": [
+     0,
+     1798899332.988084
+    ],
+    "https://t.me/ButusovPlus/35980": [
+     0,
+     1798899332.988084
+    ],
+    "https://www.pravda.com.ua/news/2027/01/02/8070455/": [
+     0,
+     1798899332.988084
+    ],
+    "https://t.me/Tsaplienko/104440": [
+     0,
+     1798899332.988084
+    ],
+    "https://www.radiosvoboda.org/a/news-zaporizhzhia-ataka/33932202.html": [
+     7,
+     1798899332.988084
+    ],
+    "https://t.me/ssternenko/68040": [
+     6,
+     1798899332.988084
     ]
    },
    "media": [
@@ -2898,9 +2938,9 @@
    ],
    "games": [],
    "day": "2027-01-02",
-   "count": 8,
+   "count": 9,
    "deals": 0,
-   "last": 1798896902.331074,
+   "last": 1798899332.988084,
    "lesson_tries": [
     "2027-01-02",
     1
@@ -12203,6 +12243,86 @@
     "https://t.me/Minfin_com_ua/30743": [
      7,
      1798896902.331074
+    ],
+    "https://interfax.com.ua/news/general/1261095.html": [
+     5,
+     1798899332.988084
+    ],
+    "https://t.me/WatcherGuru/17033": [
+     0,
+     1798899332.988084
+    ],
+    "https://biz.liga.net/ua/transport/news/chastka-elektromobiliv-sered-novykh-avto-v-norvehii-zrosla-do-98-2-tse-svitovyy-rekord": [
+     0,
+     1798899332.988084
+    ],
+    "https://oilprice.com/Latest-Energy-News/World-News/Iran-War-Triggers-Widespread-Disruptions-Across-Gulf-Energy-Ports.html": [
+     0,
+     1798899332.988084
+    ],
+    "https://epravda.com.ua/svit/u-litvi-hakeri-vikrali-dani-2-9-milyona-osib-829323/": [
+     0,
+     1798899332.988084
+    ],
+    "https://t.me/Minfin_com_ua/30745": [
+     0,
+     1798899332.988084
+    ],
+    "https://t.me/WatcherGuru/17032": [
+     0,
+     1798899332.988084
+    ],
+    "https://ain.ua/2026/12/23/ukrayinski-vojenni-dani-ta-superecka-anthropic-iz-pentagonom-shho-vidbuvalosia-v-derzavnomu-oboronnomu-si-u-2026-roci/": [
+     0,
+     1798899332.988084
+    ],
+    "https://t.me/WatcherGuru/17030": [
+     8,
+     1798899332.988084
+    ],
+    "https://cointelegraph.com/news/washington-judge-holds-kalshi-in-contempt-levies-fines-for-breaching-betting-injunction?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": [
+     0,
+     1798899332.988084
+    ],
+    "https://interfax.com.ua/news/general/1261092.html": [
+     0,
+     1798899332.988084
+    ],
+    "https://www.cnbc.com/2027/01/02/berkshire-beats-sp-500-in-2026-by-biggest-margin-in-four-years.html": [
+     5,
+     1798899332.988084
+    ],
+    "https://epravda.com.ua/energetika/na-zaes-blekaut-829322/": [
+     0,
+     1798899332.988084
+    ],
+    "https://biz.liga.net/ua/industry/news/kytay-zvidky-ukraina-vvozyt-91-batarey-skasuvav-pilhu-na-ikh-eksport": [
+     6,
+     1798899332.988084
+    ],
+    "https://epravda.com.ua/svit/nafta-na-dorozi-do-rizkogo-stribka-cini-pislya-novih-atak-po-iranu-829321/": [
+     0,
+     1798899332.988084
+    ],
+    "https://biz.liga.net/ua/energy/news/rukh-suden-v-ormuzkiy-prototsi-znovu-zupynyvsia-cherez-udary-po-iranu---bloomberg": [
+     0,
+     1798899332.988084
+    ],
+    "https://epravda.com.ua/energetika/na-dnipropetrovshchini-stavsya-blekaut-829320/": [
+     0,
+     1798899332.988084
+    ],
+    "https://biz.liga.net/ua/transport/news/polshcha-vpershe-za-32-roky-pustyla-potiah-do-kordonu-z-ukrainoiu-v-malkhovitse": [
+     0,
+     1798899332.988084
+    ],
+    "https://epravda.com.ua/svit/chi-spravdi-ekonomika-pivnichnoji-koreji-vidnovlyuyetsya-829319/": [
+     0,
+     1798899332.988084
+    ],
+    "https://biz.liga.net/ua/transport/news/nova-poshta-pidvyshchyla-taryfy-z-1-sichnia-shcho-zminylosia": [
+     6,
+     1798899332.988084
     ]
    },
    "media": [
@@ -12231,9 +12351,9 @@
    "lessons": [],
    "games": [],
    "day": "2027-01-02",
-   "count": 3,
+   "count": 4,
    "deals": 0,
-   "last": 1798889770.75715
+   "last": 1798899332.988084
   },
   "games": {
    "scores": {
@@ -12540,6 +12660,10 @@
     "https://www.pocketgamer.com/solitaire-grand-harvest/free-coins/": [
      0,
      1798896902.331074
+    ],
+    "https://www.gamesradar.com/games/horror/hideo-kojimas-mysterious-horror-game-od-will-enter-a-crucial-phase-this-year-but-physint-seems-like-its-still-a-long-way-out/": [
+     5,
+     1798899332.988084
     ]
    },
    "media": [
@@ -12593,21 +12717,6 @@
   }
  },
  "published": [
-  {
-   "ch": "Front Tribune | Фронт України",
-   "title": "31 грудня російський дрон влучив в авто в Харкові: загинула дитина, батько та друга дитина поранені",
-   "ts": 1798725615.854196
-  },
-  {
-   "ch": "Ukraine Tribune | Новини України",
-   "title": "З 1 січня 2027 року зростають мінімалка й пенсія, змінюються пенсійний стаж і виплати",
-   "ts": 1798725615.854196
-  },
-  {
-   "ch": "Game Tribune | Ігрові новини",
-   "title": "Моддер показав 3D-ремейк першої GTA (1997) з елементами GTA III, Vice City та San Andreas",
-   "ts": 1798725615.854196
-  },
   {
    "ch": "Front Tribune | Фронт України",
    "title": "66-ту ОМБр очолив Олександр Новіков замість Ростислава Силівакіна, начштабу став Сергій Гальченко.",
@@ -12957,16 +13066,7 @@
   {
    "ch": "Finance Tribune | Фінанси України",
    "title": "У Раді назвали плани на 2027: SEPA 12 січня, дискусія про ПДВ для ФОП, 450 законів для ЄС",
-   "ts": 1798880633.943485,
-   "follow": {
-    "about": "450 законів для ЄС, ПДВ для ФОП і SEPA: що чекає на Раду у 2027 році. У Раді назвали плани на 2027: SEPA 12 січня, дискусія про ПДВ для ФОП, 450 законів для ЄС",
-    "official_only": false,
-    "seen": [
-     "https://biz.nv.ua/ukr/economics/rahunki-pid-pitannyam-pdv-dlya-fop-sepa-12-sichnya-ta-450-zakoniv-yes-u-radi-nazvali-mezhi-2027-go-50672559.html"
-    ],
-    "msg": 45,
-    "text": "🏛 <b>450 законів для ЄС, ПДВ для ФОП і SEPA: що чекає на Раду у 2027 році</b>\n\n<b>12 січня</b> названо орієнтиром для голосування за SEPA, тобто приєднання до єдиної зони платежів у євро. Камінь спотикання: доступ Генпрокуратури й поліції до банківських рахунків і комірок людей.\n\n<b>ПДВ для «спрощенців»</b>, якого вимагає МВФ, у Раді готові обговорювати у 2027-му й шукати компроміс, каже Андрій Мотовиловець зі «Слуги народу».\n\nА ще близько 450 законів для вступу в ЄС. За чинним регламентом стільки не проштовхнути, тож планують окрему процедуру.\n\n<blockquote>У жовтні зупинилися платежі повністю, бюджет зупинився. Марченко просто зупинив бюджет через невиконання умов</blockquote>\n\n<a href=\"https://t.me/finance_tribune\">Finance Tribune | Підписатись</a>"
-   }
+   "ts": 1798880633.943485
   },
   {
    "ch": "Front Tribune | Фронт України",
@@ -13051,6 +13151,27 @@
     ],
     "msg": 103,
     "text": null
+   }
+  },
+  {
+   "ch": "Front Tribune | Фронт України",
+   "title": "2 січня 2027 рф перекидає Ту-22М3 на авіабазу «Оленья», ризик пусків Х-22/32 у найближчі дні",
+   "ts": 1798899332.988084
+  },
+  {
+   "ch": "Finance Tribune | Фінанси України",
+   "title": "Іран пригрозив ударами по НПЗ, нафтохімії та енергетичній інфраструктурі Близького Сходу (02.01.2027)",
+   "ts": 1798899332.988084,
+   "follow": {
+    "about": "Іран пригрозив ударами по енергетичних об’єктах усього Близького Сходу. Іран пригрозив ударами по НПЗ, нафтохімії та енергетичній інфраструктурі Близького Сходу (02.01.2027)",
+    "official_only": false,
+    "words": [],
+    "seen": [
+     "https://t.me/WatcherGuru/17033",
+     "https://t.me/novynylive/226369"
+    ],
+    "msg": 47,
+    "text": "🛢 <b>Іран пригрозив ударами по енергетичних об’єктах усього Близького Сходу</b>\n\nУ Тегерані заявляють, що США самі <b>«відчинили двері» для атак на нафтопереробні та нафтохімічні заводи</b>, і обіцяють відповідь. Трамп раніше пригрозив знищити інфраструктуру Ірану, якщо той вдарить по енергетичних об’єктах регіону.\n\nДля ринку це погані новини: <b>експорт нафти й газу з регіону вже порушений</b>, є екстрені закриття портів і зупинки виробництва. А світовий енергоринок лише почав оговтуватися після шоку постачання 2026 року.\n\n<a href=\"https://t.me/finance_tribune\">Finance Tribune | Підписатись</a>"
    }
   }
  ]
