@@ -70,7 +70,7 @@ def channel_state(state, channel, local, now):
     for key, empty in (("scores", {}), ("media", []), ("lessons", []), ("games", [])):
         st.setdefault(key, empty)
     if st.get("day") != local.date().isoformat():
-        st.update(day=local.date().isoformat(), count=0, deals=0, live=0)
+        st.update(day=local.date().isoformat(), count=0, deals=0, live=0, flash=0)
     old = (now - timedelta(hours=40)).timestamp()
     month = (now - timedelta(days=30)).timestamp()  # знижки тривають довго, їх пам'ятаємо довше
     st["scores"] = {k: v for k, v in st["scores"].items()
@@ -91,6 +91,9 @@ def plan(channel, st, local, now):
     urgent = URGENT if channel.get("breaking") and count < posts["surge"] else None
     if urgent and now.timestamp() - st.get("last", 0) < channel.get("urgent_gap_minutes", 0) * 60:
         urgent = TOP  # щойно був пост: перебити паузу може лише найголовніше
+        hour = [t for t in st.get("breaks", []) if t > now.timestamp() - 3600]
+        if len(hour) >= channel.get("top_per_hour", 99):
+            urgent = None  # запобіжник від спаму, якщо ШІ вважає найголовнішим усе підряд
     start, end = (minutes(c) for c in channel["hours"])
     clock = local.hour * 60 + local.minute
     if not start <= clock < end or count >= posts["max"]:
@@ -127,6 +130,8 @@ def footer(channel):
 
 
 def caption(channel, post, link=None, limit=1000):
+    if post.get("flash"):  # найважливіше: один рядок без фото, відео й підпису
+        return f"‼️ ‼️ {html.escape(post['flash'].strip().rstrip('.').upper(), quote=False)}"
     head = (f"{html.escape(post['emoji'].strip()[:8])} "
             f"<b>{html.escape(shorten(post['headline'].replace('**', '').rstrip('.'), 170), quote=False)}</b>").strip()
     paras = [rich(p) for p in post["paragraphs"] if p.strip()]
@@ -245,7 +250,9 @@ class Run:
         self.now = datetime.now(timezone.utc)
         self.local = self.now.astimezone(ZoneInfo(cfg["timezone"]))
         everything = [i for items, _ in fetched.values() for i in items]
-        self.everything = [i for i in everything if not i.get("minor")]
+        # scene: канали очевидців, звідти беремо лише відео, а не новини чи підтвердження
+        self.scenes = [i for i in everything if i.get("scene") and not i.get("minor")]
+        self.everything = [i for i in everything if not i.get("minor") and not i.get("scene")]
         fresh = self.now - timedelta(minutes=90)
         self.alerts = sorted({i["link"]: i for i in everything if i.get("alert") and i["date"] >= fresh}.values(),
                              key=lambda i: i["date"])[-15:]
@@ -296,9 +303,13 @@ class Run:
             print(f"  запам'ятав відео, які вже були в каналі: {len(st['prints'])}")
         return st["prints"]
 
-    def videos_for(self, about, date, skip=(), official_only=False):
-        """Відео цієї самої події з усіх джерел мережі."""
+    def videos_for(self, about, date, skip=(), official_only=False, words=()):
+        """Відео цієї самої події з усіх джерел мережі. words: та сама подія іншими мовами."""
         pool = sources.similar(about, date, self.everything, skip)
+        if self.scenes:
+            for text in (about, *words):
+                pool += sources.similar(text, date, self.scenes, skip, top=5)
+            pool = list({o["link"]: o for o in pool}.values())[:20]
         if official_only:
             pool = [o for o in pool if o["trust"] != "osint"]
         if not pool:
@@ -321,7 +332,8 @@ class Run:
                 del p["follow"]  # більше не чекаємо
                 continue
             when = datetime.fromtimestamp(p["ts"], timezone.utc)
-            found, pool = self.videos_for(f["about"], when, set(f["seen"]), f["official_only"])
+            found, pool = self.videos_for(f["about"], when, set(f["seen"]), f["official_only"],
+                                          f.get("words", ()))
             f["seen"] += [o["link"] for o in pool]  # кожен пост перевіряємо один раз
             if not found:
                 continue
@@ -454,11 +466,18 @@ class Run:
             live = channel.get("live")
             live = bool(live and item.get("score", 0) >= URGENT and level != "single"
                         and age <= live["max_age_minutes"] and st.get("live", 0) < live["per_day"])
+            flash = bool(channel.get("flash") and item.get("score", 0) >= TOP and level != "single"
+                         and age <= channel["flash"]["max_age_minutes"]
+                         and st.get("flash", 0) < channel["flash"]["per_day"])
             post = editor.write_post(self.ai, channel, item, others, level,
-                                     self.history(), alerts, roundup, live)
+                                     self.history(), alerts, roundup, live, flash)
             if not roundup:
                 post["summary"] = []
             post["live"] = bool(live and post.get("live") and not post["summary"])
+            if not flash or post["live"] and st.get("form") == "flash":  # формати чергуються
+                post["flash"] = ""
+            if post.get("flash", "").strip():
+                post["live"] = False
             # застаріле попередження шкідливе: люди вирішать, що загроза саме зараз
             if post["ok"] and post["threat"] and age > channel.get("threat_max_minutes", 90):
                 post.update(ok=False, reason=f"загроза застаріла, минуло {age:.0f} хв")
@@ -470,6 +489,17 @@ class Run:
             score[:] = [score[0], score[1], waits + 1] if waiting else [0, score[1]]
             print(f"  {'чекаю підтвердження' if waiting else 'пропуск'}: {item['title'][:80]} ({post['reason'][:80]})")
             return False
+
+        if item.get("score", 0) >= TOP:
+            hour = self.now.timestamp() - 3600
+            st["breaks"] = [t for t in st.get("breaks", []) if t > hour] + [self.now.timestamp()]
+        words = [w for w in post.get("video_words", []) if w.strip()][:4]
+        if post.get("flash", "").strip():  # не чекаємо ні фото, ні відео
+            post["event"] += " (вийшло одним рядком, пост із подробицями ще потрібен)"
+            self.publish(channel, st, post, [])
+            st.update(flash=st.get("flash", 0) + 1, form="flash")
+            st["scores"][item["link"]][0] = 0
+            return True
 
         candidates = list(item["media"])
         same = [others[n] for n in dict.fromkeys(post["same_event"]) if 0 <= n < len(others)]
@@ -483,10 +513,10 @@ class Run:
         if item["kind"] != "deal" and not post["threat"]:
             # шукаємо завжди: власне відео новини може бути з водяним знаком, а в іншого джерела чисте
             about = f"{post['headline']}. {post['event']}"
-            found, pool = self.videos_for(about, item["date"], {item["link"]}, unconfirmed)
+            found, pool = self.videos_for(about, item["date"], {item["link"]}, unconfirmed, words)
             own = [c for c in candidates if c["type"] == "video"]
             candidates = own[:1] + found[:3] + own[1:] + [c for c in candidates if c["type"] != "video"]
-            follow = {"about": about, "official_only": unconfirmed,
+            follow = {"about": about, "official_only": unconfirmed, "words": words,
                       "seen": [item["link"]] + [o["link"] for o in pool]}
         if channel.get("steam_media") and (app or post["game"].strip()):
             try:
@@ -517,7 +547,7 @@ class Run:
         if post["live"]:
             fact = re.sub(r"^\W*прямо зараз[\s:,.—–-]*", "", post["headline"], flags=re.I)
             post.update(emoji="🔴", headline=f"Прямо зараз: {fact}")
-            st["live"] = st.get("live", 0) + 1
+            st.update(live=st.get("live", 0) + 1, form="live")
         self.publish(channel, st, post, files, link, follow)
         st["scores"][item["link"]][0] = 0
         st["deals"] += item["kind"] == "deal"
@@ -698,7 +728,9 @@ def main():
             sys.exit("Не задано ключ: TELEGRAM_BOT_TOKEN")
         ai = editor.AI(cfg["models"])
     helpers = {h for c in channels for h in c.get("read_also", [])}
-    fetched = sources.collect_all(channels + [c for c in enabled if c["id"] in helpers and c not in channels])
+    scenes = [{"sources": [{**s, "scene": True, "trust": "osint"} for s in c["video_sources"]]}
+              for c in channels if c.get("video_sources") and (args.channel != "all" or mode == "preview")]
+    fetched = sources.collect_all(channels + [c for c in enabled if c["id"] in helpers and c not in channels] + scenes)
     if args.check:
         return check_sources(channels, fetched)
     if args.channel == "all" and mode != "preview":  # канал з separate: true веде окремий процес (news.yml)

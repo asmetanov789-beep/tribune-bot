@@ -23,6 +23,8 @@ models:
 #   alert: true            канал тривог: за ним бот перевіряє, чи загроза ще триває
 #   separate: true         канал веде окремий процес (.github/workflows/news.yml), перевірка кожні 5 хвилин
 #   urgent_gap_minutes     пауза після поста навіть для термінових новин (немає = виходять без паузи)
+#   flash                  найважливіше одним рядком без фото: «‼️ ‼️ ФАКТ - ДЖЕРЕЛО»
+#   video_sources          канали очевидців: звідти беруться лише відео, новини з них не пишуться
 #   unique_video: true     те саме відео не виходить двічі, навіть з іншого джерела
 #   read_also              джерела яких каналів ще читати, щоб підтверджувати новини й шукати відео
 #   wait_checks            скільки перевірок чекати на підтвердження новини (якщо немає, 4)
@@ -125,6 +127,8 @@ channels:
     hours: ["07:00", "23:00"]
     gap_minutes: 40
     urgent_gap_minutes: 30      # термінове теж чекає; раніше виходить лише найголовніше (10 з 10)
+    top_per_hour: 3             # стільки разів на годину подія на 10 з 10 може вийти без паузи
+    flash: {per_day: 4, max_age_minutes: 45}
     unique_video: true
     separate: true
     read_also: [front]
@@ -165,6 +169,18 @@ channels:
       якщо даних ще немає, напиши «інформація уточнюється».
       «росія», «путін» пиши з малої літери. Не розкривай точні адреси та наслідки влучань,
       яких немає в офіційних повідомленнях.
+    video_sources:
+      - {name: "Clash Report", tg: ClashReport, pages: 2}
+      - {name: "War & Forces Witness", tg: wfwitness, pages: 3}
+      - {name: "OSINT Live", tg: osintlive, pages: 3}
+      - {name: "Iran International", tg: iranintltv, pages: 2}
+      - {name: "Vahid Online", tg: VahidOnline, pages: 2}
+      - {name: "Abu Ali", tg: englishabuali, pages: 2}
+      - {name: "AMK Mapping", tg: AMK_Mapping, pages: 2}
+      - {name: "NEXTA", tg: nexta_live, pages: 2}
+      - {name: "ТСН TG", tg: TCH_channel, pages: 2}
+      - {name: "Реальна війна", tg: voynareal, pages: 2}
+      - {name: "Харків Life", tg: kharkivlife, pages: 2}
     sources:
       - {name: "Українська правда", rss: "https://www.pravda.com.ua/rss/view_news/"}
       - {name: "Суспільне", rss: "https://suspilne.media/rss/all.rss"}

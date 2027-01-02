@@ -101,7 +101,7 @@ def fetch_tg(src):
             "link": f"https://t.me/{msg['data-post']}", "text": text[:6000],
             "date": datetime.fromisoformat(stamp["datetime"]).astimezone(timezone.utc),
             "media": media, "source": src["name"], "trust": src.get("trust", "media"), "kind": "tg",
-            "alert": src.get("alert", False), "minor": minor,
+            "alert": src.get("alert", False), "minor": minor, "scene": src.get("scene", False),
         })
     return items
 
