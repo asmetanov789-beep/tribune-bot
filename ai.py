@@ -198,7 +198,7 @@ CONFIRMED = {
 }
 
 
-def write_post(ai, channel, item, others, level, published, alerts=(), roundup=False, live=False, flash=False):
+def write_post(ai, channel, item, others, level, published, alerts=(), roundup=False, live=False, flash=False, recent=()):
     extra = "\n\n".join(f"<also n=\"{n}\" trust=\"{o['trust']}\">\n{o['title']}\n{o['text'][:1500]}\n</also>"
                         for n, o in enumerate(others))
     if alerts:
@@ -216,7 +216,8 @@ def write_post(ai, channel, item, others, level, published, alerts=(), roundup=F
         "ok: false, якщо фактів замало, це реклама, не тема каналу або та сама подія вже вийшла "
         "без суттєвих змін.\n"
         "reason: коротко, чому ok: false; інакше порожньо.\n"
-        "emoji: один емодзі за змістом.\n"
+        "emoji: один емодзі за змістом."
+        + (f" В останніх постах уже були {' '.join(recent)}, візьми інший." if recent else "") + "\n"
         "headline: головний факт, із цифрою, якщо вона є; до 100 символів, без крапки в кінці.\n"
         f"paragraphs: {channel['length']} Найважливіше виділи так: **фрагмент**, не більше двох "
         "разів. Заголовок у тексті не повторюй.\n"

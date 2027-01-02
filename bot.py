@@ -398,6 +398,8 @@ class Run:
         ts = self.now.timestamp()
         st["count"] += 1
         st["last"] = ts
+        if channel.get("calm_emoji") and not post.get("flash"):
+            st["emojis"] = (st.get("emojis", []) + [post["emoji"].strip()[:8]])[-4:]
         st["media"] = (st["media"] + [f["url"].split("?")[0] for f in files])[-300:]
         fresh = [f["print"] for f in files if f.get("print")]
         if fresh:
@@ -449,7 +451,11 @@ class Run:
         if channel.get("coverage"):
             pool = [i for i in pool if i["score"] >= 5]  # дрібниці не піднімаємо, навіть якщо про них пишуть усі
             pool = self.by_coverage(pool)
-        pool = [i for i in pool if i["score"] >= floor]
+        # удень те, про що пишуть усі, виходить нарівні з терміновим: інакше термінове щоразу його випереджає
+        start, end = (minutes(c) for c in channel["hours"])
+        day = start <= self.local.hour * 60 + self.local.minute < end
+        pool = [i for i in pool if i["score"] >= floor
+                or floor == URGENT and day and i["score"] >= GOOD and i.get("coverage", 0) >= 5]
         if st["deals"] >= channel.get("deals_per_day", 0):
             pool = [i for i in pool if i["kind"] != "deal"]
         pool = sorted(pool, key=lambda i: (i["score"], i.get("coverage", 0), i["date"]), reverse=True)
@@ -506,9 +512,12 @@ class Run:
                          and age <= channel["flash"]["max_age_minutes"]
                          and st.get("flash", 0) < channel["flash"]["per_day"])
             post = editor.write_post(self.ai, channel, item, others, level,
-                                     self.history(), alerts, roundup, live, flash)
+                                     self.history(), alerts, roundup, live, flash,
+                                     st.get("emojis", ()) if channel.get("calm_emoji") else ())
             if not roundup:
                 post["summary"] = []
+            if channel.get("calm_emoji") and not post["threat"] and re.search("[❗‼❕]", post["emoji"]):
+                post["emoji"] = "💥" if post["inside_ukraine_strike"] else "📰"
             post["live"] = bool(live and post.get("live") and not post["summary"])
             if not flash or post["live"] and st.get("form") == "flash":  # формати чергуються
                 post["flash"] = ""
