@@ -1,0 +1,97 @@
+name: tribune-news
+# Новинний канал: один запуск живе понад 5 годин і сам перевіряє новини кожні 5 хвилин.
+# Розклад GitHub для цього не годиться: він запускає завдання раз на 35-60 хвилин.
+on:
+  schedule:
+    - cron: "17,47 * * * *"   # наступний запуск чекає в черзі й стартує, щойно закінчиться попередній
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tribune-news
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main   # саме найсвіжіший стан: запуск міг довго чекати в черзі, а старий стан дав би повтори
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -q -r requirements.txt
+      - name: Встановити Claude Code
+        env:
+          TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+        run: if [ -n "$TOKEN" ]; then npm install -g --silent @anthropic-ai/claude-code@2.1.358; fi
+      - name: Новини кожні 5 хвилин
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          PYTHONDONTWRITEBYTECODE: "1"
+        run: |
+          STATE=state-ukraine.json
+          KEEP="$RUNNER_TEMP/$STATE"
+          git config user.name "tribune-bot"
+          git config user.email "tribune-bot@users.noreply.github.com"
+          last_post() { python -c "import json,sys; print(max([p['ts'] for p in json.load(open(sys.argv[1], encoding='utf-8'))['published']], default=0))" "$1" 2>/dev/null || echo 0; }
+
+          # Бере свіжий код і стан решти каналів; свій файл стану пише лише цей процес, тому конфліктів немає.
+          sync() {
+            [ -f "$STATE" ] && cp "$STATE" "$KEEP"
+            git fetch -q --depth 1 origin main && git reset -q --hard FETCH_HEAD || return 1
+            [ -f "$KEEP" ] && cp "$KEEP" "$STATE"
+            return 0
+          }
+          save() {
+            for i in 1 2 3 4; do
+              if sync; then
+                git add "$STATE"
+                git diff --cached --quiet && return 0
+                git commit -qm "state: news" && git push -q origin HEAD:main && return 0
+              fi
+              sleep 4
+            done
+            echo "::warning::стан не збережено в GitHub, спробую наступного разу"
+            return 1
+          }
+
+          finish=$((SECONDS + 320 * 60))
+          saved=$(last_post "$STATE")
+          n=0
+          fails=0
+          while [ $SECONDS -lt $finish ]; do
+            begin=$SECONDS
+            n=$((n + 1))
+            echo "===== $(TZ=Europe/Kyiv date '+%H:%M:%S'), перевірка $n"
+            if timeout 25m python bot.py --channel ukraine --state "$STATE"; then
+              fails=0
+            else
+              fails=$((fails + 1))
+              echo "::warning::перевірка $n завершилась помилкою"
+            fi
+            # після поста зберігаємо одразу, інакше раз на 30 хвилин, щоб не роздувати репозиторій
+            if [ -f "$STATE" ]; then
+              now=$(last_post "$STATE")
+              if [ "$now" != "$saved" ] || [ $((n % 6)) -eq 0 ]; then
+                save && saved=$now || true
+              else
+                sync || true
+              fi
+            fi
+            if [ $fails -ge 12 ]; then  # година поспіль без жодної вдалої перевірки: хай GitHub повідомить
+              save || true
+              exit 1
+            fi
+            left=$((300 - SECONDS + begin))
+            [ $left -gt 0 ] && sleep $left || true
+          done
+          if [ -f "$STATE" ]; then save; fi
