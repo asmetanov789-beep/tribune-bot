@@ -3,146 +3,6 @@
  "channels": {
   "ukraine": {
    "scores": {
-    "https://www.ukrinform.ua/rubric-society/4200812-ssa-avtomaticno-prodovzili-timcasovij-zahist-dla-ukrainciv-do-kvitna-2027-roku.html": [
-     6,
-     1798745408.40648
-    ],
-    "https://interfax.com.ua/news/general/1260660.html": [
-     0,
-     1798745408.40648
-    ],
-    "https://sport.nv.ua/ukr/boxing/yaponec-pobiv-rekord-lomachenka-dayya-kira-zdobuv-titul-wba-regular-50672417.html": [
-     0,
-     1798745408.40648
-    ],
-    "https://t.me/zaxidnet/46285": [
-     0,
-     1798745408.40648
-    ],
-    "https://t.me/novynylive/226250": [
-     0,
-     1798745408.40648
-    ],
-    "https://www.rbc.ua/rus/news/turkmenistan-peredav-ukrayini-dopomogu-prohodzhennya-1798744628.html": [
-     5,
-     1798745408.40648
-    ],
-    "https://t.me/suspilnenews/82006": [
-     0,
-     1798745408.40648
-    ],
-    "https://t.me/uniannet/211308": [
-     5,
-     1798745408.40648
-    ],
-    "https://interfax.com.ua/news/general/1260657.html": [
-     0,
-     1798745408.40648
-    ],
-    "https://tsn.ua/other/ne-mnozte-na-sim-iak-pravylno-porakhuvaty-vik-kota-za-liudskymy-mirkamy-veterynary-poiasnyly-3254883.html": [
-     0,
-     1798745408.40648
-    ],
-    "https://tsn.ua/other/kholodets-za-piv-hodyny-na-novyy-rik-iak-shvydko-pryhotuvaty-stravu-3254471.html": [
-     0,
-     1798745408.40648
-    ],
-    "https://t.me/novynylive/226249": [
-     0,
-     1798745408.40648
-    ],
-    "https://www.ukrinform.ua/rubric-ato/4200803-mobilizacia-e-neobhidnou-umovou-prodovzenna-oboroni-ukraini-budanov.html": [
-     6,
-     1798745408.40648
-    ],
-    "https://nv.ua/ukr/blogs/yak-pokrashchiti-svoye-zhittya-5-porad-avtora-bestselera-vitonchene-mistectvo-zabivati-na-vse-50672333.html": [
-     0,
-     1798745408.40648
-    ],
-    "https://t.me/operativnoZSU/229841": [
-     5,
-     1798745408.40648
-    ],
-    "https://tsn.ua/ukrayina/mayze-4-tysiachi-porushen-i-zahybli-tsyvilni-henshtab-rozpoviv-iak-rf-dotrymuyetsia-peremyria-3257399.html": [
-     6,
-     1798745408.40648
-    ],
-    "https://www.ukrinform.uahttps://archive.sendpul.se/v/5034k/1sufq/": [
-     0,
-     1798745408.40648
-    ],
-    "https://www.radiosvoboda.org/a/news-henshtab-zsu-zahybli-tsyvilni-porushennia-rezhymu-prypynennia-vohniu/33931400.html": [
-     6,
-     1798745408.40648
-    ],
-    "https://t.me/novynylive/226248": [
-     5,
-     1798745408.40648
-    ],
-    "https://www.ukrinform.ua/rubric-ato/4200805-rosia-majze-cotiri-tisaci-raziv-porusila-novoricne-peremira-genstab.html": [
-     6,
-     1798745408.40648
-    ],
-    "https://t.me/zaxidnet/46284": [
-     0,
-     1798745408.40648
-    ],
-    "https://nv.ua/ukr/ukraine/events/novorichne-peremir-ya-rosiya-porushila-rezhim-tishi-3940-raziv-zaginuli-troye-lyudey-50672415.html": [
-     6,
-     1798745408.40648
-    ],
-    "https://www.rbc.ua/rus/news/tramp-poki-virishiv-chi-bombarduvati-znovu-1798742932.html": [
-     6,
-     1798745408.40648
-    ],
-    "https://interfax.com.ua/news/general/1260656.html": [
-     6,
-     1798745408.40648
-    ],
-    "https://www.ukrinform.ua/rubric-economy/4200804-bitkoin-v-ostannij-den-roku-znovu-pidnimavsa-vise-50-tisac.html": [
-     0,
-     1798745408.40648
-    ],
-    "https://nv.ua/ukr/world/countries/u-serbiji-zrosla-kilkist-zhertv-vibuhiv-na-zavodi-prva-iskra-50672416.html": [
-     0,
-     1798745408.40648
-    ],
-    "https://nv.ua/ukr/world/geopolitics/rozshirennya-yes-kurti-zaklikav-priskoriti-vstup-ta-protidiyati-ultrapravim-50672411.html": [
-     0,
-     1798745408.40648
-    ],
-    "https://t.me/novynylive/226247": [
-     6,
-     1798745408.40648
-    ],
-    "https://www.rbc.ua/rus/news/pochatku-novorichnogo-peremir-ya-rf-mayzhe-1798742840.html": [
-     6,
-     1798745408.40648
-    ],
-    "https://tsn.ua/ukrayina/skandal-navkolo-olivye-dlia-zsu-chomu-novorichna-aktsiia-verkhovnoyi-rady-vyklykala-rezonans-3257387.html": [
-     0,
-     1798745408.40648
-    ],
-    "https://tsn.ua/svit/lavyna-pokhovala-tsile-selo-pro-zahybel-desiatkiv-liudey-diznalysia-lyshe-za-kilka-dniv-3257395.html": [
-     6,
-     1798745408.40648
-    ],
-    "https://www.eurointegration.com.ua/news/2026/12/31/7253126/": [
-     0,
-     1798745408.40648
-    ],
-    "https://www.eurointegration.com.ua/news/2026/12/31/7253125/": [
-     0,
-     1798745408.40648
-    ],
-    "https://www.eurointegration.com.ua/news/2026/12/31/7253124/": [
-     5,
-     1798745408.40648
-    ],
-    "https://www.eurointegration.com.ua/news/2026/12/31/7253123/": [
-     0,
-     1798745408.40648
-    ],
     "https://t.me/uniannet/211312": [
      0,
      1798748136.121347
@@ -8619,6 +8479,110 @@
     "https://www.eurointegration.com.ua/news/2027/01/2/7253177/": [
      7,
      1798888772.844483
+    ],
+    "https://t.me/novynylive/226391": [
+     6,
+     1798889073.352202
+    ],
+    "https://t.me/suspilnenews/82071": [
+     5,
+     1798889073.352202
+    ],
+    "https://www.rbc.ua/rus/news/es-zaklikali-ssha-ta-iran-zupiniti-eskalatsiyu-1798888890.html": [
+     6,
+     1798889073.352202
+    ],
+    "https://t.me/operativnoZSU/229908": [
+     9,
+     1798889073.352202
+    ],
+    "https://www.radiosvoboda.org/a/news-ataky-rf-znestrumlennia/33932147.html": [
+     8,
+     1798889073.352202
+    ],
+    "https://www.aljazeera.com/opinions/2027/1/2/americas-military-supremacy-is-exposing-the-limits-of-its-power?traffic_source=rss": [
+     0,
+     1798889073.352202
+    ],
+    "https://t.me/kpszsu/109323": [
+     0,
+     1798889372.691479
+    ],
+    "https://t.me/truexanewsua/151474": [
+     0,
+     1798889372.691479
+    ],
+    "https://www.bbc.com/ukrainian/articles/cmlyy3p9nvzpo?at_medium=RSS&at_campaign=rss": [
+     7,
+     1798889372.691479
+    ],
+    "https://nv.ua/ukr/opinion/vikliki-dlya-ukrajini-mozhlivosti-zmin-u-krajini-pid-chas-viyni-ta-krizi-chomu-mriyati-malo-50672624.html": [
+     0,
+     1798889372.691479
+    ],
+    "https://t.me/ukrpravda_news/88753": [
+     0,
+     1798889672.902199
+    ],
+    "https://t.me/zoda_gov_ua/70567": [
+     6,
+     1798889672.902199
+    ],
+    "https://t.me/uniannet/211416": [
+     8,
+     1798889672.902199
+    ],
+    "https://suspilne.media/odesa/1472701-institut-nacpamati-zaklikav-demontuvati-pamatnik-marinesku-v-odesi/": [
+     5,
+     1798889672.902199
+    ],
+    "https://t.me/insiderUKR/141737": [
+     0,
+     1798889672.902199
+    ],
+    "https://t.me/operativnoZSU/229909": [
+     7,
+     1798889672.902199
+    ],
+    "https://tsn.ua/svit/tramp-i-novyy-premyer-izrayiliu-tayemno-domovylysia-pro-udary-po-iranu-axios-rozkrylo-zakulisni-perehovory-3258091.html": [
+     7,
+     1798889672.902199
+    ],
+    "https://suspilne.media/vinnytsia/1472781-vinnicka-miskrada-ogolosila-tenderi-na-zakupivlu-avto-ta-100-kvadrokopteriv-dla-vijskovih/": [
+     0,
+     1798889672.902199
+    ],
+    "https://suspilne.media/donbas/1472751-vorog-pracuvav-bezpilotnikami-armia-rf-provodila-sturmi-na-pokrovskomu-napramku-pid-peremira-vijskovij/": [
+     0,
+     1798889672.902199
+    ],
+    "https://suspilne.media/sumy/1472785-na-sumsini-zatrimali-gromadanina-rf-ta-obminali-jogo-na-polonenogo-ukrainca/": [
+     8,
+     1798889672.902199
+    ],
+    "https://suspilne.media/lviv/1471884-mobilni-ukritta-u-lvovi-andrij-sadovij-rozpoviv-pro-novu-programu/": [
+     5,
+     1798889672.902199
+    ],
+    "https://suspilne.media/1472784-iran-povidomiv-magate-pro-udari-po-adernomu-obektu-fordo/": [
+     6,
+     1798889672.902199
+    ],
+    "https://tsn.ua/other/koly-nastupnyy-vysokosnyy-rik-i-chy-bude-nym-2027-3246071.html": [
+     0,
+     1798889672.902199
+    ],
+    "https://tsn.ua/politika/izrayil-tsilyvsia-u-verkhovnoho-lidera-iranu-teheran-zrobyv-zaiavu-pro-doliu-khameneyi-3258083.html": [
+     7,
+     1798889672.902199
+    ],
+    "https://suspilne.media/kyiv/1472724-na-kiivsini-ekstreni-vidklucenna-elektroenergii-dtek/": [
+     7,
+     1798889672.902199
+    ],
+    "https://suspilne.media/lutsk/1472759-u-seli-na-volini-goriv-derevanij-budinok-zaginuv-colovik/": [
+     0,
+     1798889672.902199
     ]
    },
    "media": [
