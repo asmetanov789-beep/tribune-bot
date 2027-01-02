@@ -3,174 +3,6 @@
  "channels": {
   "ukraine": {
    "scores": {
-    "https://t.me/truexanewsua/151419": [
-     0,
-     1798750733.61326
-    ],
-    "https://t.me/novynylive/226256": [
-     7,
-     1798750733.61326
-    ],
-    "https://suspilne.media/kropyvnytskiy/1472373-vidklucenna-elektriki-na-kirovogradsini-akim-bude-grafik-u-persij-den-2027-roku/": [
-     6,
-     1798750733.61326
-    ],
-    "https://www.rbc.ua/rus/news/cheska-initsiativa-vstanovila-rekord-zi-zboru-1798749961.html": [
-     5,
-     1798750733.61326
-    ],
-    "https://t.me/novynylive/226255": [
-     0,
-     1798750733.61326
-    ],
-    "https://nv.ua/ukr/ukraine/politics/mobilizaciya-v-ukrajini-budanov-poyasniv-neobhidnist-postiynogo-popovnennya-viyska-50672424.html": [
-     6,
-     1798750733.61326
-    ],
-    "https://www.ukrinform.ua/rubric-ato/4200810-rosia-peredae-amerikancam-nepravdivi-dani-pro-zahoplenna-teritorij-ukraini-budanov.html": [
-     6,
-     1798750733.61326
-    ],
-    "https://t.me/dsns_telegram/84473": [
-     0,
-     1798750733.61326
-    ],
-    "https://t.me/operativnoZSU/229850": [
-     0,
-     1798750733.61326
-    ],
-    "https://sport.nv.ua/ukr/football/endrik-otrimav-seryoznu-travmu-zirka-reala-perenese-operaciyu-50672423.html": [
-     0,
-     1798750733.61326
-    ],
-    "https://www.radiosvoboda.org/a/news-putin-uriad-rosii-pratsevlashtuvannia-uchasnyky-viiny-proty-ukrainy/33931412.html": [
-     6,
-     1798750733.61326
-    ],
-    "https://t.me/UA_National_Police/85663": [
-     0,
-     1798750733.61326
-    ],
-    "https://t.me/mvs_ukraine/71946": [
-     0,
-     1798750733.61326
-    ],
-    "https://nv.ua/ukr/world/countries/si-czinpin-zaklikav-tayvan-do-vozz-yednannya-novorichne-zvernennya-knr-50672419.html": [
-     6,
-     1798750733.61326
-    ],
-    "https://www.rbc.ua/rus/news/bitkoyin-nenadovgo-povernuvsya-tsinovogo-1798749127.html": [
-     0,
-     1798750733.61326
-    ],
-    "https://t.me/uniannet/211313": [
-     0,
-     1798750733.61326
-    ],
-    "https://t.me/novynylive/226254": [
-     0,
-     1798750733.61326
-    ],
-    "https://t.me/insiderUKR/141665": [
-     0,
-     1798750733.61326
-    ],
-    "https://www.pravda.com.ua/news/2026/12/31/8070299/": [
-     7,
-     1798750733.61326
-    ],
-    "https://suspilne.media/1472379-u-pivdennij-korei-vperse-za-80-rokiv-zinku-priznacili-komandirkou-armijskoi-divizii/": [
-     5,
-     1798750733.61326
-    ],
-    "https://suspilne.media/ivano-frankivsk/1472224-akou-bude-pogoda-1-sicna-2027-roku-na-ivano-frankivsini/": [
-     0,
-     1798750733.61326
-    ],
-    "https://t.me/operativnoZSU/229849": [
-     0,
-     1798750733.61326
-    ],
-    "https://t.me/suspilnenews/82008": [
-     6,
-     1798750733.61326
-    ],
-    "https://www.ukrinform.ua/rubric-ato/4200820-na-fronti-stalosa-96-zitknen-najbilse-na-pokrovskomu-napramku.html": [
-     0,
-     1798750733.61326
-    ],
-    "https://interfax.com.ua/news/general/1260668.html": [
-     7,
-     1798750733.61326
-    ],
-    "https://suspilne.media/khmelnytskiy/1472380-pomer-narodnij-artist-ukraini-volodimir-smotritel-z-hmelniccini/": [
-     6,
-     1798750733.61326
-    ],
-    "https://nv.ua/ukr/ukraine/politics/budanov-pro-peregovori-z-rosiyeyu-nayskladnishe-pitannya-teritoriji-50672422.html": [
-     6,
-     1798750733.61326
-    ],
-    "https://suspilne.media/sumy/1472376-najbilse-vesil-u-2022-mu-ak-zminilisa-statistika-format-i-sensi-odruzen-na-sumsini-za-roki-vijni/": [
-     0,
-     1798750733.61326
-    ],
-    "https://tsn.ua/tourism/kazyno-rayski-pliazi-ta-iaderna-spadshchyna-chym-zdyvuiut-10-naymenshykh-krayin-svitu-3255107.html": [
-     0,
-     1798750733.61326
-    ],
-    "https://suspilne.media/lutsk/1472169-vtrati-volini-pidtverdili-zagibel-bijciv-uria-litvincuka-i-sergia-dolonskogo/": [
-     0,
-     1798750733.61326
-    ],
-    "https://suspilne.media/kharkiv/1450645-ak-na-harkivsini-15-grudna-vimikatimut-svitlo-grafik/": [
-     6,
-     1798750733.61326
-    ],
-    "https://suspilne.media/kharkiv/1472377-a-iz-sobou-vzala-nasinna-ogirkiv-u-dnipro-zitelka-kramatorska-evakuuvalasa-u-novoricne-peremira/": [
-     5,
-     1798750733.61326
-    ],
-    "https://suspilne.media/donbas/1471949-zamist-svatkovogo-stolu-boepripasi-rik-potomu-z-bijcami-brigadi-pomsta-gotuutsa-do-novogo-roku-video/": [
-     5,
-     1798750733.61326
-    ],
-    "https://suspilne.media/kharkiv/1472370-kidajte-vse-vihodte-ludi-ak-zitel-druzkivki-evakuuvavsa-do-lozovoi/": [
-     5,
-     1798750733.61326
-    ],
-    "https://suspilne.media/ternopil/1472330-uden-neveliki-dosi-pogoda-na-ternopilsini-1-sicna/": [
-     0,
-     1798750733.61326
-    ],
-    "https://suspilne.media/1472374-v-ukraini-zatverdili-standart-ukrainskoi-movi-ak-inozemnoi-dla-ditej-skilnogo-viku/": [
-     6,
-     1798750733.61326
-    ],
-    "https://suspilne.media/kropyvnytskiy/1472296-z-rosijskogo-polonu-30-31-grudna-zvilnili-cotiroh-bijciv-z-kirovogradsini/": [
-     0,
-     1798750733.61326
-    ],
-    "https://suspilne.media/mykolaiv/1472368-planovi-vidklucenna-svitla-na-mikolaivsini-1-sicna/": [
-     6,
-     1798750733.61326
-    ],
-    "https://suspilne.media/kherson/1472365-akou-bude-pogoda-na-hersonsini-1-sicna/": [
-     0,
-     1798750733.61326
-    ],
-    "https://suspilne.media/ivano-frankivsk/1470708-skilki-ludej-zaginulo-vnaslidok-atak-rf-na-ivano-frankivsinu-v-2026-roci/": [
-     0,
-     1798750733.61326
-    ],
-    "https://suspilne.media/1472369-minoboroni-za-rik-opracuvalo-ponad-10-tisac-zvernen-sodo-prav-vijskovosluzbovciv/": [
-     0,
-     1798750733.61326
-    ],
-    "https://suspilne.media/donbas/1472339-nutrii-svini-kiska-ta-sobaki-z-kramatorskogo-rajonu-volonteri-evakuuvali-210-tvarin/": [
-     5,
-     1798750733.61326
-    ],
     "https://t.me/uniannet/211319": [
      7,
      1798753180.270861
@@ -8899,6 +8731,170 @@
     "https://suspilne.media/khmelnytskiy/1472761-smertelna-dtp-vodia-zatrimali-na-hmelniccini/": [
      0,
      1798893573.225334
+    ],
+    "https://t.me/uniannet/211420": [
+     7,
+     1798893873.105248
+    ],
+    "https://t.me/operativnoZSU/229915": [
+     7,
+     1798893873.105248
+    ],
+    "https://t.me/kpszsu/109339": [
+     0,
+     1798893873.105248
+    ],
+    "https://www.pravda.com.ua/news/2027/01/02/8070449/": [
+     5,
+     1798893873.105248
+    ],
+    "https://www.eurointegration.com.ua/news/2027/01/2/7253181/": [
+     6,
+     1798893873.105248
+    ],
+    "https://t.me/novynylive/226396": [
+     8,
+     1798894173.282113
+    ],
+    "https://t.me/V_Zelenskiy_official/22516": [
+     7,
+     1798894173.282113
+    ],
+    "https://www.ukrinform.ua/rubric-regions/4201178-udar-po-budinku-u-zaporizzi-kilkist-poranenih-zrosla-do-sesti.html": [
+     8,
+     1798894173.282113
+    ],
+    "https://www.ukrinform.ua/rubric-sports/4201177-ukrainski-biatlonisti-vosmi-u-klasicnij-estafeti-kubka-svitu-u-pokluci.html": [
+     0,
+     1798894173.282113
+    ],
+    "https://t.me/truexanewsua/151477": [
+     0,
+     1798894173.282113
+    ],
+    "https://suspilne.media/1472813-u-es-ta-evropejskih-krainah-vidreaguvali-na-zagostrenna-situacii-na-blizkomu-shodi/": [
+     6,
+     1798894173.282113
+    ],
+    "https://www.rbc.ua/rus/news/tsini-naftu-strimko-zrostayut-pislya-udariv-1798893723.html": [
+     8,
+     1798894173.282113
+    ],
+    "https://tsn.ua/zdorovya/chomu-ne-varto-dodavaty-med-i-lymon-do-shchoyno-zavarenoho-chaiu-shcho-potribno-znaty-3258135.html": [
+     0,
+     1798894173.282113
+    ],
+    "https://suspilne.media/odesa/1472752-na-odesini-vidkrili-memorialnu-dosku-zagiblomu-vijskovomu-dmitru-onufrienku/": [
+     0,
+     1798894173.282113
+    ],
+    "https://nv.ua/ukr/ukraine/events/sili-bezpilotnih-sistem-shchogodini-urazhali-12-viyskovih-rf-pid-chas-peremir-ya-50672636.html": [
+     0,
+     1798894173.282113
+    ],
+    "https://interfax.com.ua/news/general/1261068.html": [
+     7,
+     1798894173.282113
+    ],
+    "https://tsn.ua/ukrayina/voroh-obstriliav-oblasnyy-tsentr-z-reaktyvnoyi-artyleriyi-vluchannia-shchonaymenshe-na-chotyryokh-lokatsiiakh-3258131.html": [
+     7,
+     1798894173.282113
+    ],
+    "https://suspilne.media/cherkasy/1472139-a-zivu-muzikou-dirigentka-z-cerkas-rozpovila-pro-svij-profesijnij-slah/": [
+     0,
+     1798894173.282113
+    ],
+    "https://tsn.ua/zdorovya/hreypfrut-iaku-nebezpeku-prykhovuye-superfud-ta-chomu-yoho-ne-mozna-yisty-u-bud-iakyy-chas-3258127.html": [
+     0,
+     1798894173.282113
+    ],
+    "https://nv.ua/ukr/world/geopolitics/iran-pid-atakoyu-ssha-chomu-kiyevu-vigidna-shvidka-peremoga-trampa-cimbalyuk-novini-ukrajini-50672631.html": [
+     6,
+     1798894173.282113
+    ],
+    "https://tsn.ua/nauka_it/v-arktytsi-vidbuvayetsia-shchos-nezvychne-bilia-hrenlandiyi-pomityly-tysiachi-kytiv-3258123.html": [
+     5,
+     1798894173.282113
+    ],
+    "https://t.me/suspilnenews/82074": [
+     9,
+     1798894473.803873
+    ],
+    "https://t.me/truexanewsua/151480": [
+     9,
+     1798894473.803873
+    ],
+    "https://t.me/ssternenko/68039": [
+     9,
+     1798894473.803873
+    ],
+    "https://t.me/insiderUKR/141739": [
+     9,
+     1798894473.803873
+    ],
+    "https://t.me/operativnoZSU/229916": [
+     9,
+     1798894473.803873
+    ],
+    "https://styler.rbc.ua/rus/horoscopes/vid-sichnya-kvitnya-krashche-pospishati-astrolog-1797593750.html": [
+     0,
+     1798894473.803873
+    ],
+    "https://t.me/zoda_gov_ua/70584": [
+     7,
+     1798894473.803873
+    ],
+    "https://t.me/mvs_ukraine/71983": [
+     7,
+     1798894473.803873
+    ],
+    "https://t.me/synegubov/29066": [
+     7,
+     1798894473.803873
+    ],
+    "https://interfax.com.ua/news/general/1261074.html": [
+     7,
+     1798894772.223722
+    ],
+    "https://www.rbc.ua/rus/news/zaes-znovu-blekaut-stantsiya-pratsyue-generatorah-1798894338.html": [
+     7,
+     1798894772.223722
+    ],
+    "https://nv.ua/ukr/opinion/viyna-v-irani-yak-zatyazhniy-konflikt-posilyuye-poziciji-ssha-ta-yaku-vigodu-otrimaye-rosiya-50672634.html": [
+     5,
+     1798894772.223722
+    ],
+    "https://t.me/uniannet/211421": [
+     0,
+     1798894772.223722
+    ],
+    "https://techno.nv.ua/ukr/innovations/phantom-mkii-publichna-demonstraciya-robota-gumanojida-v-san-francisko-50672576.html": [
+     5,
+     1798894772.223722
+    ],
+    "https://t.me/zoda_gov_ua/70585": [
+     8,
+     1798894772.223722
+    ],
+    "https://www.radiosvoboda.org/a/news-iran-internet/33932190.html": [
+     6,
+     1798894772.223722
+    ],
+    "https://t.me/VA_Kyiv/23830": [
+     7,
+     1798895072.541568
+    ],
+    "https://t.me/insiderUKR/141740": [
+     6,
+     1798895072.541568
+    ],
+    "https://www.ukrinform.ua/rubric-ato/4201180-rosia-gotue-novi-masovani-balisticni-ta-raketni-udari-zelenskij.html": [
+     8,
+     1798895072.541568
+    ],
+    "https://www.eurointegration.com.ua/news/2027/01/2/7253182/": [
+     5,
+     1798895072.541568
     ]
    },
    "media": [
