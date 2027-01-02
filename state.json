@@ -3,66 +3,6 @@
  "channels": {
   "front": {
    "scores": {
-    "https://t.me/dnipropetrovskaODA/34387": [
-     0,
-     1798740150.094737
-    ],
-    "https://t.me/operativnoZSU/229838": [
-     0,
-     1798740150.094737
-    ],
-    "https://t.me/ministry_of_defense_ua/16932": [
-     5,
-     1798740150.094737
-    ],
-    "https://www.pravda.com.ua/news/2026/12/31/8070286/": [
-     0,
-     1798740150.094737
-    ],
-    "https://t.me/ButusovPlus/35947": [
-     5,
-     1798740150.094737
-    ],
-    "https://armyinform.com.ua/2026/12/31/hotiv-sluzhyty-v-ppo-vladyslav-zminyv-robotu-z-bronyuvannyam-na-zahyst-ukrayinskogo-neba/": [
-     5,
-     1798740150.094737
-    ],
-    "https://www.pravda.com.ua/news/2026/12/31/8070285/": [
-     0,
-     1798740150.094737
-    ],
-    "https://censor.net/ua/news/4041630/ukraintsiam-u-ssha-avtomatychno-prodovzhyly-tymchasovyi-zakhyst-do-kvitnia-2027-roku": [
-     0,
-     1798740150.094737
-    ],
-    "https://censor.net/biz/news/4041617/skilky-hroshei-nadiishlo-do-derzhbiudzhetu-ukrainy-za-hruden": [
-     0,
-     1798740150.094737
-    ],
-    "https://censor.net/ua/news/4041629/zelenskyi-zvilnyv-sukhachova-z-posady-dyrektora-dbr": [
-     0,
-     1798740150.094737
-    ],
-    "https://t.me/operativnoZSU/229837": [
-     0,
-     1798740150.094737
-    ],
-    "https://www.radiosvoboda.org/a/news-zelensky-zvilnyv-zaluzhnoho-z-posady-posla-u-brytanii/33931388.html": [
-     0,
-     1798740150.094737
-    ],
-    "https://t.me/insiderUKR/141664": [
-     0,
-     1798740150.094737
-    ],
-    "https://armyinform.com.ua/2026/12/31/koly-vijskovym-rahuyut-misyacz-sluzhby-za-try-roz%e2%80%99yasnennya-minoborony/": [
-     0,
-     1798740150.094737
-    ],
-    "https://censor.net/biz/news/4041621/kyiany-yaki-postrazhdaly-cherez-obstrily-zmozhut-otrymaty-do-30-tysiach-hryven-vid-mista-detali": [
-     6,
-     1798740150.094737
-    ],
     "https://www.pravda.com.ua/news/2026/12/31/8070296/": [
      0,
      1798742952.853309
@@ -2541,6 +2481,86 @@
     "https://militarnyi.com/uk/news/izrayil-ta-ssha-sprobuvaly-vbyty-verkhovnoho-lidera-iranu-modztaba-khameneyi-tramp-nazvav-uspishnist-udaru-50-na-50/": [
      0,
      1798882832.141515
+    ],
+    "https://t.me/insiderUKR/141733": [
+     5,
+     1798885246.262773
+    ],
+    "https://t.me/operativnoZSU/229903": [
+     0,
+     1798885246.262773
+    ],
+    "https://armyinform.com.ua/2027/01/02/prykordonnyky-vlashtuvaly-okupantam-demontazh-na-sumshhyni/": [
+     6,
+     1798885246.262773
+    ],
+    "https://www.pravda.com.ua/news/2027/01/02/8070433/": [
+     0,
+     1798885246.262773
+    ],
+    "https://t.me/operativnoZSU/229902": [
+     0,
+     1798885246.262773
+    ],
+    "https://t.me/exilenova_plus/36657": [
+     0,
+     1798885246.262773
+    ],
+    "https://t.me/ssternenko/68034": [
+     7,
+     1798885246.262773
+    ],
+    "https://t.me/landforcesofukraine/35018": [
+     0,
+     1798885246.262773
+    ],
+    "https://t.me/ab3army/7800": [
+     0,
+     1798885246.262773
+    ],
+    "https://t.me/Tsaplienko/104428": [
+     6,
+     1798885246.262773
+    ],
+    "https://www.pravda.com.ua/news/2027/01/02/8070432/": [
+     0,
+     1798885246.262773
+    ],
+    "https://censor.net/ua/news/4041790/pohirshylasia-yakist-povitria-u-brovarakh-na-kyivshchyni": [
+     0,
+     1798885246.262773
+    ],
+    "https://armyinform.com.ua/2027/01/02/za-15-hvylyn-do-nastupu-diznavsya-pro-smert-mamy-istoriya-bijczya-%c2%abkojota%c2%bb/": [
+     0,
+     1798885246.262773
+    ],
+    "https://t.me/kpszsu/109296": [
+     0,
+     1798885246.262773
+    ],
+    "https://t.me/kpszsu/109295": [
+     0,
+     1798885246.262773
+    ],
+    "https://t.me/ButusovPlus/35975": [
+     6,
+     1798885246.262773
+    ],
+    "https://t.me/operativnoZSU/229901": [
+     0,
+     1798885246.262773
+    ],
+    "https://t.me/ssternenko/68033": [
+     0,
+     1798885246.262773
+    ],
+    "https://censor.net/ua/news/4041788/odrazu-pislia-peremyria-rf-atakuvala-enerhetyku-likarni-zaliznytsiu-y-budynky-v-piaty-oblastiakh-i": [
+     0,
+     1798885246.262773
+    ],
+    "https://www.pravda.com.ua/news/2027/01/02/8070430/": [
+     6,
+     1798885246.262773
     ]
    },
    "media": [
@@ -2614,7 +2634,8 @@
     "https://cdn4.telesco.pe/file/mb9h1Av_wIUdLPlCjEQA6Lk-9W_06J1BtXRvXumHO2OIVYcQaKu6Hi67hos_nbnsMavQ1uJiKhF1bBZaBj0KEJDkQtulZWr5aIvB-dZyv9zetV5goHZXkh6pkE1vqT8u4W9xOI0Oj-FJqSTlgD1g-YM8RQsHIK6L79qMHvMO6yGfhYsvHr5M9ep2NwVsVqyT6NFBc7kY29VD-RWyvD9UJmP-V4n8lxlN16BnZC3qcUSvXRrSeL_2jlhconz__o47ikQlCTAEwp4wdPp3-D0mJfIbEMDF7Hv5NSapCm8oZSG1up3zw3mQLFo6N88tPyHLbsuEIAKDIcFDdD55Ldym6Q.jpg",
     "https://cdn4.telesco.pe/file/KA6-Sg3sKijcpyijJCPLsCnJiVsj1skpBvSvonRhjRm86Gf0oZ879r12_dsmmlszwZpgdrd702fLoUCu2nRgfDj_sw6PWU-xObYehrQr_-Df59aYO5aDQflZmRBG2TQbx7o4B4x_pOb7mZzSrPLBVzTu-pTx6zoT2wTM61OJ7rQh7v_aig6_rkP56MFQ2Vr3xa7UDd2hsQLdKQAEvpZ9RLT6I5tPOXu4g8rYS6SXjfs4ucH9ScmFLuJrTOF0jikN-ohtAmZKIem0gayNcZYQN1FiuH7-CVZtEo-dNGMBAWLxhTXzVzSL_w0THF2VEjpVCIX6aFkjCjZQfb4EG8LPyw.jpg",
     "https://cdn4.telesco.pe/file/AIzVW_ncmcaTcYyFvOq-NDkPnebVdNAlTJKyXNIosKGw_2IkCf2zlr0uYsvak_-3qORSKEyP8lPunhUMXYO9fZccnhlr-W4uztnNtDn869Sd-dCQz0NZBx-JdChGQ2wmkPYCVriRtyTZcZwYFOMwTDWsdPbPBvqZqzste-xqIu7M_Y17zbPEsKlmaQQnZBQ6OOcLHkMCEaXL9m9nbw6h89M7TU5-iuzY-eVGR_kvh1AsQdsdSvqse7KAY7RV9bmejxPQcKC7B5tlX86py7J1Tx68ePD1DfFVUQrIDMi0E14aXpWS1H56ApsZuyCByytsE1I8Kwpp9zLgFkE4GRFRhQ.jpg",
-    "https://armyinform.com.ua/wp-content/uploads/2027/01/93_6b38b7b65fa91-960x540.webp"
+    "https://armyinform.com.ua/wp-content/uploads/2027/01/93_6b38b7b65fa91-960x540.webp",
+    "https://sprotyvg7.com.ua/wp-content/uploads/2022/11/mappp22о.jpg"
    ],
    "lessons": [
     "https://sprotyvg7.com.ua/lesson/rozvidka-ta-skladannya-sxem-miscevosti",
@@ -2624,18 +2645,19 @@
     "https://tccc.org.ua/guide/skill-card-junctional-emergency-treatment-tool-jett-tourniquet-cpp",
     "https://sprotyvg7.com.ua/lesson/vogneva-zasidka",
     "https://sprotyvg7.com.ua/lesson/dii-v-umovax-nizkix-temperatur",
-    "https://sprotyvg7.com.ua/lesson/metodichni-rekomendacii-shhodo-nadannya-ekstrenoi-medichnoi-dopomogi-postrazhdalim-na-dogospitalnomu-etapi-v-umovax-bojovix-dij-voyennogo-stanu"
+    "https://sprotyvg7.com.ua/lesson/metodichni-rekomendacii-shhodo-nadannya-ekstrenoi-medichnoi-dopomogi-postrazhdalim-na-dogospitalnomu-etapi-v-umovax-bojovix-dij-voyennogo-stanu",
+    "https://sprotyvg7.com.ua/lesson/vimiryuvannya-za-topografichnoyu-kartoyu"
    ],
    "games": [],
    "day": "2027-01-02",
-   "count": 5,
+   "count": 6,
    "deals": 0,
-   "last": 1798882832.141515,
+   "last": 1798885246.262773,
    "lesson_tries": [
-    "2027-01-01",
+    "2027-01-02",
     1
    ],
-   "lesson_day": "2027-01-01"
+   "lesson_day": "2027-01-02"
   },
   "ukraine": {
    "scores": {
@@ -11857,6 +11879,54 @@
     "https://biz.liga.net/ua/energy/news/kabmin-doruchyv-vystavyty-vuhilni-shakhty-na-pryvatyzatsiiu-do-kintsia-2027-roku": [
      6,
      1798880633.943485
+    ],
+    "https://t.me/incrypted_UA/18380": [
+     5,
+     1798885246.262773
+    ],
+    "https://interfax.com.ua/news/general/1261027.html": [
+     0,
+     1798885246.262773
+    ],
+    "https://interfax.com.ua/news/general/1261024.html": [
+     0,
+     1798885246.262773
+    ],
+    "https://interfax.com.ua/news/general/1261021.html": [
+     0,
+     1798885246.262773
+    ],
+    "https://t.me/businessua/23707": [
+     6,
+     1798885246.262773
+    ],
+    "https://t.me/Minfin_com_ua/30741": [
+     6,
+     1798885246.262773
+    ],
+    "https://oilprice.com/Latest-Energy-News/World-News/Deadly-Airstrikes-Sweep-Iraq-as-US-Embassy-Comes-Under-Attack.html": [
+     0,
+     1798885246.262773
+    ],
+    "https://ain.ua/2026/12/16/maize-4-mlrd-investicii-dlia-startapiv-z-ukrayinskim-korinniam-vixid-na-nasdaq-ta-oboronni-ma-vencurni-pidsumki-2026-roku-ogliad-ain/": [
+     0,
+     1798885246.262773
+    ],
+    "https://t.me/incrypted_UA/18379": [
+     5,
+     1798885246.262773
+    ],
+    "https://biz.nv.ua/ukr/economics/ekonomika-ukrajini-2027-prognoz-vvp-inflyaciji-ta-kursu-dolara-tri-scenariji-50671178.html": [
+     0,
+     1798885246.262773
+    ],
+    "https://oilprice.com/Latest-Energy-News/World-News/US-and-Israel-Reignite-Iran-War-With-Massive-Wave-of-Strikes.html": [
+     7,
+     1798885246.262773
+    ],
+    "https://cointelegraph.com/news/december-crypto-hack-losses-fall-25-to-206m-peckshield-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": [
+     5,
+     1798885246.262773
     ]
    },
    "media": [
@@ -11914,38 +11984,6 @@
     "steam-deal:266410:1799085600": [
      5,
      1798533355.554435
-    ],
-    "https://www.gamesradar.com/games/procedural-generation-the-curous-case-of-the-detective-game-boom/": [
-     0,
-     1798740150.094737
-    ],
-    "https://www.gamesradar.com/games/resident-evil/resident-evil-requiem-is-still-a-winner-of-2026-in-my-eyes-and-it-doesnt-need-physical-trophies-to-prove-it/": [
-     0,
-     1798740150.094737
-    ],
-    "https://www.gamesradar.com/games/fps/quote-of-the-day-from-john-romero-our-goal-was-to-just-destroy-the-previous-game-we-made/": [
-     5,
-     1798740150.094737
-    ],
-    "https://www.eurogamer.net/gta-6-sales-estimate-65-million-alinea": [
-     0,
-     1798740150.094737
-    ],
-    "https://itc.ua/ua/novini/najkrashha-grafika-2026-roku-digital-foundry/": [
-     5,
-     1798740150.094737
-    ],
-    "https://www.pcgamer.com/software/operating-systems/2026-was-meant-to-be-the-year-of-linux-but-i-reckon-2027-will-be-the-year-windows-gets-its-mojo-back/": [
-     0,
-     1798740150.094737
-    ],
-    "https://www.eurogamer.net/metro-2039-4a-games-russia-undesirable-organisation": [
-     0,
-     1798740150.094737
-    ],
-    "https://www.ign.com/articles/toggle-reduce-gta-6-vignette-effect": [
-     0,
-     1798740150.094737
     ],
     "https://www.gamesradar.com/games/final-fantasy/final-fantasy-7-lead-really-worried-the-iconic-jrpg-wouldnt-sell-before-it-launched-and-immediately-sold-2-million-copies/": [
      0,
@@ -12150,21 +12188,6 @@
   }
  },
  "published": [
-  {
-   "ch": "Front Tribune | Фронт України",
-   "title": "Драпатий у новорічному зверненні: у 2026-му повернуто більше території, ніж за три попередні роки.",
-   "ts": 1798710139.293543
-  },
-  {
-   "ch": "Ukraine Tribune | Новини України",
-   "title": "31 грудня в турецькій провінції Ерзурум туристичний автобус упав у прірву: 23 загиблих, 26 постраждалих.",
-   "ts": 1798710139.293543
-  },
-  {
-   "ch": "Game Tribune | Ігрові новини",
-   "title": "miHoYo анонсувала оновлення 3.5 «In Our Times» для Zenless Zone Zero з релізом 13 січня 2027",
-   "ts": 1798710139.293543
-  },
   {
    "ch": "Front Tribune | Фронт України",
    "title": "Навчальне правило: розрахунок швидкості пішого руху по глибокому снігу.",
@@ -12621,6 +12644,11 @@
     "msg": 339,
     "text": "❗️ <b>росія атакувала Київ реактивними дронами: падіння БпЛА у двох районах</b>\n\nВранці 2 січня в столиці було чутно вибухи. <b>У Святошинському районі дрон упав на територію гаражного кооперативу</b>, у Голосіївському — на відкритій місцевості, повідомив Кличко.\n\nДані про постраждалих і пошкодження уточнюються.\n\n<a href=\"https://t.me/ukraine_tribune\">Ukraine Tribune | Підписатись</a>"
    }
+  },
+  {
+   "ch": "Front Tribune | Фронт України",
+   "title": "Навчальний пост про те, як читати номенклатуру аркушів топографічних карт.",
+   "ts": 1798885246.262773
   }
  ]
 }
