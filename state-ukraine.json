@@ -8459,6 +8459,62 @@
     "https://www.aljazeera.com/features/2027/1/2/as-us-israel-resume-strikes-on-iran-what-happens-next?traffic_source=rss": [
      8,
      1798885770.783443
+    ],
+    "https://t.me/operativnoZSU/229904": [
+     0,
+     1798886071.037797
+    ],
+    "https://t.me/suspilnenews/82070": [
+     7,
+     1798886071.037797
+    ],
+    "https://t.me/truexanewsua/151471": [
+     5,
+     1798886071.037797
+    ],
+    "https://t.me/uniannet/211413": [
+     0,
+     1798886071.037797
+    ],
+    "https://suspilne.media/kharkiv/1472768-u-harkovi-persij-blekaut-u-2027-roci-so-vidomo/": [
+     7,
+     1798886071.037797
+    ],
+    "https://t.me/zoda_gov_ua/70566": [
+     8,
+     1798886071.037797
+    ],
+    "https://suspilne.media/1472760-emirates-skasuvala-nizku-miznarodnih-rejsiv-cerez-zagostrenna-na-blizkomu-shodi/": [
+     6,
+     1798886071.037797
+    ],
+    "https://www.ukrinform.ua/rubric-regions/4201140-sinoptiki-poperedzaut-pro-tuman-u-kievi-ta-oblasti-vidimist-200500-metriv.html": [
+     0,
+     1798886071.037797
+    ],
+    "https://t.me/kpszsu/109304": [
+     0,
+     1798886071.037797
+    ],
+    "https://www.ukrinform.ua/rubric-regions/4201138-u-brovarah-zafiksuvali-pogirsenna-povitra.html": [
+     0,
+     1798886071.037797
+    ],
+    "https://tsn.ua/svit/naybilshyy-nalit-v-istoriyi-200-litakiv-zavdaly-udariv-po-obyektakh-iranu-3258055.html": [
+     0,
+     1798886071.037797
+    ],
+    "https://t.me/novynylive/226387": [
+     0,
+     1798886071.037797
+    ],
+    "https://tsn.ua/tsikavinki/tsi-imena-mozut-staty-khitamy-iak-nazvaty-khlopchyka-chy-divchynku-narodzenykh-2027-roku-3258047.html": [
+     0,
+     1798886071.037797
+    ],
+    "https://tsn.ua/tsikavinki/chym-liudy-1950-1970-rokiv-narodzennia-dosi-dyvuiut-molodshykh-chotyry-zvychky-iaki-vse-poiasniuiut-3253115.html": [
+     0,
+     1798886071.037797
     ]
    },
    "media": [
@@ -8561,14 +8617,15 @@
     "https://cdn4.telesco.pe/file/FZuxdWxm3g8xro8Urmh7qqXmC26p6iPrwizxqnbl9mMIK6AWX7Kgc3Use7MtZkI2QDK9GvBEccMGM10r4btzKHN03RhIgEaBeSHf9KtrPng6-FdU_Z0Hj-3NCrEw6FXHH7Dt9DTAzF069QnU-f2tsRXCB4wr1Mq7b3_PHzUm9CAAr3VHTDMng3joqs_YzF7VdB6K48Fh3JT0RaYFXy_KNcxnJQZgiBRQdQHvdted6v0KKGXhwmhp2z3Zk6NZsv84cQTaSGd2jF1cDM-SIM8R6Uri8XYiihQk44lv2x0YGkQwN9-hP6ZbWrQcPORce7VM5obMDqjMPnH-7rufYtUfyA.jpg",
     "https://static.nv.ua/shared/system/Article/posters/003/430/866/original/eac2d2ff88f981097647ac312a3c4a77.jpg",
     "https://cdn4.telesco.pe/file/eb3b8415a1.mp4",
-    "https://static.ukrinform.com/photos/2026_08/thumb_files/630_360_1788155933-998.png"
+    "https://static.ukrinform.com/photos/2026_08/thumb_files/630_360_1788155933-998.png",
+    "https://cdn4.telesco.pe/file/0c07a0197b.mp4"
    ],
    "lessons": [],
    "games": [],
    "day": "2027-01-02",
-   "count": 13,
+   "count": 14,
    "deals": 0,
-   "last": 1798885770.783443,
+   "last": 1798886071.037797,
    "roundup_day": "2027-01-02"
   }
  },
@@ -8608,6 +8665,11 @@
     "msg": 342,
     "text": "💔 <b>У Барвінковому на Харківщині російський дрон убив двох людей</b>\n\nБезпілотник <b>влучив у приватний будинок</b>, повідомили 2 січня в Ізюмській райадміністрації. Через повторну атаку в місті пошкоджено ще й багатоквартирний будинок.\n\n<a href=\"https://t.me/ukraine_tribune\">Ukraine Tribune | Підписатись</a>"
    }
+  },
+  {
+   "ch": "Ukraine Tribune | Новини України",
+   "title": "Глава МЗС Ірану Арагчі заявив, що Моджтаба Хаменеї пережив удар 2 січня 2027 року",
+   "ts": 1798886071.037797
   }
  ]
 }
