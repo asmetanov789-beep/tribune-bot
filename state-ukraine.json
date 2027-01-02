@@ -8419,6 +8419,46 @@
     "https://www.nytimes.com/2027/01/02/world/middleeast/eisenkot-netanyahu-iran-israel-trump.html": [
      0,
      1798885470.516346
+    ],
+    "https://suspilne.media/kharkiv/1472764-rosijskij-bpla-vluciv-u-budinok-u-barvinkovomu-dvoe-ludej-zaginuli/": [
+     0,
+     1798885770.783443
+    ],
+    "https://www.bbc.com/ukrainian/articles/cq3665r8xyz3o?at_medium=RSS&at_campaign=rss": [
+     0,
+     1798885770.783443
+    ],
+    "https://www.pravda.com.ua/news/2027/01/02/8070434/": [
+     8,
+     1798885770.783443
+    ],
+    "https://www.ukrinform.ua/rubric-regions/4201137-u-sumah-cerez-rosijskij-obstril-bez-gazu-zalisivsa-641-spozivac.html": [
+     6,
+     1798885770.783443
+    ],
+    "https://t.me/insiderUKR/141734": [
+     7,
+     1798885770.783443
+    ],
+    "https://sport.rbc.ua/rus/football/mourinyu-kbi-htos-zaproponuvav-meni-obrati-1798885212.html": [
+     0,
+     1798885770.783443
+    ],
+    "https://t.me/dsns_telegram/84552": [
+     6,
+     1798885770.783443
+    ],
+    "https://life.nv.ua/ukr/znamenitosti/diana-zotova-prokomentuvala-roman-z-v-yacheslavom-kravcovim-pislya-zavershennya-shou-holostyak-50672609.html": [
+     0,
+     1798885770.783443
+    ],
+    "https://www.eurointegration.com.ua/news/2027/01/2/7253174/": [
+     7,
+     1798885770.783443
+    ],
+    "https://www.aljazeera.com/features/2027/1/2/as-us-israel-resume-strikes-on-iran-what-happens-next?traffic_source=rss": [
+     8,
+     1798885770.783443
     ]
    },
    "media": [
@@ -8526,9 +8566,9 @@
    "lessons": [],
    "games": [],
    "day": "2027-01-02",
-   "count": 12,
+   "count": 13,
    "deals": 0,
-   "last": 1798885470.516346,
+   "last": 1798885770.783443,
    "roundup_day": "2027-01-02"
   }
  },
@@ -8552,6 +8592,21 @@
     ],
     "msg": 341,
     "text": "⚡️ <b>США готуються до можливого другого раунду ударів по Кубі, — WSJ</b>\n\nЗа даними видання, США перекидають додаткову техніку, а біля острова помітили плавучу базу USS Hershel «Woody» Williams. <b>Остаточного рішення Трамп ще не ухвалив</b> і хоче залишити простір для дипломатії.\n\nВід Куби вимагають масштабних реформ і припинення безпекової співпраці з росією та Китаєм. Деяким високопосадовцям режиму запропонували виїхати у вигнання.\n\n<a href=\"https://t.me/ukraine_tribune\">Ukraine Tribune | Підписатись</a>"
+   }
+  },
+  {
+   "ch": "Ukraine Tribune | Новини України",
+   "title": "Удар дрона рф по приватному будинку в Барвінковому на Харківщині: двоє загиблих (2 січня 2027)",
+   "ts": 1798885770.783443,
+   "follow": {
+    "about": "У Барвінковому на Харківщині російський дрон убив двох людей. Удар дрона рф по приватному будинку в Барвінковому на Харківщині: двоє загиблих (2 січня 2027)",
+    "official_only": false,
+    "seen": [
+     "https://suspilne.media/kharkiv/1472764-rosijskij-bpla-vluciv-u-budinok-u-barvinkovomu-dvoe-ludej-zaginuli/",
+     "https://t.me/mvs_ukraine/71972"
+    ],
+    "msg": 342,
+    "text": "💔 <b>У Барвінковому на Харківщині російський дрон убив двох людей</b>\n\nБезпілотник <b>влучив у приватний будинок</b>, повідомили 2 січня в Ізюмській райадміністрації. Через повторну атаку в місті пошкоджено ще й багатоквартирний будинок.\n\n<a href=\"https://t.me/ukraine_tribune\">Ukraine Tribune | Підписатись</a>"
    }
   }
  ]
