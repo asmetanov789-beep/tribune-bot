@@ -3,130 +3,6 @@
  "channels": {
   "ukraine": {
    "scores": {
-    "https://t.me/uniannet/211312": [
-     0,
-     1798748136.121347
-    ],
-    "https://t.me/novynylive/226253": [
-     0,
-     1798748136.121347
-    ],
-    "https://t.me/zoda_gov_ua/70553": [
-     0,
-     1798748136.121347
-    ],
-    "https://www.pravda.com.ua/news/2026/12/31/8070298/": [
-     5,
-     1798748136.121347
-    ],
-    "https://techno.nv.ua/ukr/popscience/molekulyarniy-mehanizm-parazitiv-vcheni-rozkrili-strukturu-ta-potenciyni-misheni-50672288.html": [
-     0,
-     1798748136.121347
-    ],
-    "https://nv.ua/ukr/world/geopolitics/tramp-rozglyadaye-mozhlivist-novih-udariv-po-iranu-ale-rishennya-shche-ne-uhvaliv-50672421.html": [
-     6,
-     1798748136.121347
-    ],
-    "https://t.me/operativnoZSU/229848": [
-     6,
-     1798748136.121347
-    ],
-    "https://tsn.ua/svit/saliuty-zamist-vybukhiv-iak-svit-bez-viyny-zustrichaye-2027-rik-3257423.html": [
-     0,
-     1798748136.121347
-    ],
-    "https://tsn.ua/svit/abo-dush-abo-lyzi-populiarnyy-kurort-u-shveytsariyi-zdyvuvav-turystiv-nezvychaynym-prokhanniam-3257419.html": [
-     0,
-     1798748136.121347
-    ],
-    "https://www.radiosvoboda.org/a/news-kilkist-zahyblyh-u-zerbii-zrosla-do-21/33931404.html": [
-     7,
-     1798748136.121347
-    ],
-    "https://interfax.com.ua/news/general/1260664.html": [
-     5,
-     1798748136.121347
-    ],
-    "https://www.ukrinform.ua/rubric-society/4200575-sonajmense-63-ukrainski-politvazni-u-rf-ne-otrimali-naleznoi-medicnoi-dopomogi-pravozahisniki.html": [
-     6,
-     1798748136.121347
-    ],
-    "https://sport.nv.ua/ukr/boxing/oleksandr-usik-dzhoshua-peremig-klichka-tehnichnim-nokautom-u-2017-roci-50672420.html": [
-     0,
-     1798748136.121347
-    ],
-    "https://www.rbc.ua/rus/news/ponad-561-tisyachu-rik-ukrayina-zneshkodila-1798746495.html": [
-     5,
-     1798748136.121347
-    ],
-    "https://t.me/suspilnenews/82007": [
-     6,
-     1798748136.121347
-    ],
-    "https://t.me/zaxidnet/46286": [
-     0,
-     1798748136.121347
-    ],
-    "https://t.me/truexanewsua/151416": [
-     0,
-     1798748136.121347
-    ],
-    "https://t.me/novynylive/226252": [
-     6,
-     1798748136.121347
-    ],
-    "https://www.rbc.ua/rus/news/oborona-ukrayini-napryamu-zalezhit-vid-mobilizatsiyi-1798745820.html": [
-     6,
-     1798748136.121347
-    ],
-    "https://t.me/uniannet/211309": [
-     0,
-     1798748136.121347
-    ],
-    "https://www.pravda.com.ua/news/2026/12/31/8070297/": [
-     0,
-     1798748136.121347
-    ],
-    "https://nv.ua/ukr/world/geopolitics/putin-perevishchit-vik-brezhnyeva-vlada-rf-rozdilena-mizh-top-chinovnikami-50672418.html": [
-     5,
-     1798748136.121347
-    ],
-    "https://tsn.ua/zdorovya/pidstupne-teplo-chomu-alkohol-na-morozi-moze-zihraty-z-vamy-zlyy-zart-3257259.html": [
-     0,
-     1798748136.121347
-    ],
-    "https://t.me/odeskaODA/23484": [
-     0,
-     1798748136.121347
-    ],
-    "https://www.ukrinform.ua/rubric-ato/4200808-kit-vivaldi-ta-vedmezij-kapkan-budanov-vidznaciv-uspih-operacij-sil-oboroni.html": [
-     0,
-     1798748136.121347
-    ],
-    "https://t.me/novynylive/226251": [
-     0,
-     1798748136.121347
-    ],
-    "https://www.radiosvoboda.org/a/news-sybiha-turkmenistan-humanitarna-dopomoha/33931402.html": [
-     5,
-     1798748136.121347
-    ],
-    "https://tsn.ua/svit/liudy-taki-durni-kerivnyk-meta-pryholomshyv-prohnozom-pro-maybutnye-cherez-shi-3257411.html": [
-     0,
-     1798748136.121347
-    ],
-    "https://t.me/operativnoZSU/229842": [
-     5,
-     1798748136.121347
-    ],
-    "https://tsn.ua/svit/ta-sama-brekhnia-prezydent-brazyliyi-porivniav-vtorhnennia-putina-v-ukrayinu-z-udarom-trampa-po-kubi-3257407.html": [
-     6,
-     1798748136.121347
-    ],
-    "https://tsn.ua/ukrayina/iak-rosiiany-vykorystaly-peremyria-u-bryhadi-rozpovily-pro-taktyku-okupantiv-na-pokrovskomu-napriamku-3257403.html": [
-     0,
-     1798748136.121347
-    ],
     "https://t.me/truexanewsua/151419": [
      0,
      1798750733.61326
@@ -8741,8 +8617,188 @@
      1798891472.949149
     ],
     "https://www.ukrinform.ua/rubric-regions/4201160-u-zaporizzi-cerez-ataku-rf-zrujnovanij-budinok-pid-zavalami-mozut-buti-ludi.html": [
-     9,
+     0,
      1798891472.949149
+    ],
+    "https://t.me/operativnoZSU/229913": [
+     8,
+     1798892672.655796
+    ],
+    "https://www.ukrinform.ua/rubric-sports/4201170-oleksandr-prodan-sered-najkrasih-na-etapi-kubka-svitu-z-konkuru.html": [
+     0,
+     1798892672.655796
+    ],
+    "https://t.me/dnipropetrovskaODA/34400": [
+     6,
+     1798892672.655796
+    ],
+    "https://t.me/novynylive/226393": [
+     6,
+     1798892672.655796
+    ],
+    "https://interfax.com.ua/news/economic/1261061.html": [
+     5,
+     1798892672.655796
+    ],
+    "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/iran-nuclear-sites-natanz-fordo-isfahan": [
+     5,
+     1798892672.655796
+    ],
+    "https://tsn.ua/ukrayina/rf-vhatyla-prosto-po-budynkam-ye-poraneni-pid-zavalamy-mozut-buty-liudy-3258107.html": [
+     0,
+     1798892672.655796
+    ],
+    "https://interfax.com.ua/news/general/1261053.html": [
+     0,
+     1798892672.655796
+    ],
+    "https://interfax.com.ua/news/general/1261049.html": [
+     0,
+     1798892672.655796
+    ],
+    "https://interfax.com.ua/news/general/1261056.html": [
+     7,
+     1798892672.655796
+    ],
+    "https://life.nv.ua/ukr/znamenitosti/diti-shvarceneggera-vid-shrayver-ne-bazhayut-pidtrimuvati-stosunki-z-yogo-sinom-dzhozefom-baenoyu-50672628.html": [
+     0,
+     1798892672.655796
+    ],
+    "https://t.me/insiderUKR/141738": [
+     7,
+     1798892672.655796
+    ],
+    "https://www.ukrinform.ua/rubric-economy/4201161-zaporizka-aes-znovu-zalisilasa-bez-zovnisnogo-zivlenna.html": [
+     7,
+     1798892672.655796
+    ],
+    "https://www.pravda.com.ua/news/2027/01/02/8070442/": [
+     5,
+     1798892672.655796
+    ],
+    "https://sport.rbc.ua/rus/winter/vid-pershogo-mistsya-vosmogo-k-ukrayina-probigla-1798891853.html": [
+     0,
+     1798892672.655796
+    ],
+    "https://tsn.ua/svit/iran-zaiavyv-mahate-pro-udary-ssha-ta-izrayiliu-po-fordo-chy-ye-radiatsiyna-zahroza-3258119.html": [
+     7,
+     1798892672.655796
+    ],
+    "https://t.me/uniannet/211418": [
+     0,
+     1798892672.655796
+    ],
+    "https://nv.ua/ukr/world/geopolitics/iran-planuye-vbivstvo-trampa-za-dopomogoyu-vibuhivki-abo-himichnoji-zbroji-zayaviv-volc-50672632.html": [
+     7,
+     1798892672.655796
+    ],
+    "https://t.me/zoda_gov_ua/70569": [
+     0,
+     1798892672.655796
+    ],
+    "https://sport.rbc.ua/rus/football/800-mln-funtiv-razom-iz-borgami-klub-ukrayintsya-1798883937.html": [
+     0,
+     1798892672.655796
+    ],
+    "https://www.theguardian.com/world/2027/jan/02/trump-renewed-attack-iran-top-brass-huge-gamble": [
+     5,
+     1798892672.655796
+    ],
+    "https://www.theguardian.com/us-news/2027/jan/02/adam-hamawy-democrat-congress": [
+     0,
+     1798892672.655796
+    ],
+    "https://www.eurointegration.com.ua/news/2027/01/2/7253180/": [
+     5,
+     1798892672.655796
+    ],
+    "https://nv.ua/ukr/ukraine/events/peremir-ya-na-gulyaypilskomu-napryamku-rosiyani-evakuyuvali-tila-pid-simvolikoyu-chervonogo-hresta-50672629.html": [
+     6,
+     1798892672.655796
+    ],
+    "https://tsn.ua/other/dvi-krapli-pid-chas-myttia-holovy-i-volossia-rostyme-z-neymovirnoiu-shvydkistiu-sekret-nashykh-babus-3257579.html": [
+     0,
+     1798892672.655796
+    ],
+    "https://news.sky.com/story/at-least-72-people-die-in-avalanches-in-remote-part-of-kashmir-officials-say-13629319": [
+     8,
+     1798892672.655796
+    ],
+    "https://t.me/zoda_gov_ua/70576": [
+     8,
+     1798892972.809206
+    ],
+    "https://t.me/novynylive/226394": [
+     8,
+     1798892972.809206
+    ],
+    "https://sport.rbc.ua/rus/tennis/kostyuk-vidmovlyalasya-vid-zboru-viyskovih-1798892795.html": [
+     0,
+     1798892972.809206
+    ],
+    "https://styler.rbc.ua/rus/deliciously/shcho-prigotuvati-iz-zalishkiv-zapechenoyi-1798820987.html": [
+     0,
+     1798892972.809206
+    ],
+    "https://t.me/truexanewsua/151476": [
+     6,
+     1798892972.809206
+    ],
+    "https://t.me/kpszsu/109334": [
+     0,
+     1798892972.809206
+    ],
+    "https://nv.ua/ukr/world/geopolitics/antoniu-koshta-zagostrennya-na-blizkomu-shodi-nese-globalnu-zagrozu-50672635.html": [
+     5,
+     1798892972.809206
+    ],
+    "https://sport.nv.ua/ukr/tennis/ukrajinska-gromada-kvinslendu-vidpovid-na-zvinuvachennya-oliynikovoji-shchodo-kostyuk-50672633.html": [
+     0,
+     1798892972.809206
+    ],
+    "https://www.aljazeera.com/gallery/2027/1/2/photos-aftermath-of-us-israeli-strikes-on-iran?traffic_source=rss": [
+     6,
+     1798892972.809206
+    ],
+    "https://www.aljazeera.com/video/newsfeed/2027/1/2/national-emergency-alert-interrupts-al-jazeera-broadcast-in-qatar?traffic_source=rss": [
+     6,
+     1798892972.809206
+    ],
+    "https://t.me/uniannet/211419": [
+     6,
+     1798893272.678575
+    ],
+    "https://interfax.com.ua/news/general/1261066.html": [
+     5,
+     1798893272.678575
+    ],
+    "https://www.ukrinform.ua/rubric-world/4201174-urad-frn-iran-povinen-pripiniti-destabilizuucu-dialnist-u-regioni-ta-v-evropi.html": [
+     5,
+     1798893272.678575
+    ],
+    "https://wave.rbc.ua/rus/style/mcdonald-s-daruvav-pratsivnikam-vintazhni-1798547501.html": [
+     0,
+     1798893272.678575
+    ],
+    "https://interfax.com.ua/news/general/1261062.html": [
+     8,
+     1798893272.678575
+    ],
+    "https://t.me/UA_National_Police/85733": [
+     0,
+     1798893272.678575
+    ],
+    "https://www.bbc.com/ukrainian/articles/ckeddlqxz2nqo?at_medium=RSS&at_campaign=rss": [
+     0,
+     1798893272.678575
+    ],
+    "https://www.radiosvoboda.org/a/news-ataka-rf-barvinkove/33932180.html": [
+     8,
+     1798893272.678575
+    ],
+    "https://tsn.ua/other/chomu-mandaryny-shvydko-psuiutsia-navit-u-kholodylnyku-pomylka-iakoyi-varto-unykaty-3253131.html": [
+     0,
+     1798893272.678575
     ]
    },
    "media": [
@@ -8849,7 +8905,8 @@
     "https://cdn4.telesco.pe/file/0c07a0197b.mp4",
     "https://static.nv.ua/shared/system/Article/posters/003/430/936/original/1d5c1b653f799f43346b79e974d9f509.png",
     "https://www.rbc.ua/static/img/r/b/rbc_collage_1300x820__46__3f5e5b76c038ccd070d2c3051793d564_1300x820.jpg",
-    "https://cdn4.telesco.pe/file/ROHBkBsdUj7Qy6f6Drwwo-AZ0mUA3SClRiSrsfErS-vxhtVez-GgLh4DDXlm6TpJko0hk-dsisoxaGT2gn4uZ-o-9FczIuKjhawrWF1uDQghnfJtHh6pASm0TvIIGGHY09adx2_V4B12Ak6NeG6tauMGl2rZ-m8i8HLkxfz_HFsXi_N-7Y5wQ1qKn20TQRFZlRMF3JlM2YmzAkHXD1ty0UcbP0V9dKNp8OphB6DXMpfcm61jV7ssMGNQfhdyPuCpttIMCVEkWJ4UFMQ0JGEoeUJRYNru0op_FjzFyytSnQCRxj9t5Uxbr_WJIv1sm4GdVuY2TbSQB-Tl0frSp4wcQw.jpg"
+    "https://cdn4.telesco.pe/file/ROHBkBsdUj7Qy6f6Drwwo-AZ0mUA3SClRiSrsfErS-vxhtVez-GgLh4DDXlm6TpJko0hk-dsisoxaGT2gn4uZ-o-9FczIuKjhawrWF1uDQghnfJtHh6pASm0TvIIGGHY09adx2_V4B12Ak6NeG6tauMGl2rZ-m8i8HLkxfz_HFsXi_N-7Y5wQ1qKn20TQRFZlRMF3JlM2YmzAkHXD1ty0UcbP0V9dKNp8OphB6DXMpfcm61jV7ssMGNQfhdyPuCpttIMCVEkWJ4UFMQ0JGEoeUJRYNru0op_FjzFyytSnQCRxj9t5Uxbr_WJIv1sm4GdVuY2TbSQB-Tl0frSp4wcQw.jpg",
+    "https://cdn4.telesco.pe/file/47571c027f.mp4"
    ],
    "lessons": [],
    "games": [],
@@ -9013,6 +9070,38 @@
      "cf0f070717133731",
      "cf0f070717133733",
      "cf0f070717133733"
+    ],
+    [
+     "536c2b0390686b76",
+     "4e6c2b0350686b7e",
+     "466c2b0350686b7e",
+     "466c2b03516a6b7e",
+     "466c2b03516a6b7e",
+     "466c2b03916a6b7e",
+     "466c2b03516a6b7e",
+     "466c2b03516a6b7e",
+     "466c2b03516a6b7e",
+     "466c2b03516a6b7e",
+     "466c2b03916a6b7e",
+     "466c2b03516a6b7e",
+     "466c2b03516a6b7e",
+     "466c2b03516a6b7e",
+     "466c2b03516a6b7e",
+     "466c2b03916a6b76",
+     "466c2b03516a6b76",
+     "466c2b03516a6b76",
+     "466c2b03516a6b7e",
+     "466c2b03516a6b7e",
+     "466c2b03916a6b7e",
+     "466c2b03516a6b7e",
+     "466c2b03516a6b7e",
+     "466c2b03516a6b76",
+     "466c2b03516a6b7e",
+     "466c2b03916a6b7e",
+     "466c2b03516a6b76",
+     "466c2b03516a6b76",
+     "466c2b03516a6b76",
+     "466c2b03516a6b7e"
     ]
    ],
    "live": 1,
@@ -9050,7 +9139,8 @@
     "official_only": false,
     "seen": [
      "https://suspilne.media/kharkiv/1472764-rosijskij-bpla-vluciv-u-budinok-u-barvinkovomu-dvoe-ludej-zaginuli/",
-     "https://t.me/mvs_ukraine/71972"
+     "https://t.me/mvs_ukraine/71972",
+     "https://t.me/uniannet/211419"
     ],
     "msg": 342,
     "text": "💔 <b>У Барвінковому на Харківщині російський дрон убив двох людей</b>\n\nБезпілотник <b>влучив у приватний будинок</b>, повідомили 2 січня в Ізюмській райадміністрації. Через повторну атаку в місті пошкоджено ще й багатоквартирний будинок.\n\n<a href=\"https://t.me/ukraine_tribune\">Ukraine Tribune | Підписатись</a>"
@@ -9111,51 +9201,7 @@
   {
    "ch": "Ukraine Tribune | Новини України",
    "title": "2 січня 2027 ЦАХАЛ заявив про масштабний удар по комплексу збагачення урану в Натанзі",
-   "ts": 1798891173.487876,
-   "follow": {
-    "about": "Ізраїль масовано атакує ядерний комплекс Ірану в Натанзі, — ЦАХАЛ. 2 січня 2027 ЦАХАЛ заявив про масштабний удар по комплексу збагачення урану в Натанзі",
-    "official_only": false,
-    "words": [
-     "Israel IDF strike Natanz nuclear enrichment facility Iran",
-     "Израиль ЦАХАЛ удар по ядерному объекту Натанз Иран",
-     "حمله اسرائیل به تأسیسات هسته‌ای نطنز ایران"
-    ],
-    "seen": [
-     "https://suspilne.media/1472789-cahal-zaaviv-pro-ataku-na-najbilsij-v-irani-obekt-zi-zbagacenna-uranu/",
-     "https://t.me/novynylive/226384",
-     "https://t.me/insiderUKR/141734",
-     "https://t.me/operativnoZSU/229902",
-     "https://t.me/uniannet/211382",
-     "https://t.me/novynylive/226361",
-     "https://t.me/ukrpravda_news/88729",
-     "https://t.me/insiderUKR/141722",
-     "https://t.me/truexanewsua/151456",
-     "https://t.me/TCH_channel/239865",
-     "https://t.me/voynareal/149333",
-     "https://t.me/TCH_channel/239889",
-     "https://t.me/nexta_live/129086",
-     "https://t.me/ClashReport/112691",
-     "https://t.me/wfwitness/128150",
-     "https://t.me/englishabuali/84184",
-     "https://t.me/englishabuali/84202",
-     "https://t.me/OSINTLive/609345",
-     "https://t.me/nexta_live/129079",
-     "https://t.me/nexta_live/129074",
-     "https://t.me/nexta_live/129089",
-     "https://t.me/novynylive/226369",
-     "https://t.me/wfwitness/128214",
-     "https://t.me/ClashReport/112693",
-     "https://t.me/ClashReport/112694",
-     "https://t.me/nexta_live/129070",
-     "https://t.me/VahidOnline/79701",
-     "https://t.me/VahidOnline/79716",
-     "https://t.me/IranintlTV/374204",
-     "https://t.me/IranintlTV/374213",
-     "https://t.me/IranintlTV/374187"
-    ],
-    "msg": 346,
-    "text": "🔴 <b>Прямо зараз: Ізраїль масовано атакує ядерний комплекс Ірану в Натанзі, — ЦАХАЛ</b>\n\nЦе <b>найбільший об’єкт зі збагачення урану</b> в Ірані. За даними ізраїльських військових, Тегеран таємно відбудовував його після попередніх пошкоджень.\n\nТакож у ЦАХАЛ повідомили про нові пуски іранських ракет по Ізраїлю.\n\n<a href=\"https://t.me/ukraine_tribune\">Ukraine Tribune | Підписатись</a>"
-   }
+   "ts": 1798891173.487876
   }
  ]
 }
