@@ -226,6 +226,28 @@ def contact_sheet(files, path):
     sheet.save(path, "JPEG", quality=90)
 
 
+def closeup(video, path):
+    """Шість великих кадрів одного відео: на них ШІ бачить субтитри й підписи, непомітні на спільному аркуші."""
+    frames = []
+    for n in range(6):
+        shot = Path(path).with_suffix(f".{n}.jpg")
+        ffmpeg("-ss", video["seconds"] * (n + 0.5) / 6, "-i", video["path"], "-frames:v", 1, shot)
+        if shot.exists():
+            with Image.open(shot) as im:
+                frames.append(im.convert("RGB"))
+            shot.unlink()
+    if not frames:
+        raise ValueError("з відео не вийшло взяти кадри")
+    wide = frames[0].width > frames[0].height
+    cols, cell = (2, 780) if wide else (3, 520)
+    frames = [ImageOps.contain(im, (cell - 8, cell - 8 if wide else 760)) for im in frames]
+    height = max(im.height for im in frames) + 8
+    sheet = Image.new("RGB", (cell * cols, height * -(-len(frames) // cols)), "gray")
+    for i, im in enumerate(frames):
+        sheet.paste(im, (i % cols * cell + 4, i // cols * height + 4))
+    sheet.save(path, "JPEG", quality=90)
+
+
 # ---------- запасні фото, коли в новині їх немає ----------
 
 def search_commons(query):

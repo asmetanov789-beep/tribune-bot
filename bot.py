@@ -358,10 +358,31 @@ class Run:
             return []
         try:
             media.contact_sheet(files, folder / "sheet.jpg")
-            return editor.check_media(self.ai, channel, post, files, folder / "sheet.jpg")
+            good = editor.check_media(self.ai, channel, post, files, folder / "sheet.jpg")
         except Exception as e:  # неперевірене фото не публікуємо
             print(f"  ! перевірка фото: {e}")
             return []
+        if channel.get("steam_media"):  # в офіційних трейлерах ігор титри це норма
+            return good
+        out, videos = [], 0
+        for f in good:
+            if f["type"] == "video":
+                if videos >= 2 or not self.clean(post, f, folder):  # більше двох відео в пост не йде
+                    continue
+                videos += 1
+            out.append(f)
+        return out
+
+    def clean(self, post, video, folder):
+        """Дивиться відео великим планом: чужі субтитри, підписи блогерів, інша тема."""
+        try:
+            media.closeup(video, folder / "closeup.jpg")
+            why = editor.clean_video(self.ai, post, folder / "closeup.jpg")
+        except Exception as e:  # неперевірене відео не публікуємо
+            why = f"перевірка не вдалася: {e}"
+        if why:
+            print(f"  відео не беру, {why}")
+        return not why
 
     # --- публікація ---
 
