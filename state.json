@@ -3,82 +3,6 @@
  "channels": {
   "front": {
    "scores": {
-    "https://www.pravda.com.ua/news/2026/12/31/8070296/": [
-     0,
-     1798742952.853309
-    ],
-    "https://t.me/exilenova_plus/36617": [
-     0,
-     1798742952.853309
-    ],
-    "https://www.pravda.com.ua/news/2026/12/31/8070293/": [
-     7,
-     1798742952.853309
-    ],
-    "https://t.me/ministry_of_defense_ua/16933": [
-     0,
-     1798742952.853309
-    ],
-    "https://censor.net/ua/news/4041635/lyshe-odnoho-biitsia-azovu-povernuly-iz-rosiiskoho-polonu-pid-chas-obminu-31-hrudnia": [
-     7,
-     1798742952.853309
-    ],
-    "https://t.me/synegubov/29046": [
-     0,
-     1798742952.853309
-    ],
-    "https://www.radiosvoboda.org/a/news-zelensky-zvilnennia-holova-dbr/33931398.html": [
-     0,
-     1798742952.853309
-    ],
-    "https://censor.net/ua/news/4041634/daniia-peredala-ukraini-enerhoobladnannia-heneratory-otrymaiut-pereselentsi-ta-pryfrontovi-hromady": [
-     0,
-     1798742952.853309
-    ],
-    "https://t.me/operativnoZSU/229840": [
-     7,
-     1798742952.853309
-    ],
-    "https://armyinform.com.ua/2026/12/31/2026-rik-partnery-vchatsya-v-ukrayiny-a-nash-bojovyj-dosvid-staye-chastynoyu-bezpeky-nato-i-yevropy/": [
-     0,
-     1798742952.853309
-    ],
-    "https://t.me/GeneralStaffZSU/43346": [
-     6,
-     1798742952.853309
-    ],
-    "https://www.pravda.com.ua/news/2026/12/31/8070289/": [
-     0,
-     1798742952.853309
-    ],
-    "https://t.me/operativnoZSU/229839": [
-     6,
-     1798742952.853309
-    ],
-    "https://censor.net/ua/news/4041633/koretskyi-nazvav-holovni-zavdannia-uriadu-na-2027-rik-vstup-do-yes-i-pidvyshchennia-vyplat": [
-     0,
-     1798742952.853309
-    ],
-    "https://www.radiosvoboda.org/a/news-aktyvisk-vitalii-ustymenko-zahyniv-na-fronti/33931396.html": [
-     0,
-     1798742952.853309
-    ],
-    "https://www.pravda.com.ua/news/2026/12/31/8070287/": [
-     0,
-     1798742952.853309
-    ],
-    "https://censor.net/ua/news/4041632/rosiiska-raketa-zbyta-u-finliandii-tak-samo-lehko-mohla-letity-v-bik-shvetsii-kristersson": [
-     0,
-     1798742952.853309
-    ],
-    "https://censor.net/biz/news/4041480/ihrova-platforma-roblox-zaplatyt-75-milioniv-cherez-skarhy-na-bezpeku-ditei": [
-     0,
-     1798742952.853309
-    ],
-    "https://t.me/landforcesofukraine/34993": [
-     0,
-     1798742952.853309
-    ],
     "https://t.me/Tsaplienko/104356": [
      0,
      1798745408.40648
@@ -2561,6 +2485,86 @@
     "https://www.pravda.com.ua/news/2027/01/02/8070430/": [
      6,
      1798885246.262773
+    ],
+    "https://t.me/kpszsu/109311": [
+     0,
+     1798887307.759472
+    ],
+    "https://t.me/operativnoZSU/229906": [
+     7,
+     1798887307.759472
+    ],
+    "https://t.me/Tsaplienko/104429": [
+     0,
+     1798887307.759472
+    ],
+    "https://censor.net/ua/news/4041794/ukraina-domovliaietsia-pro-novi-evakuatsiini-misii-z-okupovanykh-terytorii-lubinets": [
+     0,
+     1798887307.759472
+    ],
+    "https://t.me/insiderUKR/141736": [
+     5,
+     1798887307.759472
+    ],
+    "https://censor.net/ua/news/4041793/cherez-systemnu-avariiu-v-enerhomerezhi-v-nyztsi-oblastei-masshtabni-znestrumlennia-kryvyi-rih-u": [
+     0,
+     1798887307.759472
+    ],
+    "https://t.me/kpszsu/109310": [
+     0,
+     1798887307.759472
+    ],
+    "https://censor.net/ua/news/4041792/mistsevi-zhyteli-zafilmuvaly-ataku-na-dubai-bezpilotnykiv-skhozhykh-na-shakhedy": [
+     0,
+     1798887307.759472
+    ],
+    "https://t.me/operativnoZSU/229905": [
+     0,
+     1798887307.759472
+    ],
+    "https://armyinform.com.ua/2027/01/02/u-tylu-protyvnyka-nemaye-sumizhnykiv-yak-praczyuyut-grupy-sso-za-mezheyu/": [
+     6,
+     1798887307.759472
+    ],
+    "https://t.me/kpszsu/109307": [
+     0,
+     1798887307.759472
+    ],
+    "https://t.me/operativnoZSU/229904": [
+     0,
+     1798887307.759472
+    ],
+    "https://t.me/zoda_gov_ua/70566": [
+     0,
+     1798887307.759472
+    ],
+    "https://t.me/ButusovPlus/35976": [
+     6,
+     1798887307.759472
+    ],
+    "https://militarnyi.com/uk/news/drony-kilka-hodyn-pospil-atakuvaly-rayon-roztashuvannia-rosiyskoho-khimzavodu-azot/": [
+     7,
+     1798887307.759472
+    ],
+    "https://t.me/kpszsu/109304": [
+     0,
+     1798887307.759472
+    ],
+    "https://t.me/insiderUKR/141734": [
+     0,
+     1798887307.759472
+    ],
+    "https://www.pravda.com.ua/news/2027/01/02/8070434/": [
+     0,
+     1798887307.759472
+    ],
+    "https://t.me/dsns_telegram/84552": [
+     6,
+     1798887307.759472
+    ],
+    "https://www.radiosvoboda.org/a/news-mzs-kreml-udary/33932119.html": [
+     0,
+     1798887307.759472
     ]
    },
    "media": [
@@ -10912,62 +10916,6 @@
   },
   "finance": {
    "scores": {
-    "https://interfax.com.ua/news/general/1260652.html": [
-     0,
-     1798742952.853309
-    ],
-    "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories": [
-     5,
-     1798742952.853309
-    ],
-    "https://interfax.com.ua/news/press-release/1260649.html": [
-     0,
-     1798742952.853309
-    ],
-    "https://www.marketwatch.com/story/how-the-stock-market-has-been-transformed-heading-into-2027-f71b8478?mod=mw_rss_topstories": [
-     0,
-     1798742952.853309
-    ],
-    "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories": [
-     0,
-     1798742952.853309
-    ],
-    "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": [
-     0,
-     1798742952.853309
-    ],
-    "https://www.marketwatch.com/story/want-to-work-less-but-not-ready-to-retire-heres-how-to-make-the-shift-0001cdf7?mod=mw_rss_topstories": [
-     0,
-     1798742952.853309
-    ],
-    "https://www.cnbc.com/2026/12/31/a-way-to-generate-extra-income-as-magnificent-seven-stocks-lose-momentum.html": [
-     0,
-     1798742952.853309
-    ],
-    "https://interfax.com.ua/news/general/1260644.html": [
-     0,
-     1798742952.853309
-    ],
-    "https://interfax.com.ua/news/general/1260643.html": [
-     0,
-     1798742952.853309
-    ],
-    "https://t.me/Minfin_com_ua/30724": [
-     5,
-     1798742952.853309
-    ],
-    "https://interfax.com.ua/news/general/1260640.html": [
-     0,
-     1798742952.853309
-    ],
-    "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": [
-     6,
-     1798742952.853309
-    ],
-    "https://interfax.com.ua/news/general/1260638.html": [
-     0,
-     1798742952.853309
-    ],
     "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories": [
      0,
      1798745408.40648
@@ -11927,6 +11875,30 @@
     "https://cointelegraph.com/news/december-crypto-hack-losses-fall-25-to-206m-peckshield-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound": [
      5,
      1798885246.262773
+    ],
+    "https://biz.nv.ua/ukr/experts/kartkove-shahraystvo-v-ukrajini-yak-shahraji-vikoristovuyut-groshovu-dopomogu-2026-50671764.html": [
+     5,
+     1798887307.759472
+    ],
+    "https://interfax.com.ua/news/general/1261040.html": [
+     0,
+     1798887307.759472
+    ],
+    "https://interfax.com.ua/news/general/1261036.html": [
+     0,
+     1798887307.759472
+    ],
+    "https://interfax.com.ua/news/general/1261032.html": [
+     0,
+     1798887307.759472
+    ],
+    "https://www.cnbc.com/2027/01/02/oil-prices-could-top-100-analysts-say-amid-new-us-strikes-on-iran.html": [
+     7,
+     1798887307.759472
+    ],
+    "https://www.cnbc.com/2027/01/02/ai-jobs-industry-experience-domain-experts.html": [
+     0,
+     1798887307.759472
     ]
    },
    "media": [
@@ -12136,6 +12108,26 @@
     "https://playua.net/amd-prodovzhyt-pidtrymuvaty-am4-u-2027-roczi-ta-rozshyryt-asortyment-byudzhetnyh-proczesoriv/": [
      5,
      1798882832.141515
+    ],
+    "https://www.pocketgamer.com/aether-gazer/tier-list/": [
+     0,
+     1798887307.759472
+    ],
+    "https://www.pocketgamer.com/adventure-of-white-chord/tier-list/": [
+     0,
+     1798887307.759472
+    ],
+    "https://www.pocketgamer.com/afk-arena/tier-list/": [
+     0,
+     1798887307.759472
+    ],
+    "https://www.pocketgamer.com/abyssdia/tier-list/": [
+     0,
+     1798887307.759472
+    ],
+    "https://www.pocketgamer.com/acecraft/tier-list/": [
+     0,
+     1798887307.759472
     ]
    },
    "media": [
@@ -12188,21 +12180,6 @@
   }
  },
  "published": [
-  {
-   "ch": "Front Tribune | Фронт України",
-   "title": "Навчальне правило: розрахунок швидкості пішого руху по глибокому снігу.",
-   "ts": 1798713409.142377
-  },
-  {
-   "ch": "Front Tribune | Фронт України",
-   "title": "31 грудня в межах четвертої частини великого обміну з полону повернулися 350 українців.",
-   "ts": 1798713409.142377
-  },
-  {
-   "ch": "Ukraine Tribune | Новини України",
-   "title": "31 грудня в четвертому етапі великого обміну з полону повернулися 350 українців",
-   "ts": 1798713409.142377
-  },
   {
    "ch": "Front Tribune | Фронт України",
    "title": "Лубінець: Україна й росія попередньо домовилися про обмін полоненими 500 на 500 на 7 січня 2027 року.",
