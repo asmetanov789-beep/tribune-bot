@@ -159,6 +159,14 @@ ROUNDUP = (
     "«ймовірно»). При цьому paragraphs: рівно один рядок на кшталт «Все, що відомо станом на зараз про "
     "… 👇», quote порожня. Для звичайної новини поверни порожній список.\n")
 
+LIVE = (
+    "live: true, якщо пост варто дати у форматі «Прямо зараз»: надзвичайна подія державного чи світового "
+    "масштабу, яка почалася щойно або триває в цю хвилину (удар однієї держави по іншій, початок війни, "
+    "масований обстріл, велика катастрофа, замах), і це прямо випливає з матеріалів. Це рідкісний формат: "
+    "для заяв, рішень, призначень, підсумків, цін, прогнозів і подій, що вже закінчилися, став false. "
+    "Сумніваєшся: false. Якщо true: headline до 80 символів, хто і що зробив, без слів «прямо зараз» "
+    "(їх додасть бот), paragraphs: 1-2 короткі речення про відоме на цю хвилину.\n")
+
 CONFIRMED = {
     "official": "Новина з офіційного джерела.",
     "several": "Подію підтверджують кілька незалежних джерел.",
@@ -168,7 +176,7 @@ CONFIRMED = {
 }
 
 
-def write_post(ai, channel, item, others, level, published, alerts=(), roundup=False):
+def write_post(ai, channel, item, others, level, published, alerts=(), roundup=False, live=False):
     extra = "\n\n".join(f"<also n=\"{n}\" trust=\"{o['trust']}\">\n{o['title']}\n{o['text'][:1500]}\n</also>"
                         for n, o in enumerate(others))
     if alerts:
@@ -200,12 +208,12 @@ def write_post(ai, channel, item, others, level, published, alerts=(), roundup=F
         "threat: true, якщо це попередження про можливий або щойно розпочатий удар по Україні.\n"
         "same_event: номери n тих <also>, де йдеться точно про цю саму подію (те саме місце й час), "
         "а не про схожу; інакше порожньо.\n"
-        + (ROUNDUP if roundup else "summary: порожній список.\n") +
+        + (ROUNDUP if roundup else "summary: порожній список.\n") + (LIVE if live else "") +
         "photo_query: 2-4 англійські слова для пошуку фото: конкретне місце, установа, техніка.\n"
         "object_photo: якщо новина саме про конкретну модель зброї, літака, корабля чи пристрою і "
         "читачеві варто показати, який він на вигляд, її точна англійська назва, модель першою "
         "(наприклад, GBU-43 MOAB); інакше порожньо.",
-        POST)
+        obj(**POST["properties"], live=BOOL) if live else POST)
 
 
 def write_lesson(ai, channel, item):

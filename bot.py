@@ -5,6 +5,7 @@
   python bot.py --now                 опублікувати по одному посту зараз
   python bot.py                       звичайний запуск за розкладом
   --channel front                     лише один канал
+  --state state-ukraine.json          окремий файл стану (для каналу з separate: true)
 """
 import argparse
 import html
@@ -37,11 +38,25 @@ TIME_BUDGET = 15 * 60            # після цього нові пости н�
 
 # ---------- стан ----------
 
-def load_state():
-    state = json.loads(STATE_FILE.read_text(encoding="utf-8")) if STATE_FILE.exists() else {}
+def read_state(path):
+    state = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
     if state.get("version") != 3:
         state = {"version": 3, "channels": {}, "published": []}
     return state
+
+
+def load_state(channels):
+    state = read_state(STATE_FILE)
+    main_file = BASE / "state.json"
+    if not STATE_FILE.exists() and STATE_FILE != main_file:  # перший окремий запуск: беремо пам'ять зі спільного файлу
+        old = read_state(main_file)["channels"]
+        state["channels"] = {c["id"]: old[c["id"]] for c in channels if c["id"] in old}
+    return state
+
+
+def other_published():
+    """Що вийшло в каналах, які працюють окремим процесом і мають свій файл стану."""
+    return [p for f in sorted(BASE.glob("state*.json")) if f != STATE_FILE for p in read_state(f)["published"]]
 
 
 def save_state(state):
@@ -55,7 +70,7 @@ def channel_state(state, channel, local, now):
     for key, empty in (("scores", {}), ("media", []), ("lessons", []), ("games", [])):
         st.setdefault(key, empty)
     if st.get("day") != local.date().isoformat():
-        st.update(day=local.date().isoformat(), count=0, deals=0)
+        st.update(day=local.date().isoformat(), count=0, deals=0, live=0)
     old = (now - timedelta(hours=40)).timestamp()
     month = (now - timedelta(days=30)).timestamp()  # знижки тривають довго, їх пам'ятаємо довше
     st["scores"] = {k: v for k, v in st["scores"].items()
@@ -235,6 +250,11 @@ class Run:
         self.started, self.serial, self.previews = time.time(), 0, []
         old = (self.now - timedelta(hours=48)).timestamp()
         state["published"] = [p for p in state["published"] if p["ts"] > old]
+        self.elsewhere = [p for p in other_published() if p["ts"] > old]
+
+    def history(self):
+        """Усе, що вийшло за дві доби в мережі каналів."""
+        return sorted(self.elsewhere + self.state["published"], key=lambda p: p["ts"])
 
     def late(self):
         return time.time() - self.started > TIME_BUDGET
@@ -366,7 +386,7 @@ class Run:
         if not pool:
             print("  вартих новин зараз немає")
             return 0
-        picks, dups = editor.pick(self.ai, channel, pool, self.state["published"])
+        picks, dups = editor.pick(self.ai, channel, pool, self.history())
         for d in dups:
             st["scores"][d["link"]][0] = 0
         done = 0
@@ -405,19 +425,24 @@ class Run:
                                                 top=10, video=False)
                 roundup = len({o["source"] for o in wide} - {item["source"]}) >= 4
                 others = wide if roundup else others
+            age = (datetime.now(timezone.utc) - item["date"]).total_seconds() / 60
+            # «Прямо зараз»: лише термінове, щойно і підтверджене, і не частіше за межу на день
+            live = channel.get("live")
+            live = bool(live and item.get("score", 0) >= URGENT and level != "single"
+                        and age <= live["max_age_minutes"] and st.get("live", 0) < live["per_day"])
             post = editor.write_post(self.ai, channel, item, others, level,
-                                     self.state["published"], alerts, roundup)
+                                     self.history(), alerts, roundup, live)
             if not roundup:
                 post["summary"] = []
+            post["live"] = bool(live and post.get("live") and not post["summary"])
             # застаріле попередження шкідливе: люди вирішать, що загроза саме зараз
-            age = (datetime.now(timezone.utc) - item["date"]).total_seconds() / 60
             if post["ok"] and post["threat"] and age > channel.get("threat_max_minutes", 90):
                 post.update(ok=False, reason=f"загроза застаріла, минуло {age:.0f} хв")
         if not post["ok"]:
             score = st["scores"][item["link"]]
             waits = score[2] if len(score) > 2 else 0
-            waiting = post["reason"].strip().lower().startswith("wait") and waits < 4
-            # непідтверджене лишається в черзі ще на чотири перевірки (близько години), решту відкидаємо
+            waiting = post["reason"].strip().lower().startswith("wait") and waits < channel.get("wait_checks", 4)
+            # непідтверджене лишається в черзі ще на кілька перевірок (близько години), решту відкидаємо
             score[:] = [score[0], score[1], waits + 1] if waiting else [0, score[1]]
             print(f"  {'чекаю підтвердження' if waiting else 'пропуск'}: {item['title'][:80]} ({post['reason'][:80]})")
             return False
@@ -465,6 +490,10 @@ class Run:
         elif channel.get("steam_media") and post["trailer"] and item.get("youtube") \
                 and not any(f["type"] == "video" for f in files):
             link = f'▶️ <a href="{item["youtube"]}">Дивитися трейлер</a>'
+        if post["live"]:
+            fact = re.sub(r"^\W*прямо зараз[\s:,.—–-]*", "", post["headline"], flags=re.I)
+            post.update(emoji="🔴", headline=f"Прямо зараз: {fact}")
+            st["live"] = st.get("live", 0) + 1
         self.publish(channel, st, post, files, link, follow)
         st["scores"][item["link"]][0] = 0
         st["deals"] += item["kind"] == "deal"
@@ -625,14 +654,18 @@ def check_sources(channels, fetched):
 
 
 def main():
+    global STATE_FILE
     ap = argparse.ArgumentParser()
     ap.add_argument("--check", action="store_true")
     ap.add_argument("--preview", action="store_true")
     ap.add_argument("--now", action="store_true")
     ap.add_argument("--channel", default="all")
+    ap.add_argument("--state", default="state.json")
     args = ap.parse_args()
+    STATE_FILE = BASE / args.state
     cfg = yaml.safe_load((BASE / "config.yaml").read_text(encoding="utf-8"))
-    channels = [c for c in cfg["channels"] if c.get("enabled", True) and args.channel in ("all", c["id"])]
+    enabled = [c for c in cfg["channels"] if c.get("enabled", True)]
+    channels = [c for c in enabled if args.channel in ("all", c["id"])]
     if not channels:
         sys.exit(f"Немає увімкненого каналу: {args.channel}")
     mode = "preview" if args.preview else "now" if args.now else "auto"
@@ -640,11 +673,14 @@ def main():
         if mode != "preview" and not os.environ.get("TELEGRAM_BOT_TOKEN"):
             sys.exit("Не задано ключ: TELEGRAM_BOT_TOKEN")
         ai = editor.AI(cfg["models"])
-    fetched = sources.collect_all(channels)
+    helpers = {h for c in channels for h in c.get("read_also", [])}
+    fetched = sources.collect_all(channels + [c for c in enabled if c["id"] in helpers and c not in channels])
     if args.check:
         return check_sources(channels, fetched)
+    if args.channel == "all" and mode != "preview":  # канал з separate: true веде окремий процес (news.yml)
+        channels = [c for c in channels if not c.get("separate")]
 
-    state, failed = load_state(), False
+    state, failed = load_state(channels), False
     with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as folder:
         run = Run(ai, cfg, state, fetched, mode, Path(folder))
         for ch in channels:

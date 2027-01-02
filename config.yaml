@@ -21,6 +21,10 @@ models:
 #   trust                  official = офіційне, media = видання, osint = позначати «попередньо»
 #   pages: 2               читати Telegram-канал глибше (для тих, де багато постів)
 #   alert: true            канал тривог: за ним бот перевіряє, чи загроза ще триває
+#   separate: true         канал веде окремий процес (.github/workflows/news.yml), перевірка кожні 5 хвилин
+#   read_also              джерела яких каналів ще читати, щоб підтверджувати новини й шукати відео
+#   wait_checks            скільки перевірок чекати на підтвердження новини (якщо немає, 4)
+#   live                   формат «Прямо зараз»: per_day = не більше на день, max_age_minutes = наскільки свіжа подія
 #   skip                   пости, що починаються так, не розглядати як новини
 
 channels:
@@ -117,7 +121,11 @@ channels:
     footer: "Ukraine Tribune | Підписатись"
     posts: {min: 10, max: 999, surge: 999}   # 999 = без денного ліміту
     hours: ["07:00", "23:00"]
-    gap_minutes: 35
+    gap_minutes: 10
+    separate: true
+    read_also: [front]
+    wait_checks: 12             # 12 перевірок по 5 хвилин = година
+    live: {per_day: 4, max_age_minutes: 30}
     breaking: true
     prefer_video: true
     roundup: true
@@ -164,6 +172,11 @@ channels:
       - {name: "Європейська правда", rss: "https://www.eurointegration.com.ua/rss/"}
       - {name: "ТСН", rss: "https://tsn.ua/rss/full.rss", limit: 30}
       - {name: "Інтерфакс-Україна", rss: "https://ua.interfax.com.ua/news/last.rss"}
+      - {name: "BBC World", rss: "https://feeds.bbci.co.uk/news/world/rss.xml", limit: 20}
+      - {name: "Al Jazeera", rss: "https://www.aljazeera.com/xml/rss/all.xml", limit: 20}
+      - {name: "Sky News", rss: "https://feeds.skynews.com/feeds/rss/world.xml", limit: 20}
+      - {name: "The Guardian", rss: "https://www.theguardian.com/world/rss", limit: 20}
+      - {name: "The New York Times", rss: "https://rss.nytimes.com/services/xml/rss/nyt/World.xml", limit: 20}
       - {name: "Суспільне TG", tg: suspilnenews}
       - {name: "Українська правда TG", tg: ukrpravda_news}
       - {name: "Президент України", tg: V_Zelenskiy_official, trust: official}
