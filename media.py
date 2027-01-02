@@ -213,22 +213,6 @@ def search_pexels(query):
     return [{"type": "photo", "url": p["src"]["large2x"]} for p in r.json()["photos"]]
 
 
-def stock_videos(query):
-    """Тематичне відео без водяних знаків, коли відео самої події не існує (податки, курс, ціни)."""
-    key = os.environ.get("PEXELS_API_KEY")
-    if not key or not query:
-        return []
-    r = requests.get("https://api.pexels.com/videos/search", headers={"Authorization": key}, timeout=20,
-                     params={"query": query, "orientation": "landscape", "per_page": 15})
-    r.raise_for_status()
-    out = []
-    for v in r.json()["videos"]:
-        files = [f for f in v["video_files"] if f.get("file_type") == "video/mp4" and 900 <= (f.get("width") or 0) <= 1920]
-        if files and 5 <= v["duration"] <= 40:
-            out.append({"type": "video", "url": min(files, key=lambda f: f["width"])["link"]})
-    return out
-
-
 def stock(query, exact=False):
     """exact: потрібна саме ця річ (зброя, техніка), тому лише Вікісховище і без випадкових збігів."""
     if exact:

@@ -196,7 +196,6 @@ channels:
     hours: ["08:00", "22:00"]
     gap_minutes: 75
     prefer_video: true
-    stock_video: true           # немає відео події: взяти тематичне з Pexels (потрібен PEXELS_API_KEY)
     roundup: true
     max_age_hours: 12
     topic: >-

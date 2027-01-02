@@ -244,21 +244,14 @@ class Run:
     def media_for(self, channel, st, post, candidates, limit=5):
         self.serial += 1
         folder = self.folder / str(self.serial)
-        used, max_videos = set(st["media"]), 2
-        if channel.get("stock_video") and not any(c["type"] == "video" for c in candidates):
-            try:
-                fresh = [v for v in media.stock_videos(post.get("photo_query")) if v["url"].split("?")[0] not in used]
-                candidates, max_videos = fresh[:3] + candidates, 1
-            except Exception as e:
-                print(f"  ! стокове відео: {type(e).__name__}")
-        files = media.gather(candidates, folder, used, limit + 3)
+        files = media.gather(candidates, folder, set(st["media"]), limit + 3)
         if post.get("object_photo"):  # показати саму річ, про яку новина
             try:
                 files += media.gather(media.stock(post["object_photo"], exact=True)[:2],
                                       folder / "object", set(st["media"]))
             except Exception as e:
                 print(f"  ! фото предмета: {type(e).__name__}")
-        good = media.fit(self.check(channel, post, files, folder), limit, max_videos)
+        good = media.fit(self.check(channel, post, files, folder), limit)
         if not good and post.get("photo_query"):
             files = media.gather(media.stock(post["photo_query"]), folder / "stock", set(st["media"]), 3)
             good = self.check(channel, post, files, folder)[:1]
