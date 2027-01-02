@@ -15,7 +15,8 @@ models:
 #   hours                  коли виходять звичайні пости (термінові виходять цілодобово)
 #   gap_minutes            пауза між звичайними постами
 #   breaking: true         термінові новини публікуються одразу, без черги й паузи
-#   prefer_video: true     новини з відео мають перевагу, відео шукається і в інших джерелах
+#   prefer_video: true     новини з відео мають перевагу (саме відео бот шукає для кожної новини)
+#   roundup: true          про велику подію раз на день можна дати зведення пунктами «все, що відомо»
 #   threat_max_minutes     попередження про загрозу, старіше за стільки хвилин, не публікується
 #   trust                  official = офіційне, media = видання, osint = позначати «попередньо»
 #   pages: 2               читати Telegram-канал глибше (для тих, де багато постів)
@@ -35,6 +36,7 @@ channels:
     gap_minutes: 30
     breaking: true
     prefer_video: true
+    roundup: true
     threat_max_minutes: 90
     max_age_hours: 8
     topic: >-
@@ -83,6 +85,7 @@ channels:
       - {name: "Оперативний ЗСУ", tg: operativnoZSU, trust: osint, pages: 2}
       - {name: "INSIDER UA", tg: insiderUKR, trust: osint, pages: 2}
       - {name: "Цаплієнко", tg: Tsaplienko}
+      - {name: "Стерненко", tg: ssternenko, trust: osint}
       - {name: "Бутусов Плюс", tg: ButusovPlus}
       - {name: "ДСНС", tg: dsns_telegram, trust: official}
       - {name: "Запорізька ОВА", tg: zoda_gov_ua, trust: official}
@@ -117,6 +120,7 @@ channels:
     gap_minutes: 35
     breaking: true
     prefer_video: true
+    roundup: true
     threat_max_minutes: 90
     max_age_hours: 8
     topic: >-
@@ -168,6 +172,7 @@ channels:
       - {name: "INSIDER UA", tg: insiderUKR, trust: osint, pages: 2}
       - {name: "Труха", tg: truexanewsua, trust: osint, pages: 2}
       - {name: "Оперативний ЗСУ", tg: operativnoZSU, trust: osint, pages: 2}
+      - {name: "Стерненко", tg: ssternenko, trust: osint}
       - {name: "УНІАН TG", tg: uniannet, pages: 2}
       - {name: "Новини.LIVE", tg: novynylive, pages: 2}
       - {name: "ZAXID.NET", tg: zaxidnet}
@@ -190,6 +195,9 @@ channels:
     posts: {min: 5, max: 8, surge: 8}
     hours: ["08:00", "22:00"]
     gap_minutes: 75
+    prefer_video: true
+    stock_video: true           # немає відео події: взяти тематичне з Pexels (потрібен PEXELS_API_KEY)
+    roundup: true
     max_age_hours: 12
     topic: >-
       гроші, ринки й економіка України та світу: біткоїн і крипта, акції та біржі, нафта, золото, курс
@@ -213,6 +221,9 @@ channels:
       - {name: "Інтерфакс-Україна", rss: "https://ua.interfax.com.ua/news/last.rss"}
       - {name: "AIN", rss: "https://ain.ua/feed/"}
       - {name: "Мінфін", tg: minfin_com_ua}
+      - {name: "Бізнес України", tg: businessua, trust: osint}
+      - {name: "Incrypted UA", tg: incrypted_ua}
+      - {name: "Watcher Guru", tg: WatcherGuru, trust: osint}
       - {name: "Cointelegraph", rss: "https://cointelegraph.com/rss"}
       - {name: "CNBC", rss: "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114"}
       - {name: "CNBC Finance", rss: "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"}
@@ -231,6 +242,8 @@ channels:
     hours: ["09:00", "22:30"]
     gap_minutes: 60
     max_age_hours: 20
+    prefer_video: true
+    roundup: true
     steam_media: true           # брати трейлери та скріншоти зі Steam
     deals_per_day: 2            # не більше стільки постів про знижки
     topic: >-
@@ -278,6 +291,7 @@ channels:
         - {name: "слешери", tag: 1646}
     sources:
       - {name: "PlayUA", rss: "https://playua.net/feed/"}
+      - {name: "PlayUA TG", tg: playua}
       - {name: "ITC Ігри", rss: "https://itc.ua/ua/igri/feed/"}
       - {name: "GamesRadar", rss: "https://www.gamesradar.com/rss", match: "gamesradar.com/games/"}
       - {name: "GameDev DOU", rss: "https://gamedev.dou.ua/feed/"}

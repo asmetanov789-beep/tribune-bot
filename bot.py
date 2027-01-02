@@ -31,6 +31,7 @@ STATE_FILE = BASE / "state.json"
 OUT_DIR = BASE / "out"
 URGENT, GOOD, FINE = 9, 8, 6     # пороги оцінки: терміново / понад норму / звичайний пост
 THREAT = re.compile(r"загроз|стратег\w+ ав[иі]а|ту-?(?:95|160|22)|м[иі]г-?31|бал+[иі]ст|ракетн\w+ удар", re.I)
+FOLLOW_HOURS = 5                 # стільки годин після публікації чекаємо на відео до поста
 TIME_BUDGET = 15 * 60            # після цього нові пости не починаємо, щоб встигнути зберегти стан
 
 
@@ -114,7 +115,10 @@ def caption(channel, post, link=None, limit=1000):
     paras = [rich(p) for p in post["paragraphs"] if p.strip()]
     quote = f"<blockquote>{html.escape(post['quote'].strip(' «»\"'), quote=False)}</blockquote>" \
         if post.get("quote", "").strip() else ""
+    points = [rich(p.strip().lstrip("•▪️- ")) for p in post.get("summary") or [] if p.strip()]
     while True:
+        if points:
+            quote = "<blockquote>" + "\n".join(f"▪️ {p}" for p in points) + "</blockquote>"
         body = ""
         for p in paras:  # пункти списку йдуть щільно, абзаци через порожній рядок
             tight = p.startswith("• ") and body.rsplit("\n", 1)[-1].startswith("• ")
@@ -122,8 +126,10 @@ def caption(channel, post, link=None, limit=1000):
         text = "\n\n".join(x for x in (head, body, quote, link, footer(channel)) if x)
         if visible(text) <= limit:
             return text
-        if quote:
-            quote = ""
+        if len(points) > 3:  # не вмістилося: прибираємо найменш важливі пункти
+            points.pop()
+        elif quote:
+            quote, points = "", []
         elif len(paras) > 1:
             paras.pop()
         else:
@@ -147,7 +153,7 @@ def telegram(method, data, files=None):
         except requests.ReadTimeout:
             # файл уже передано, пост найімовірніше вийшов: повтор дав би дубль
             print("  ! Telegram довго не відповідає, вважаю пост опублікованим")
-            return
+            return None
         except requests.RequestException as e:
             # у тексті помилки requests є адреса з токеном, тому в журнал іде лише тип
             raise RuntimeError(f"немає зв'язку з Telegram ({type(e).__name__})") from None
@@ -156,7 +162,7 @@ def telegram(method, data, files=None):
                 f.close()
         answer = r.json()
         if answer.get("ok"):
-            return
+            return answer["result"]
         wait = answer.get("parameters", {}).get("retry_after")
         if not wait:
             break
@@ -185,17 +191,28 @@ def send(chat, text, files):
         return telegram(method, data, {f["type"]: f["path"]})
     album = [describe(f, f"file{i}") for i, f in enumerate(files)]
     album[0].update(caption=text, parse_mode="HTML")
-    telegram("sendMediaGroup", {"chat_id": chat, "media": json.dumps(album, ensure_ascii=False)},
-             {f"file{i}": f["path"] for i, f in enumerate(files)})
+    return telegram("sendMediaGroup", {"chat_id": chat, "media": json.dumps(album, ensure_ascii=False)},
+                    {f"file{i}": f["path"] for i, f in enumerate(files)})
+
+
+def put_video(chat, message_id, video, text=None):
+    """Міняє фото в уже опублікованому пості на відео. text потрібен, коли підпис саме на цьому фото."""
+    new = describe(video, "file0")
+    if text:
+        new.update(caption=text, parse_mode="HTML")
+    telegram("editMessageMedia", {"chat_id": chat, "message_id": message_id,
+                                  "media": json.dumps(new, ensure_ascii=False)}, {"file0": video["path"]})
 
 
 def send_safely(chat, text, files):
-    """Якщо Telegram не прийняв відео чи альбом, пробує простіший варіант."""
+    """Якщо Telegram не прийняв відео чи альбом, пробує простіший варіант.
+
+    Повертає відповідь Telegram і те, що справді вийшло."""
     photos = [f for f in files if f["type"] == "photo"]
     variants = [files] + ([photos] if photos and photos != files else []) + ([photos[:1]] if len(photos) > 1 else []) + [[]]
     for n, v in enumerate(variants):
         try:
-            return send(chat, text, v)
+            return send(chat, text, v), v
         except TelegramError as e:
             if n == len(variants) - 1 or not files:
                 raise
@@ -227,12 +244,68 @@ class Run:
     def media_for(self, channel, st, post, candidates, limit=5):
         self.serial += 1
         folder = self.folder / str(self.serial)
-        files = media.gather(candidates, folder, set(st["media"]), limit)
-        good = self.check(channel, post, files, folder)
+        used, max_videos = set(st["media"]), 2
+        if channel.get("stock_video") and not any(c["type"] == "video" for c in candidates):
+            try:
+                fresh = [v for v in media.stock_videos(post.get("photo_query")) if v["url"].split("?")[0] not in used]
+                candidates, max_videos = fresh[:3] + candidates, 1
+            except Exception as e:
+                print(f"  ! стокове відео: {type(e).__name__}")
+        files = media.gather(candidates, folder, used, limit + 3)
+        if post.get("object_photo"):  # показати саму річ, про яку новина
+            try:
+                files += media.gather(media.stock(post["object_photo"], exact=True)[:2],
+                                      folder / "object", set(st["media"]))
+            except Exception as e:
+                print(f"  ! фото предмета: {type(e).__name__}")
+        good = media.fit(self.check(channel, post, files, folder), limit, max_videos)
         if not good and post.get("photo_query"):
             files = media.gather(media.stock(post["photo_query"]), folder / "stock", set(st["media"]), 3)
             good = self.check(channel, post, files, folder)[:1]
         return good
+
+    def videos_for(self, about, date, skip=(), official_only=False):
+        """Відео цієї самої події з усіх джерел мережі."""
+        pool = sources.similar(about, date, self.everything, skip)
+        if official_only:
+            pool = [o for o in pool if o["trust"] != "osint"]
+        if not pool:
+            return [], []
+        try:
+            same = editor.same_videos(self.ai, about, pool)
+        except Exception as e:  # без додаткового відео пост однаково вийде
+            print(f"  ! пошук відео: {e}")
+            return [], []
+        return [m for o in same for m in [m for m in o["media"] if m["type"] == "video"][:2]], pool
+
+    def add_videos(self, channel, st):
+        """Відео часто з'являється пізніше за новину. Додає його у пости, які вийшли без відео."""
+        since = self.now.timestamp() - FOLLOW_HOURS * 3600
+        for p in self.state["published"]:
+            f = p.get("follow")
+            if not f or p["ch"] != channel["name"] or self.late():
+                continue
+            if p["ts"] < since:
+                del p["follow"]  # більше не чекаємо
+                continue
+            when = datetime.fromtimestamp(p["ts"], timezone.utc)
+            found, pool = self.videos_for(f["about"], when, set(f["seen"]), f["official_only"])
+            f["seen"] += [o["link"] for o in pool]  # кожен пост перевіряємо один раз
+            if not found:
+                continue
+            post = {"headline": f["about"], "paragraphs": []}
+            good = [x for x in self.media_for(channel, st, post, found) if x["type"] == "video"]
+            if not good:
+                continue
+            try:
+                put_video(channel["chat"], f["msg"], good[0], f["text"])
+            except (TelegramError, RuntimeError) as e:
+                print(f"  ! не вдалося додати відео: {e}")
+                continue
+            del p["follow"]
+            st["media"] = (st["media"] + [good[0]["url"].split("?")[0]])[-300:]
+            save_state(self.state)
+            print(f"  додано відео до поста: {p['title'][:80]}")
 
     def check(self, channel, post, files, folder):
         if not files:
@@ -246,20 +319,25 @@ class Run:
 
     # --- публікація ---
 
-    def publish(self, channel, st, post, files, link=None):
+    def publish(self, channel, st, post, files, link=None, follow=None):
         text = caption(channel, post, link)
         kinds = ", ".join(f["type"] for f in files) or "без медіа"
         if self.mode == "preview":
             self.previews.append((channel, text, files))
             print(f"  [чернетка, {kinds}] {post['headline']}")
             return
-        send_safely(channel["chat"], text, files)
+        sent, files = send_safely(channel["chat"], text, files)
+        kinds = ", ".join(f["type"] for f in files) or "без медіа"
         ts = self.now.timestamp()
         st["count"] += 1
         st["last"] = ts
         st["media"] = (st["media"] + [f["url"].split("?")[0] for f in files])[-300:]
         self.state["published"].append(
             {"ch": channel["name"], "title": post.get("event") or post["headline"], "ts": ts})
+        if follow and sent and not any(f["type"] == "video" for f in files):
+            album = isinstance(sent, list)  # в альбомі міняємо останнє фото, підпис лишається на першому
+            follow.update(msg=(sent[-1] if album else sent)["message_id"], text=None if album else text)
+            self.state["published"][-1]["follow"] = follow
         save_state(self.state)
         print(f"  опубліковано ({kinds}): {post['headline']}")
 
@@ -324,8 +402,20 @@ class Run:
         known = len(item["text"]) + sum(len(o["text"]) for o in others)
         if known >= (50 if item["kind"] == "tg" else 150):
             alerts = self.alerts if THREAT.search(f"{item['title']} {item['text']}") else ()
-            post = editor.write_post(self.ai, channel, item, others, self.level(item, others),
-                                     self.state["published"], alerts)
+            level, today = self.level(item, others), self.local.date().isoformat()
+            # зведення пунктами: лише для великих новин, про які пишуть усі, і не частіше разу на день
+            roundup = bool(channel.get("roundup") and st.get("roundup_day") != today
+                           and item.get("score", 0) >= GOOD)
+            if roundup:
+                seen = {item["link"], *(o["link"] for o in others)}
+                wide = others + sources.similar(item["title"], item["date"], self.everything, seen,
+                                                top=10, video=False)
+                roundup = len({o["source"] for o in wide} - {item["source"]}) >= 4
+                others = wide if roundup else others
+            post = editor.write_post(self.ai, channel, item, others, level,
+                                     self.state["published"], alerts, roundup)
+            if not roundup:
+                post["summary"] = []
             # застаріле попередження шкідливе: люди вирішать, що загроза саме зараз
             age = (datetime.now(timezone.utc) - item["date"]).total_seconds() / 60
             if post["ok"] and post["threat"] and age > channel.get("threat_max_minutes", 90):
@@ -342,13 +432,20 @@ class Run:
         candidates = list(item["media"])
         same = [others[n] for n in dict.fromkeys(post["same_event"]) if 0 <= n < len(others)]
         # кадри влучань в Україні беремо, лише коли про удар уже повідомили влада чи медіа
-        if post["inside_ukraine_strike"] and all(i["trust"] == "osint" for i in [item, *same]):
+        unconfirmed = post["inside_ukraine_strike"] and all(i["trust"] == "osint" for i in [item, *same])
+        if unconfirmed:
             candidates, same = [], []
         if post["inside_ukraine_strike"] or post["threat"]:
-            post["photo_query"] = ""  # архівне фото тут вводило б в оману
-        if channel.get("prefer_video") and not any(c["type"] == "video" for c in candidates):
-            for o in same:  # відео тієї самої події з іншого джерела
-                candidates += [m for m in o["media"] if m["type"] == "video"][:1]
+            post["photo_query"] = post["object_photo"] = ""  # архівне фото тут вводило б в оману
+        follow = None
+        if item["kind"] != "deal" and not post["threat"]:
+            # шукаємо завжди: власне відео новини може бути з водяним знаком, а в іншого джерела чисте
+            about = f"{post['headline']}. {post['event']}"
+            found, pool = self.videos_for(about, item["date"], {item["link"]}, unconfirmed)
+            own = [c for c in candidates if c["type"] == "video"]
+            candidates = own[:1] + found[:3] + own[1:] + [c for c in candidates if c["type"] != "video"]
+            follow = {"about": about, "official_only": unconfirmed,
+                      "seen": [item["link"]] + [o["link"] for o in pool]}
         if channel.get("steam_media") and (app or post["game"].strip()):
             try:
                 if not app:
@@ -373,9 +470,11 @@ class Run:
         elif channel.get("steam_media") and post["trailer"] and item.get("youtube") \
                 and not any(f["type"] == "video" for f in files):
             link = f'▶️ <a href="{item["youtube"]}">Дивитися трейлер</a>'
-        self.publish(channel, st, post, files, link)
+        self.publish(channel, st, post, files, link, follow)
         st["scores"][item["link"]][0] = 0
         st["deals"] += item["kind"] == "deal"
+        if post["summary"]:
+            st["roundup_day"] = self.local.date().isoformat()
         return True
 
     # --- рубрики ---
@@ -430,6 +529,7 @@ class Run:
         post = {"headline": draft["headline"], "event": f"Добірка: {genre['name']}",
                 "paragraphs": ["Добірка ігор: " + ", ".join(a["name"] for a, _ in chosen)]}
         shots = [m for app, _ in chosen[:len(rows)] for m in sources.steam_media(app, trailer=False)[:1]]
+        shots += [m for app, _ in chosen[:2] for m in sources.steam_media(app) if m["type"] == "video"]
         files = self.media_for(channel, st, post, shots, limit=7)
         if self.mode == "preview":
             self.previews.append((channel, text, files))
@@ -477,6 +577,10 @@ class Run:
                         getattr(self, name)(channel, st)
             self.news(channel, st, items, FINE, 1)
             return
+        try:
+            self.add_videos(channel, st)
+        except Exception as e:  # пошук відео не має зупиняти нові пости
+            print(f"  ! відео до старих постів: {type(e).__name__}: {e}")
         posted = self.rubrics(channel, st)
         floor = plan(channel, st, self.local, self.now)
         print(f"  сьогодні постів: {st['count']}, поріг оцінки: {floor or 'не час'}")

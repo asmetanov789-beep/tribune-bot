@@ -118,10 +118,10 @@ def load_video(url, path):
     return {"type": "video", "path": path, "url": url, "seconds": info["seconds"], "w": w, "h": h}
 
 
-def gather(candidates, folder, used, limit=5, max_videos=2):
-    """Завантажує те, що вийде. Відео йдуть першими, загальний обсяг до 48 МБ."""
+def gather(candidates, folder, used, limit=8, max_videos=4):
+    """Завантажує те, що вийде, із запасом: частину відкине перевірка. Відео йдуть першими."""
     folder.mkdir(parents=True, exist_ok=True)
-    out, total, videos = [], 0, 0
+    out, videos = [], 0
     ordered = sorted(candidates, key=lambda m: m["type"] != "video")
     for n, m in enumerate(ordered):
         if len(out) >= limit or m["url"].split("?")[0] in used:
@@ -136,21 +136,30 @@ def gather(candidates, folder, used, limit=5, max_videos=2):
         except Exception as e:  # поганий файл пропускаємо, пост вийде з іншими
             print(f"  ! {m['type']}: {type(e).__name__}: {str(e)[:80]}")
             continue
-        size = os.path.getsize(got["path"])
-        if total + size > 48 * 1024 * 1024:
-            continue
-        total += size
         videos += m["type"] == "video"
         out.append(got)
     return out
 
 
+def fit(files, limit=5, max_videos=2):
+    """Що з перевіреного піде в пост: спершу відео, загальний обсяг до 48 МБ."""
+    out, total = [], 0
+    for f in sorted(files, key=lambda f: f["type"] != "video"):
+        size = os.path.getsize(f["path"])
+        if len(out) >= limit or total + size > 48 * 1024 * 1024 \
+                or f["type"] == "video" and sum(o["type"] == "video" for o in out) >= max_videos:
+            continue
+        total += size
+        out.append(f)
+    return out
+
+
 def contact_sheet(files, path):
     """Аркуш мініатюр із номерами. Його бачить лише ШІ під час перевірки, у канал він не йде."""
-    cell, rows = 420, []
-    for f in files:
+    cell, rows, photos = 420, [], []      # рядок: [(номер або None, кадр), ...]
+    for n, f in enumerate(files):
         if f["type"] == "photo":
-            rows.append([Image.open(f["path"])])
+            photos.append((n, Image.open(f["path"])))
             continue
         frames = []
         for part in (0.15, 0.5, 0.85):
@@ -159,15 +168,22 @@ def contact_sheet(files, path):
             if shot.exists():
                 frames.append(Image.open(shot).convert("RGB"))
                 shot.unlink()
-        rows.append(frames)
-    sheet = Image.new("RGB", (cell * 3, cell * len(rows)), "gray")
-    draw = ImageDraw.Draw(sheet)
-    for y, frames in enumerate(rows):
-        for x, im in enumerate(frames):
-            sheet.paste(ImageOps.contain(im, (cell - 8, cell - 8)), (x * cell + 4, y * cell + 4))
-        draw.rectangle((0, y * cell, 54, y * cell + 44), fill="red")
-        draw.text((14, y * cell + 4), str(y), fill="white", font_size=32)
-    sheet.save(path, "JPEG", quality=85)
+        if frames:
+            rows.append([(n if i == 0 else None, im) for i, im in enumerate(frames)])
+    rows += [photos[i:i + 3] for i in range(0, len(photos), 3)]
+    # рядок заввишки з найвищий кадр: менший аркуш ШІ бачить чіткіше, а з ним і водяні знаки
+    rows = [[(n, ImageOps.contain(im, (cell - 8, cell - 8))) for n, im in row] for row in rows]
+    heights = [max(im.height for _, im in row) + 8 for row in rows]
+    sheet = Image.new("RGB", (cell * 3, sum(heights)), "gray")
+    draw, y = ImageDraw.Draw(sheet), 0
+    for row, height in zip(rows, heights):
+        for x, (n, im) in enumerate(row):
+            sheet.paste(im, (x * cell + 4, y + 4))
+            if n is not None:
+                draw.rectangle((x * cell, y, x * cell + 54, y + 44), fill="red")
+                draw.text((x * cell + 14, y + 4), str(n), fill="white", font_size=32)
+        y += height
+    sheet.save(path, "JPEG", quality=90)
 
 
 # ---------- запасні фото, коли в новині їх немає ----------
@@ -197,7 +213,31 @@ def search_pexels(query):
     return [{"type": "photo", "url": p["src"]["large2x"]} for p in r.json()["photos"]]
 
 
-def stock(query):
+def stock_videos(query):
+    """Тематичне відео без водяних знаків, коли відео самої події не існує (податки, курс, ціни)."""
+    key = os.environ.get("PEXELS_API_KEY")
+    if not key or not query:
+        return []
+    r = requests.get("https://api.pexels.com/videos/search", headers={"Authorization": key}, timeout=20,
+                     params={"query": query, "orientation": "landscape", "per_page": 15})
+    r.raise_for_status()
+    out = []
+    for v in r.json()["videos"]:
+        files = [f for f in v["video_files"] if f.get("file_type") == "video/mp4" and 900 <= (f.get("width") or 0) <= 1920]
+        if files and 5 <= v["duration"] <= 40:
+            out.append({"type": "video", "url": min(files, key=lambda f: f["width"])["link"]})
+    return out
+
+
+def stock(query, exact=False):
+    """exact: потрібна саме ця річ (зброя, техніка), тому лише Вікісховище і без випадкових збігів."""
+    if exact:
+        words = query.split()
+        for n in range(len(words), 0, -1):  # «GBU-43 MOAB bomb» не знайде нічого, «GBU-43 MOAB» знайде
+            found = search_commons(" ".join(words[:n]))
+            if found:
+                return found
+        return []
     for search in (search_commons, search_pexels):
         try:
             found = search(query)

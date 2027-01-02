@@ -1,8 +1,10 @@
 """Джерела: RSS, публічні Telegram-канали (t.me/s/...), Steam, навчальні матеріали."""
 import html
 import json
+import math
 import random
 import re
+from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from difflib import SequenceMatcher
@@ -302,6 +304,32 @@ def has_video(item):
 
 def stems(text):
     return {w[:4] for w in re.findall(r"[^\W\d_]{3,}|\d{2,}", text.lower())} - COMMON
+
+
+SAME_LETTERS = str.maketrans("іїєґыэё", "ииегиее")  # щоб «Іран» і «Иран» збігалися
+
+
+def similar(about, date, everything, skip=(), hours=10, top=8, video=True):
+    """Пости (video: лише ті, що з відео), схожі на цю новину. Ширше за related: дивиться і в текст, і в російськомовні джерела.
+
+    Рідкісні слова («GBU», назва міста) важать більше за часті («удар», «США»).
+    Остаточно, чи це та сама подія, вирішує ШІ.
+    """
+    def words(text):
+        return stems(text.lower().translate(SAME_LETTERS))
+    bags = [(o, words(f"{o['title']} {o['text'][:600]}")) for o in everything]
+    often = Counter(w for _, bag in bags for w in bag)
+    weight = {w: math.log((len(bags) + 1) / (1 + often[w])) for w in words(about)}
+    total, out = sum(weight.values()) or 1, []
+    for o, bag in bags:
+        if video and not has_video(o) or o["link"] in skip or abs((o["date"] - date).total_seconds()) > hours * 3600:
+            continue
+        common = weight.keys() & bag
+        score = sum(weight[w] for w in common) / total
+        if len(common) >= 2 and score >= 0.2:
+            out.append((score, o))
+    found = {o["link"]: o for _, o in sorted(out, key=lambda x: -x[0])}
+    return list(found.values())[:top]
 
 
 def related(item, everything, hours=8):
