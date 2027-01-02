@@ -8515,6 +8515,54 @@
     "https://tsn.ua/tsikavinki/chym-liudy-1950-1970-rokiv-narodzennia-dosi-dyvuiut-molodshykh-chotyry-zvychky-iaki-vse-poiasniuiut-3253115.html": [
      0,
      1798886071.037797
+    ],
+    "https://interfax.com.ua/news/general/1261040.html": [
+     7,
+     1798886370.205768
+    ],
+    "https://t.me/ukrpravda_news/88746": [
+     0,
+     1798886370.205768
+    ],
+    "https://interfax.com.ua/news/general/1261036.html": [
+     6,
+     1798886370.205768
+    ],
+    "https://suspilne.media/poltava/1472769-vsa-poltavsina-bez-elektroenergii-so-vidomo-pro-blekaut/": [
+     8,
+     1798886370.205768
+    ],
+    "https://www.ukrinform.ua/rubric-economy/4201142-ukraina-priednala-do-elektromerez-uze-blizko-800-mvt-rozpodilenoi-gazovoi-generacii-smigal.html": [
+     5,
+     1798886370.205768
+    ],
+    "https://interfax.com.ua/news/general/1261032.html": [
+     8,
+     1798886370.205768
+    ],
+    "https://t.me/kpszsu/109307": [
+     0,
+     1798886370.205768
+    ],
+    "https://suspilne.media/chernihiv/1472767-na-cernigivsini-2-sicna-vveli-grafiki-avarijnih-vidklucen/": [
+     7,
+     1798886370.205768
+    ],
+    "https://www.rbc.ua/rus/news/chi-vizhiv-hameneyi-pislya-ataki-ssha-mzs-1798886044.html": [
+     7,
+     1798886370.205768
+    ],
+    "https://sport.nv.ua/ukr/football/zhoze-mourinyu-visoko-ociniv-lunina-real-pokladayetsya-na-ukrajinskogo-vorotarya-50672616.html": [
+     0,
+     1798886370.205768
+    ],
+    "https://nv.ua/ukr/world/geopolitics/finlyandiya-zasekretila-rozshifrovku-rozmovi-stubba-z-putinim-incident-z-raketoyu-50672612.html": [
+     5,
+     1798886370.205768
+    ],
+    "https://nv.ua/ukr/world/countries/udar-po-iranu-2-sichnya-yaderniy-ob-yekt-fordo-zaznav-raketnoji-ataki-zayavilo-magate-50672613.html": [
+     0,
+     1798886370.205768
     ]
    },
    "media": [
@@ -8618,14 +8666,15 @@
     "https://static.nv.ua/shared/system/Article/posters/003/430/866/original/eac2d2ff88f981097647ac312a3c4a77.jpg",
     "https://cdn4.telesco.pe/file/eb3b8415a1.mp4",
     "https://static.ukrinform.com/photos/2026_08/thumb_files/630_360_1788155933-998.png",
-    "https://cdn4.telesco.pe/file/0c07a0197b.mp4"
+    "https://cdn4.telesco.pe/file/0c07a0197b.mp4",
+    "https://static.nv.ua/shared/system/Article/posters/003/430/936/original/1d5c1b653f799f43346b79e974d9f509.png"
    ],
    "lessons": [],
    "games": [],
    "day": "2027-01-02",
-   "count": 14,
+   "count": 15,
    "deals": 0,
-   "last": 1798886071.037797,
+   "last": 1798886370.205768,
    "roundup_day": "2027-01-02"
   }
  },
@@ -8670,6 +8719,28 @@
    "ch": "Ukraine Tribune | Новини України",
    "title": "Глава МЗС Ірану Арагчі заявив, що Моджтаба Хаменеї пережив удар 2 січня 2027 року",
    "ts": 1798886071.037797
+  },
+  {
+   "ch": "Ukraine Tribune | Новини України",
+   "title": "МАГАТЕ 2 січня 2027 повідомило про удари по ядерному об'єкту Фордо в Ірані, радіація не зросла.",
+   "ts": 1798886370.205768,
+   "follow": {
+    "about": "По ядерному об'єкту Фордо в Ірані завдали ударів, — МАГАТЕ. МАГАТЕ 2 січня 2027 повідомило про удари по ядерному об'єкту Фордо в Ірані, радіація не зросла.",
+    "official_only": false,
+    "seen": [
+     "https://nv.ua/ukr/world/countries/udar-po-iranu-2-sichnya-yaderniy-ob-yekt-fordo-zaznav-raketnoji-ataki-zayavilo-magate-50672613.html",
+     "https://t.me/ssternenko/68013",
+     "https://t.me/ukrpravda_news/88729",
+     "https://t.me/novynylive/226361",
+     "https://t.me/insiderUKR/141722",
+     "https://t.me/insiderUKR/141734",
+     "https://t.me/uniannet/211382",
+     "https://t.me/operativnoZSU/229902",
+     "https://t.me/novynylive/226363"
+    ],
+    "msg": 344,
+    "text": "⚡️ <b>По ядерному об'єкту Фордо в Ірані завдали ударів, — МАГАТЕ</b>\n\nАгентство отримало інформацію від іранського ядерного регулятора про повітряні та ракетні атаки. За його даними, <b>підвищення рівня радіації за межами об'єкта не зафіксовано</b>.\n\nФордо — підземний завод зі збагачення урану неподалік міста Кум. МАГАТЕ продовжує стежити за ситуацією.\n\n<a href=\"https://t.me/ukraine_tribune\">Ukraine Tribune | Підписатись</a>"
+   }
   }
  ]
 }
