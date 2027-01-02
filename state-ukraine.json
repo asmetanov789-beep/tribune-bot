@@ -3,118 +3,6 @@
  "channels": {
   "ukraine": {
    "scores": {
-    "https://t.me/uniannet/211319": [
-     7,
-     1798753180.270861
-    ],
-    "https://t.me/novynylive/226260": [
-     7,
-     1798753180.270861
-    ],
-    "https://t.me/insiderUKR/141671": [
-     6,
-     1798753180.270861
-    ],
-    "https://t.me/suspilnenews/82009": [
-     5,
-     1798753180.270861
-    ],
-    "https://www.radiosvoboda.org/a/news-bilorus-perelik-kiberzlochyniv-dyskredytatsia-lukashenka/33931419.html": [
-     5,
-     1798753180.270861
-    ],
-    "https://sport.nv.ua/ukr/football/artem-dovbik-natyaknuv-na-perehid-do-valensiji-peregovori-z-romoyu-50672427.html": [
-     0,
-     1798753180.270861
-    ],
-    "https://suspilne.media/donbas/1472384-pid-cas-ogolosenogo-peremira-31-grudna-v-kramatorskij-gromadi-e-poranenij-vnaslidok-obstrilu/": [
-     7,
-     1798753180.270861
-    ],
-    "https://t.me/novynylive/226259": [
-     0,
-     1798753180.270861
-    ],
-    "https://nv.ua/ukr/ukraine/events/sili-oboroni-ukrajini-zneshkodili-ponad-561-tisyachu-rosiyskih-bpla-u-2026-roci-50672428.html": [
-     5,
-     1798753180.270861
-    ],
-    "https://www.ukrinform.ua/rubric-ato/4200818-ukraina-u-novomu-roci-prodovzit-posiluvati-oboronnu-promislovist-hmara.html": [
-     5,
-     1798753180.270861
-    ],
-    "https://t.me/ukrpravda_news/88690": [
-     7,
-     1798753180.270861
-    ],
-    "https://tsn.ua/other/koly-vesillia-chy-dity-iak-vidpovidaty-na-nezruchni-zapytannia-za-sviatkovym-stolom-shchob-ne-peresvarytysia-3255499.html": [
-     0,
-     1798753180.270861
-    ],
-    "https://t.me/uniannet/211318": [
-     0,
-     1798753180.270861
-    ],
-    "https://t.me/ukrpravda_news/88689": [
-     7,
-     1798753180.270861
-    ],
-    "https://www.rbc.ua/rus/news/zelenskiy-hoche-pidpisati-drone-deal-irlandieyu-1798750217.html": [
-     5,
-     1798753180.270861
-    ],
-    "https://t.me/ukrpravda_news/88688": [
-     5,
-     1798753180.270861
-    ],
-    "https://t.me/novynylive/226258": [
-     6,
-     1798753180.270861
-    ],
-    "https://t.me/operativnoZSU/229851": [
-     0,
-     1798753180.270861
-    ],
-    "https://www.pravda.com.ua/news/2026/12/31/8070302/": [
-     6,
-     1798753180.270861
-    ],
-    "https://suspilne.media/donbas/1472378-troh-bijciv-tro-doneccini-ta-voina-24-ombr-zvilnili-z-polonu-pid-cas-obminu-31-grudna/": [
-     0,
-     1798753180.270861
-    ],
-    "https://www.radiosvoboda.org/a/news-komanduvannia-zsu-96-boiezitknen-protiahom-dnia/33931417.html": [
-     0,
-     1798753180.270861
-    ],
-    "https://www.ukrinform.ua/rubric-world/4200822-kristersson-pripustiv-so-zbita-u-finlandii-rosijska-raketa-mogla-letiti-do-svecii.html": [
-     6,
-     1798753180.270861
-    ],
-    "https://techno.nv.ua/ukr/medicine/klitinne-starinnya-noviy-metod-diagnostiki-za-dopomogoyu-dnk-aptameriv-50672290.html": [
-     0,
-     1798753180.270861
-    ],
-    "https://tsn.ua/other/nohy-shvydko-merznut-tsi-shkarpetky-vzymku-krashche-ne-nosyty-3255167.html": [
-     0,
-     1798753180.270861
-    ],
-    "https://nv.ua/ukr/world/geopolitics/tps-dlya-ukrajinciv-u-ssha-prodovzhili-do-19-kvitnya-2027-shcho-vidomo-50672425.html": [
-     6,
-     1798753180.270861
-    ],
-    "https://nv.ua/ukr/world/geopolitics/kitay-i-rosiya-pogliblennya-viyskovogo-partnerstva-ta-obmin-tehnologiyami-50672426.html": [
-     6,
-     1798753180.270861
-    ],
-    "https://tsn.ua/politika/chy-zakinchytsia-viyna-ta-iakym-bude-svit-2027-roku-velykyy-prohnoz-financial-times-3257427.html": [
-     0,
-     1798753180.270861
-    ],
-    "https://tsn.ua/tsikavinki/iak-finy-perezyvaiut-dovhu-moroznu-zymu-10-zvychok-iaki-varto-zapozychyty-ukrayintsiam-3248011.html": [
-     0,
-     1798753180.270861
-    ],
     "https://t.me/operativnoZSU/229859": [
      0,
      1798755909.579399
@@ -8357,7 +8245,7 @@
      1798890872.695575
     ],
     "https://www.rbc.ua/rus/news/magate-pidtverdilo-raketniy-udar-dernomu-1798890572.html": [
-     7,
+     0,
      1798890872.695575
     ],
     "https://t.me/kpszsu/109330": [
@@ -8641,7 +8529,7 @@
      1798893573.225334
     ],
     "https://t.me/suspilnenews/82073": [
-     7,
+     0,
      1798893573.225334
     ],
     "https://suspilne.media/sport/1472799-olijnikova-zvinuvatila-kostuk-u-vidmovi-pidtrimati-zbir-dla-vijskovih-na-zahodi-u-brisbeni-organizatori-ce-zaperecuut/": [
@@ -8761,7 +8649,7 @@
      1798894173.282113
     ],
     "https://www.ukrinform.ua/rubric-regions/4201178-udar-po-budinku-u-zaporizzi-kilkist-poranenih-zrosla-do-sesti.html": [
-     8,
+     0,
      1798894173.282113
     ],
     "https://www.ukrinform.ua/rubric-sports/4201177-ukrainski-biatlonisti-vosmi-u-klasicnij-estafeti-kubka-svitu-u-pokluci.html": [
@@ -8817,7 +8705,7 @@
      1798894173.282113
     ],
     "https://t.me/suspilnenews/82074": [
-     9,
+     0,
      1798894473.803873
     ],
     "https://t.me/truexanewsua/151480": [
@@ -9017,7 +8905,7 @@
      1798895972.321911
     ],
     "https://t.me/dsns_telegram/84558": [
-     8,
+     0,
      1798895972.321911
     ],
     "https://t.me/uniannet/211423": [
@@ -9033,11 +8921,11 @@
      1798896272.719435
     ],
     "https://t.me/mvs_ukraine/71984": [
-     8,
+     0,
      1798896272.719435
     ],
     "https://interfax.com.ua/news/general/1261086.html": [
-     9,
+     0,
      1798896272.719435
     ],
     "https://t.me/suspilnenews/82075": [
@@ -9129,7 +9017,7 @@
      1798896872.57353
     ],
     "https://t.me/suspilnenews/82076": [
-     9,
+     0,
      1798896872.57353
     ],
     "https://t.me/zoda_gov_ua/70596": [
@@ -9149,8 +9037,120 @@
      1798896872.57353
     ],
     "https://www.eurointegration.com.ua/news/2027/01/2/7253183/": [
-     9,
+     0,
      1798896872.57353
+    ],
+    "https://www.ukrinform.ua/rubric-regions/4201192-na-odesini-104ricnij-veteran-majze-z-koznoi-pensii-donatit-na-zsu-i-mrie-doziti-do-kinca-vijni.html": [
+     5,
+     1798897173.004792
+    ],
+    "https://interfax.com.ua/news/general/1261092.html": [
+     7,
+     1798897173.004792
+    ],
+    "https://styler.rbc.ua/rus/holostyak/kolishniy-cholovik-diani-zotovoyi-vidreaguvav-1798896271.html": [
+     0,
+     1798897173.004792
+    ],
+    "https://t.me/ssternenko/68040": [
+     0,
+     1798897173.004792
+    ],
+    "https://t.me/novynylive/226398": [
+     0,
+     1798897173.004792
+    ],
+    "https://www.rbc.ua/rus/news/makron-ekstreno-sklikae-radu-oboroni-cherez-1798896692.html": [
+     7,
+     1798897173.004792
+    ],
+    "https://nv.ua/ukr/ukraine/events/ataka-na-kosmichniy-rayon-zaporizhzhya-ye-zagibliy-i-vosmero-poranenih-foto-50672645.html": [
+     0,
+     1798897173.004792
+    ],
+    "https://www.ukrinform.ua/rubric-economy/4201194-zelenskij-najskladnisa-situacia-z-elektrikou-u-sesti-oblastah-ukraini.html": [
+     8,
+     1798897472.536527
+    ],
+    "https://t.me/uniannet/211424": [
+     6,
+     1798897472.536527
+    ],
+    "https://www.ukrinform.ua/rubric-world/4201193-iran-atakuvav-posolstva-ssa-v-saudivskij-aravii-iraku-ta-bahrejni.html": [
+     9,
+     1798897472.536527
+    ],
+    "https://sport.rbc.ua/rus/football/remchuk-mozhe-piti-olimpiakosa-vzhe-vzimku-1798894763.html": [
+     0,
+     1798897472.536527
+    ],
+    "https://t.me/suspilnenews/82077": [
+     0,
+     1798897472.536527
+    ],
+    "https://suspilne.media/zhytomyr/1471726-postijno-pracuvati-na-generatorah-nemozlivo-direktor-zitomirteplokomunenergo-dmitro-rogozin/": [
+     6,
+     1798897772.830935
+    ],
+    "https://t.me/dnipropetrovskaODA/34401": [
+     6,
+     1798897772.830935
+    ],
+    "https://www.ukrinform.ua/rubric-regions/4201195-u-stolici-cerez-avariu-v-energosistemi-mozlivi-pereboi-z-podaceu-vodi.html": [
+     6,
+     1798897772.830935
+    ],
+    "https://t.me/UA_National_Police/85743": [
+     8,
+     1798897772.830935
+    ],
+    "https://www.rbc.ua/rus/news/reaktivniy-dron-rf-potsiliv-budinok-harkivshchini-1798897446.html": [
+     0,
+     1798897772.830935
+    ],
+    "https://kyiv.tsn.ua/kyiv/v-okremykh-rayonakh-kyyeva-mozlyvi-pereboyi-z-vodoiu-shcho-stalosia-3258175.html": [
+     6,
+     1798897772.830935
+    ],
+    "https://www.pravda.com.ua/news/2027/01/02/8070455/": [
+     7,
+     1798897772.830935
+    ],
+    "https://suspilne.media/culture/1472810-pomer-lui-peres-gitarist-i-spivzasnovnik-gurtu-los-lobos/": [
+     0,
+     1798897772.830935
+    ],
+    "https://tsn.ua/tsikavinki/zemlia-stala-sribnoiu-cholovik-khotiv-pereviryty-metaloshukach-a-znayshov-dva-skarby-foto-3258167.html": [
+     5,
+     1798897772.830935
+    ],
+    "https://tsn.ua/other/uzymku-hriye-ulitku-okholodzuye-iak-shveytsartsi-obkhodiatsia-bez-kondytsioneriv-3258163.html": [
+     0,
+     1798897772.830935
+    ],
+    "https://suspilne.media/kharkiv/1472828-operatori-droniv-41-i-brigadi-zbili-rosijskij-prapor-iz-vezi-v-kupansku/": [
+     0,
+     1798897772.830935
+    ],
+    "https://tsn.ua/other/iakshcho-synytsia-sidaye-na-vashe-pidvikonnia-i-stukaye-dzyobom-shcho-tse-oznachaye-narodni-prykmety-3257607.html": [
+     0,
+     1798897772.830935
+    ],
+    "https://suspilne.media/sport/1472805-ves-cas-buli-na-versini-cehia-vperse-za-27-rokiv-zdobula-peremogu-v-colovicij-estafeti-na-kubku-svitu-z-biatlonu/": [
+     0,
+     1798897772.830935
+    ],
+    "https://tsn.ua/ukrayina/lubinets-rozkryv-detali-novykh-humanitarnykh-misiy-koho-planuiut-evakuiuvaty-z-okupatsiyi-3258159.html": [
+     6,
+     1798897772.830935
+    ],
+    "https://tsn.ua/other/kishka-obyraye-mistse-dlia-snu-nevypadkovo-veterynarka-poiasnyla-shcho-tse-oznachaye-3253139.html": [
+     0,
+     1798897772.830935
+    ],
+    "https://suspilne.media/kherson/1472816-rosijskij-bezpilotnik-atakuvav-ukrainku-na-hersonsini-poranena-42-ricna-zinka/": [
+     6,
+     1798897772.830935
     ]
    },
    "media": [
@@ -9261,14 +9261,16 @@
     "https://cdn4.telesco.pe/file/47571c027f.mp4",
     "https://cdn4.telesco.pe/file/f58b267188.mp4",
     "https://www.rbc.ua/static/img/p/h/photo_2027_01_02_14_21_31_1300_6707783a95e308d37055c87a95447747_1300x820.jpg",
-    "https://static.nv.ua/shared/system/Article/posters/003/430/994/original/5e828ef266fb43dc03bbab69ede11b26.png"
+    "https://static.nv.ua/shared/system/Article/posters/003/430/994/original/5e828ef266fb43dc03bbab69ede11b26.png",
+    "https://cdn4.telesco.pe/file/mMC70K3j3sW2h7wqjXYF5Y-qnHQB25Dk5WD3BwyJPKRQuxzfd-JLHFngzW-zzfiJ_tcRMR5nTeEIz9zMkd3IOsAOgJ2g78T4Vf8AioK-38LA8m8HHLmNrib6k0EdU9MujFSw339KIGPRiD9uUL2_-EGAq3zrHZz4cR9REUHUNeYkJ6xVVMy6r5HB0GFdOlmGZNJEdTL-pnklDHBsH4ftelvlmYTP-G_v3zNiqCxWok7xBDmYirMFGpieIuaUs0jqQa-bohWpBSh3GPKrWmS1IoSaIVXPM40QsNDgxM02eQ9f_zAbH394dSTUb2U9ZEozgrj9p5THs6UVNzJBqstq_A.jpg",
+    "https://media.interfax.com.ua/media/thumbs/images/2026/12/rcliy/vf_Cb-lNcPKh.jpg"
    ],
    "lessons": [],
    "games": [],
    "day": "2027-01-02",
-   "count": 19,
+   "count": 20,
    "deals": 0,
-   "last": 1798895672.889619,
+   "last": 1798897772.830935,
    "roundup_day": "2027-01-02",
    "prints": [
     [
@@ -9602,11 +9604,18 @@
      "https://t.me/TCH_channel/239889",
      "https://t.me/voynareal/149333",
      "https://t.me/nexta_live/129089",
-     "https://t.me/operativnoZSU/229918"
+     "https://t.me/operativnoZSU/229918",
+     "https://t.me/TCH_channel/239904",
+     "https://t.me/UA_National_Police/85743"
     ],
     "msg": 349,
     "text": "❗️ <b>Іранська ракетна атака на Саудівську Аравію: щонайменше 12 загиблих</b>\n\nЩе <b>13 людей поранені</b>, повідомила служба цивільної оборони королівства. Ракети летіли в напрямку Ер-Ріяда, уламки пошкодили цивільні об'єкти, зокрема цехи на півдні столиці.\n\nЗа даними The Times of Israel, це <b>найбільше загиблих за один день</b> від іранських ударів з початку війни на Близькому Сході. Тим часом авіакомпанії почали скасовувати рейси через країни Перської затоки.\n\n<a href=\"https://t.me/ukraine_tribune\">Ukraine Tribune | Підписатись</a>"
    }
+  },
+  {
+   "ch": "Ukraine Tribune | Новини України",
+   "title": "Зеленський 2 січня 2027: за даними ГУР, рф готує нові масовані ракетні удари по Україні",
+   "ts": 1798897772.830935
   }
  ]
 }
