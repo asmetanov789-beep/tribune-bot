@@ -3,238 +3,6 @@
  "channels": {
   "ukraine": {
    "scores": {
-    "https://interfax.com.ua/news/general/1260652.html": [
-     0,
-     1798742952.853309
-    ],
-    "https://suspilne.media/1472372-za-31-grudna-genstab-zafiksuvav-majze-4000-porusen-rosieu-novoricnogo-peremira/": [
-     0,
-     1798742952.853309
-    ],
-    "https://t.me/suspilnenews/82005": [
-     0,
-     1798742952.853309
-    ],
-    "https://www.ukrinform.ua/rubric-polytics/4200801-budanov-ukraina-pracue-nad-algoritmom-zaversenna-vijni-najskladnise-pitanna-teritorii.html": [
-     7,
-     1798742952.853309
-    ],
-    "https://www.pravda.com.ua/news/2026/12/31/8070296/": [
-     6,
-     1798742952.853309
-    ],
-    "https://suspilne.media/1472361-zvilnili-1200-km-ukrainskoi-teritorii-nanesli-vtrati-rosianam-na-506-tisac-vijskovih-genstab-pidsumuvav-2026-rik/": [
-     0,
-     1798742952.853309
-    ],
-    "https://t.me/uniannet/211307": [
-     6,
-     1798742952.853309
-    ],
-    "https://suspilne.media/rivne/1472366-u-rivnenskomu-rozvidbataljoni-povidomili-pro-povernenna-z-polonu-bijca-mihajla-kravcuka/": [
-     0,
-     1798742952.853309
-    ],
-    "https://suspilne.media/poltava/1472367-cetvero-vijskovih-iz-poltavsini-povernulisa-z-rosijskogo-polonu/": [
-     0,
-     1798742952.853309
-    ],
-    "https://t.me/novynylive/226246": [
-     0,
-     1798742952.853309
-    ],
-    "https://t.me/Ukrenergo/5803": [
-     0,
-     1798742952.853309
-    ],
-    "https://suspilne.media/kharkiv/1472345-terpili-do-ostannogo-ak-evakujovuvali-ziteliv-doneccini-do-lozovoi-u-novoricne-peremira-31-grudna/": [
-     6,
-     1798742952.853309
-    ],
-    "https://www.rbc.ua/rus/news/naperedodni-novogo-roku-zaporizhzhi-saperi-1798742001.html": [
-     5,
-     1798742952.853309
-    ],
-    "https://www.pravda.com.ua/news/2026/12/31/8070293/": [
-     0,
-     1798742952.853309
-    ],
-    "https://t.me/zaxidnet/46283": [
-     5,
-     1798742952.853309
-    ],
-    "https://t.me/synegubov/29046": [
-     0,
-     1798742952.853309
-    ],
-    "https://www.radiosvoboda.org/a/news-zelensky-zvilnennia-holova-dbr/33931398.html": [
-     0,
-     1798742952.853309
-    ],
-    "https://t.me/novynylive/226244": [
-     0,
-     1798742952.853309
-    ],
-    "https://suspilne.media/sport/1472341-supernik-ukraini-priznaciv-rosijskogo-trenera-pered-matcami-vidboru-na-evro-2028-z-futbolu/": [
-     0,
-     1798742952.853309
-    ],
-    "https://www.ukrinform.ua/rubric-regions/4200798-na-odesini-zafiksuvali-zemletrus.html": [
-     6,
-     1798742952.853309
-    ],
-    "https://t.me/operativnoZSU/229840": [
-     0,
-     1798742952.853309
-    ],
-    "https://sport.nv.ua/ukr/football/gecko-nazvav-golovnogo-favorita-upl-polissya-ocholyuye-turnirnu-tablicyu-50672414.html": [
-     0,
-     1798742952.853309
-    ],
-    "https://www.ukrinform.ua/rubric-society/4200799-ukraina-provela-najbilsij-obmin-vijskovopolonenimi-v-istorii-kraini-i-ciei-vijni-budanov.html": [
-     0,
-     1798742952.853309
-    ],
-    "https://t.me/uniannet/211306": [
-     0,
-     1798742952.853309
-    ],
-    "https://www.pravda.com.ua/news/2026/12/31/8070289/": [
-     6,
-     1798742952.853309
-    ],
-    "https://tsn.ua/svit/nimechchyna-hotuyetsia-do-mozlyvoyi-viyny-shcho-vidbuvayetsia-v-krayini-zaraz-3257391.html": [
-     7,
-     1798742952.853309
-    ],
-    "https://suspilne.media/donbas/1472294-u-persij-den-2027-roku-u-doneckij-i-luganskij-oblastah-bude-moroz-prognoz-pogodi/": [
-     0,
-     1798742952.853309
-    ],
-    "https://nv.ua/ukr/ukraine/events/dronopad-tehnika-za-koshti-z-korupciynih-sprav-dopomogla-zbiti-716-rosiyskih-droniv-50672412.html": [
-     5,
-     1798742952.853309
-    ],
-    "https://t.me/operativnoZSU/229839": [
-     7,
-     1798742952.853309
-    ],
-    "https://www.ukrinform.ua/rubric-sports/4200796-zelenskij-priznaciv-stipendii-se-10-sportsmenam.html": [
-     0,
-     1798742952.853309
-    ],
-    "https://t.me/suspilnenews/82004": [
-     0,
-     1798742952.853309
-    ],
-    "https://t.me/UA_National_Police/85653": [
-     0,
-     1798742952.853309
-    ],
-    "https://suspilne.media/dnipro/1472029-golovni-novini-dnipra-ta-oblasti-31-grudna-2/": [
-     0,
-     1798742952.853309
-    ],
-    "https://t.me/zaxidnet/46282": [
-     0,
-     1798742952.853309
-    ],
-    "https://nv.ua/ukr/world/geopolitics/zbittya-rosiyskoji-raketi-nad-finlyandiyeyu-prem-yer-kristersson-vvazhaye-shcho-vona-mogla-letiti-na-shveciyu-50672413.html": [
-     6,
-     1798742952.853309
-    ],
-    "https://interfax.com.ua/news/press-release/1260649.html": [
-     0,
-     1798742952.853309
-    ],
-    "https://tsn.ua/other/chomu-vid-shampanskoho-mozna-spianity-shvydshe-niz-vid-vyna-sprava-ne-lyshe-v-kilkosti-kelykhiv-3255487.html": [
-     0,
-     1798742952.853309
-    ],
-    "https://suspilne.media/lviv/1471685-temperaturni-rekordi-akou-bula-pogoda-na-lvivsini-u-2026-roci/": [
-     0,
-     1798742952.853309
-    ],
-    "https://t.me/truexanewsua/151415": [
-     0,
-     1798742952.853309
-    ],
-    "https://t.me/novynylive/226243": [
-     6,
-     1798742952.853309
-    ],
-    "https://nv.ua/ukr/ukraine/events/pid-chas-novorichnogo-peremir-ya-rosiyskiy-dron-vdariv-po-avto-u-harkovi-zaginula-ditina-50672346.html": [
-     7,
-     1798742952.853309
-    ],
-    "https://techno.nv.ua/ukr/popscience/koronavirusi-u-zamorozhenih-kazhanah-shi-dopomoglo-znayti-16-novih-variantiv-50672225.html": [
-     0,
-     1798742952.853309
-    ],
-    "https://www.radiosvoboda.org/a/news-aktyvisk-vitalii-ustymenko-zahyniv-na-fronti/33931396.html": [
-     5,
-     1798742952.853309
-    ],
-    "https://www.ukrinform.ua/rubric-ato/4200792-zelenskij-nagorodiv-755-vijskovih-452-z-nih-posmertno.html": [
-     5,
-     1798742952.853309
-    ],
-    "https://www.pravda.com.ua/news/2026/12/31/8070287/": [
-     6,
-     1798742952.853309
-    ],
-    "https://styler.rbc.ua/rus/horoscopes/levi-divi-ta-shche-3-znaki-zodiaku-astrolog-1798712279.html": [
-     0,
-     1798742952.853309
-    ],
-    "https://t.me/ukrpravda_news/88687": [
-     0,
-     1798742952.853309
-    ],
-    "https://suspilne.media/lutsk/1471606-specia-hutirske-zitta-i-zniseni-posivi-burakiv-aki-video-najbilse-divilisa-na-suspilne-luck-u-2026-roci/": [
-     0,
-     1798742952.853309
-    ],
-    "https://suspilne.media/odesa/1472340-corni-kozi-sedrivki-ta-bitva-malanok-ak-v-odesi-vidznacili-malanku/": [
-     0,
-     1798742952.853309
-    ],
-    "https://www.ukrinform.ua/rubric-society/4200791-zelenskij-prisvoiv-pocesne-najmenuvanna-47j-okremij-inzenernij-brigadi.html": [
-     0,
-     1798742952.853309
-    ],
-    "https://suspilne.media/dnipro/1470425-alinka-sered-ruin-porozni-vulici-ak-gotuutsa-do-novogo-roku-u-prifrontovih-selah-dnipropetrovsini/": [
-     5,
-     1798742952.853309
-    ],
-    "https://www.rbc.ua/rus/news/zelenskiy-pidpisav-ukaz-vivedennya-pishnogo-1798738859.html": [
-     7,
-     1798742952.853309
-    ],
-    "https://t.me/novynylive/226242": [
-     0,
-     1798742952.853309
-    ],
-    "https://tsn.ua/glamur/zirkovi-vtraty-2026-khto-z-ukrayinskykh-i-svitovykh-znamenytostey-pomer-tsyoho-roku-i-prychyny-yikhnikh-smertey-3240663.html": [
-     0,
-     1798742952.853309
-    ],
-    "https://tsn.ua/politika/zelenskyy-zvilnyy-ochilnyka-dbr-iaka-prychyna-3257383.html": [
-     7,
-     1798742952.853309
-    ],
-    "https://tsn.ua/other/ne-kakao-a-spravzniy-desert-sekret-pryhotuvannia-frantsuzkoho-hariachoho-shokoladu-3257379.html": [
-     0,
-     1798742952.853309
-    ],
-    "https://tsn.ua/other/iak-pidhotuvaty-sobaku-do-novoho-roku-ta-zakhystyty-vid-stresu-porady-veterynariv-3253783.html": [
-     0,
-     1798742952.853309
-    ],
-    "https://tsn.ua/other/banany-ne-taki-beznevynni-u-fruktovykh-kokteyliakh-shcho-vyiavyly-vcheni-3257375.html": [
-     0,
-     1798742952.853309
-    ],
     "https://www.ukrinform.ua/rubric-society/4200812-ssa-avtomaticno-prodovzili-timcasovij-zahist-dla-ukrainciv-do-kvitna-2027-roku.html": [
      6,
      1798745408.40648
@@ -8563,6 +8331,210 @@
     "https://nv.ua/ukr/world/countries/udar-po-iranu-2-sichnya-yaderniy-ob-yekt-fordo-zaznav-raketnoji-ataki-zayavilo-magate-50672613.html": [
      0,
      1798886370.205768
+    ],
+    "https://t.me/operativnoZSU/229905": [
+     7,
+     1798886670.926735
+    ],
+    "https://www.ukrinform.ua/rubric-sports/4201144-ukrainski-tenisistki-otrimali-supernic-v-osnovi-turniru-wta-u-brisbeni.html": [
+     0,
+     1798886670.926735
+    ],
+    "https://styler.rbc.ua/rus/holostyak/zotova-prokomentuvala-postshou-ta-reaktsiyu-1798884213.html": [
+     0,
+     1798886670.926735
+    ],
+    "https://sport.rbc.ua/rus/winter/biatlon-pochinae-rik-iz-syurpriziv-shcho-1798886220.html": [
+     0,
+     1798886670.926735
+    ],
+    "https://t.me/truexanewsua/151472": [
+     9,
+     1798886970.518429
+    ],
+    "https://t.me/Ukrenergo/5806": [
+     8,
+     1798886970.518429
+    ],
+    "https://t.me/uniannet/211414": [
+     7,
+     1798886970.518429
+    ],
+    "https://www.ukrinform.ua/rubric-regions/4201146-u-kievi-likviduvali-pozezu-cerez-ataku-rf-u-svatosinskomu-rajoni.html": [
+     6,
+     1798886970.518429
+    ],
+    "https://t.me/insiderUKR/141736": [
+     7,
+     1798886970.518429
+    ],
+    "https://t.me/kpszsu/109310": [
+     0,
+     1798886970.518429
+    ],
+    "https://nv.ua/ukr/ukraine/events/blekaut-u-harkovi-i-dnipri-2-sichnya-fiksuyut-masshtabni-znestrumlennya-50672617.html": [
+     8,
+     1798886970.518429
+    ],
+    "https://nv.ua/ukr/world/geopolitics/udari-po-iranu-tramp-i-ayzenkot-domovilisya-pro-operaciyu-v-mar-a-lago-50672614.html": [
+     7,
+     1798886970.518429
+    ],
+    "https://tsn.ua/ukrayina/v-ukrayini-stalas-masshtabna-avariia-v-enerhosystemi-tsili-rehiony-i-mista-bez-svitla-detali-3258059.html": [
+     8,
+     1798886970.518429
+    ],
+    "https://tsn.ua/other/rik-vohnianoyi-kozy-2027-u-koho-bude-naybilshe-hroshey-a-komu-posmikhnetsia-udacha-3257567.html": [
+     0,
+     1798886970.518429
+    ],
+    "https://www.eurointegration.com.ua/news/2027/01/2/7253175/": [
+     5,
+     1798886970.518429
+    ],
+    "https://suspilne.media/ivano-frankivsk/1472763-u-polanickij-gromadi-na-frankivsini-gorila-sauna/": [
+     0,
+     1798887272.916707
+    ],
+    "https://t.me/uniannet/211415": [
+     7,
+     1798887272.916707
+    ],
+    "https://t.me/kpszsu/109311": [
+     0,
+     1798887272.916707
+    ],
+    "https://suspilne.media/mykolaiv/1469489-zmuseni-cekati-v-holodnih-koridorah-u-peresadivskij-ambulatorii-na-mikolaivsini-nemae-opalenna/": [
+     5,
+     1798887272.916707
+    ],
+    "https://t.me/operativnoZSU/229906": [
+     8,
+     1798887272.916707
+    ],
+    "https://t.me/novynylive/226388": [
+     8,
+     1798887272.916707
+    ],
+    "https://suspilne.media/vinnytsia/1472765-u-dtp-zaginuv-vinnickij-volonter-pavlo-migun-batko-poleglogo-zahisnika/": [
+     0,
+     1798887272.916707
+    ],
+    "https://t.me/ukrpravda_news/88747": [
+     5,
+     1798887272.916707
+    ],
+    "https://suspilne.media/sumy/1472766-u-castini-sumsini-avarijne-znestrumlenna/": [
+     5,
+     1798887272.916707
+    ],
+    "https://suspilne.media/zaporizhzhia/1472771-obstrili-rf-na-zaporizza-ta-oblasti-2-sicna-so-vidomo/": [
+     6,
+     1798887272.916707
+    ],
+    "https://suspilne.media/uzhhorod/1472773-na-zakarpatti-ratuvalniki-pribrali-povalene-derevo-z-dorogi-uzgorod-lviv/": [
+     0,
+     1798887573.431311
+    ],
+    "https://suspilne.media/dnipro/1472777-u-dnipri-ta-oblasti-avarijni-vidklucenna-svitla-zupineno-ruh-elektrotransportu-sistemi-perehodat-na-generatori/": [
+     7,
+     1798887573.431311
+    ],
+    "https://www.nytimes.com/2027/01/02/world/middleeast/gulf-states-are-under-fire-again-despite-efforts-to-win-over-trump.html": [
+     7,
+     1798887573.431311
+    ],
+    "https://t.me/zaxidnet/46299": [
+     6,
+     1798887573.431311
+    ],
+    "https://www.rbc.ua/rus/news/niztsi-regioniv-ukrayini-avariyni-vidklyuchennya-1798887091.html": [
+     7,
+     1798887573.431311
+    ],
+    "https://t.me/ukrpravda_news/88752": [
+     5,
+     1798887573.431311
+    ],
+    "https://t.me/novynylive/226389": [
+     7,
+     1798887573.431311
+    ],
+    "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss": [
+     8,
+     1798887573.431311
+    ],
+    "https://life.nv.ua/ukr/znamenitosti/u-budinku-donki-lesi-samayevoji-ta-andriya-saminina-stalasya-pozhezha-stali-vidomi-podrobici-50672615.html": [
+     0,
+     1798887573.431311
+    ],
+    "https://biz.nv.ua/ukr/experts/kartkove-shahraystvo-v-ukrajini-yak-shahraji-vikoristovuyut-groshovu-dopomogu-2026-50671764.html": [
+     6,
+     1798887573.431311
+    ],
+    "https://www.radiosvoboda.org/a/news-demokraty-tramp-impichment/33932131.html": [
+     7,
+     1798887573.431311
+    ],
+    "https://suspilne.media/culture/1472735-tvori-dali-kalo-rivera-ta-ernsta-stali-suspilnim-nadbannam-u-ssa/": [
+     0,
+     1798887873.781326
+    ],
+    "https://www.ukrinform.ua/rubric-economy/4201150-u-nizci-regioniv-masstabni-znestrumlenna-u-kievi-ta-oblasti-avarijni-vidklucenna.html": [
+     7,
+     1798887873.781326
+    ],
+    "https://suspilne.media/kyiv/1472776-perehodiv-dorogu-u-nevstanovlenomu-misci-u-kievi-stalasa-smertelna-dtp/": [
+     0,
+     1798887873.781326
+    ],
+    "https://suspilne.media/kherson/1472778-rosijski-vijskovi-atakuvali-dronom-seredmista-hersona-poranenij-colovik/": [
+     5,
+     1798887873.781326
+    ],
+    "https://suspilne.media/kropyvnytskiy/1472779-kirovogradsina-sered-semi-oblastej-z-masstabnimi-znestrumlennami-ukrenergo/": [
+     6,
+     1798887873.781326
+    ],
+    "https://t.me/truexanewsua/151473": [
+     0,
+     1798887873.781326
+    ],
+    "https://wave.rbc.ua/rus/stars/kallum-terner-shlyubu-dua-lipoyu-zgaduemo-1798640837.html": [
+     0,
+     1798887873.781326
+    ],
+    "https://www.nytimes.com/2027/01/02/world/canada/cash-ai-hacks.html": [
+     5,
+     1798887873.781326
+    ],
+    "https://www.pravda.com.ua/news/2027/01/02/8070437/": [
+     7,
+     1798887873.781326
+    ],
+    "https://suspilne.media/odesa/1472772-na-odesini-3-sicna-prognozuut-porivi-vitru-do-18-ms-ogolosili-stormove-poperedzenna/": [
+     0,
+     1798887873.781326
+    ],
+    "https://wave.rbc.ua/rus/wellness/pokupki-kredit-k-sposib-zaglushiti-stres-1798557040.html": [
+     0,
+     1798887873.781326
+    ],
+    "https://www.ukrinform.ua/rubric-sports/4201147-ukrainska-volejbolistka-povtorila-rekord-sezonu-za-ejsami-u-polsi.html": [
+     0,
+     1798887873.781326
+    ],
+    "https://www.ukrinform.ua/rubric-world/4201148-evrosouz-zaklikav-do-maksimalnoi-strimanosti-cerez-eskalaciu-na-blizkomu-shodi.html": [
+     6,
+     1798887873.781326
+    ],
+    "https://t.me/novynylive/226390": [
+     8,
+     1798887873.781326
+    ],
+    "https://www.aljazeera.com/news/2027/1/2/new-wave-of-us-iran-strikes-disrupts-air-travel-across-middle-east?traffic_source=rss": [
+     9,
+     1798887873.781326
     ]
    },
    "media": [
@@ -8675,7 +8647,164 @@
    "count": 15,
    "deals": 0,
    "last": 1798886370.205768,
-   "roundup_day": "2027-01-02"
+   "roundup_day": "2027-01-02",
+   "prints": [
+    [
+     "03c3b9a4a5e87103",
+     "03c1b8b0e6ee3981",
+     "03c3b9b0a6ec7981",
+     "03c5b9b2e6ee3881",
+     "03c5b8d2d6fc18a1",
+     "01c5b892d6fc3ca0",
+     "0044b892c6b67c70",
+     "00c0b8b0c6bff638",
+     "00c1b1b0e6fffe1c",
+     "0181b1a0a4eeff3c",
+     "0101e1a1a4b67d3c",
+     "0181b1b1a4ee7d3c",
+     "0080b0b1a4ef7c3c",
+     "0080f090a6f77e3e"
+    ],
+    [
+     "ff6767220f4647ff",
+     "5f7377f107078323",
+     "f9f1ed6f65450045",
+     "dada2401223036b0",
+     "0b23080800000000",
+     "1218060301000007",
+     "3c3e8707c7412808",
+     "2004119cc0404080",
+     "7a67068202226464",
+     "fcf8fc2d0d8545c1",
+     "7ef8f0dc5a1a4105",
+     "fef8e4dc12ca0185",
+     "fcf4d4091d854581",
+     "fcf6ee2d45850049",
+     "fcfaee2d2d050240",
+     "fcf8d4fc1d250145",
+     "fcfcf4fc1da50545",
+     "9cfcf4fc094d0545",
+     "7cfcf4d45a5a0105",
+     "3efcf0fc0a4a0105",
+     "9efefafe2d6d8540",
+     "3efcf4f45a4a0105",
+     "3cfcf4f812da0b8b",
+     "78f8e8f834b51717",
+     "f8f8e0f0686b0717",
+     "b8e8d0f0682b2f07",
+     "ff1794c3b1d3c1e7",
+     "bf5f4307c85e8f9d",
+     "a32b8f3f1a878707",
+     "7edef4f85a1a0b82",
+     "ffdefaf4f8125a0b",
+     "bf7edeb2f8349a0b",
+     "ff7cbcf2f8b4b517",
+     "ffdcbafaf034b517",
+     "fffe9bfcf8369003"
+    ],
+    [
+     "ff67ef610f4607fe",
+     "7f1f77b10f03a323",
+     "f9f1e92e65854545",
+     "e9dd25c0202236b2",
+     "0000000000000000",
+     "130501ff3f5f378f",
+     "e7f3737836014140",
+     "08ca0103060f3627",
+     "787878f0f1e0e0c0",
+     "7937076a10213234",
+     "7cf86e2d258540c5",
+     "7ef8f4dc5a1a0145",
+     "dcf8e4dc128a0185",
+     "fcf4d45d1d050581",
+     "fcf6ea2d458500c1",
+     "fcfaee2d2d0402c4",
+     "fcf8d4fd1d250545",
+     "fcfcd4fc1dc50545",
+     "9cfcf4fc0d4d0545",
+     "7cfcf4d45a5a0105",
+     "3cfcf0fc0a4a0105",
+     "9efefafe2d6d8541",
+     "3efcf4fc1b4a0105",
+     "3cfcd4f81ada0b8b",
+     "78f8e8f8b4b51703",
+     "f8f8e0f0682b0717",
+     "38e8d0f0682a2f07",
+     "7fc965f0d86cf5f1",
+     "ff2f898564af83cf",
+     "0a5e1e7f554e0f0e",
+     "fedafc7a5aca0b00",
+     "fedebafc78125a0b",
+     "bf7edebaf81a5a0a",
+     "ff7cbcf2f8b4b515",
+     "ff9cbafaf034b517",
+     "fffe9bfcf8249103"
+    ],
+    [
+     "7f3f1f0f0f273fff",
+     "7f1f1f0f050f677f",
+     "171f0b0796070f2b",
+     "5f1f0f07b2870f0b",
+     "5f1f0f0737861f5b",
+     "2f170f076c0c3fb7",
+     "1f0f0f074b1d3f2f",
+     "5f1f0f0f4d1c3faf",
+     "bf2f170f650c3f97"
+    ],
+    [
+     "b1395e7cfaf362c3",
+     "31c9818404080082",
+     "b13303283934fd2b",
+     "191d2f7ab5498b2f",
+     "01c94e16191c1053",
+     "23210f1a0d3c100d",
+     "61210d0f1f190141",
+     "9941829a890b8290",
+     "71c1040312070514",
+     "4169c40c1d0e1814",
+     "014940c84d48581e",
+     "31091b193d3c071a",
+     "09253757270d5b43",
+     "b1b3131f377f1549",
+     "31452c2c34350500",
+     "89c1121829030760",
+     "61191d0f0306c0d0",
+     "c9116c4b16054070",
+     "d1a9d9161a078302"
+    ],
+    [
+     "0d0f848787111757",
+     "0d07868707115fc7",
+     "0d07868707135fc3",
+     "0d07c687071357c7",
+     "0d07868707135fc7",
+     "0d078787071357c7",
+     "0d05878707135fc3"
+    ],
+    [
+     "8113070644424c9c",
+     "8303262522484a42",
+     "83030a1622216343",
+     "8303070715336f47",
+     "8102140e2e4f9b21",
+     "83030818a8088682",
+     "8307110004100800",
+     "910d042100251109",
+     "8319094141232311",
+     "b311094341432313",
+     "93131b4303430313",
+     "b313130303430313",
+     "9313130303430313",
+     "a313130303430313",
+     "a333130707473713",
+     "a327070787472734",
+     "cf0f07878f0f2735",
+     "cf0f070797173731",
+     "cf0f070717133731",
+     "cf0f070717133733",
+     "cf0f070717133733"
+    ]
+   ]
   }
  },
  "published": [
@@ -8736,7 +8865,11 @@
      "https://t.me/insiderUKR/141734",
      "https://t.me/uniannet/211382",
      "https://t.me/operativnoZSU/229902",
-     "https://t.me/novynylive/226363"
+     "https://t.me/novynylive/226363",
+     "https://t.me/novynylive/226370",
+     "https://t.me/TCH_channel/239865",
+     "https://t.me/voynareal/149333",
+     "https://t.me/voynareal/149324"
     ],
     "msg": 344,
     "text": "⚡️ <b>По ядерному об'єкту Фордо в Ірані завдали ударів, — МАГАТЕ</b>\n\nАгентство отримало інформацію від іранського ядерного регулятора про повітряні та ракетні атаки. За його даними, <b>підвищення рівня радіації за межами об'єкта не зафіксовано</b>.\n\nФордо — підземний завод зі збагачення урану неподалік міста Кум. МАГАТЕ продовжує стежити за ситуацією.\n\n<a href=\"https://t.me/ukraine_tribune\">Ukraine Tribune | Підписатись</a>"
