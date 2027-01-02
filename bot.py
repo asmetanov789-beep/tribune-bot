@@ -30,7 +30,7 @@ import sources
 BASE = Path(__file__).resolve().parent
 STATE_FILE = BASE / "state.json"
 OUT_DIR = BASE / "out"
-URGENT, GOOD, FINE = 9, 8, 6     # пороги оцінки: терміново / понад норму / звичайний пост
+TOP, URGENT, GOOD, FINE = 10, 9, 8, 6     # пороги оцінки: найголовніше / терміново / понад норму / звичайний пост
 THREAT = re.compile(r"загроз|стратег\w+ ав[иі]а|ту-?(?:95|160|22)|м[иі]г-?31|бал+[иі]ст|ракетн\w+ удар", re.I)
 FOLLOW_HOURS = 5                 # стільки годин після публікації чекаємо на відео до поста
 TIME_BUDGET = 15 * 60            # після цього нові пости не починаємо, щоб встигнути зберегти стан
@@ -89,6 +89,8 @@ def plan(channel, st, local, now):
     """Повертає мінімальну оцінку новини, з якою зараз можна публікувати, або None."""
     posts, count = channel["posts"], st["count"]
     urgent = URGENT if channel.get("breaking") and count < posts["surge"] else None
+    if urgent and now.timestamp() - st.get("last", 0) < channel.get("urgent_gap_minutes", 0) * 60:
+        urgent = TOP  # щойно був пост: перебити паузу може лише найголовніше
     start, end = (minutes(c) for c in channel["hours"])
     clock = local.hour * 60 + local.minute
     if not start <= clock < end or count >= posts["max"]:
@@ -265,6 +267,8 @@ class Run:
         self.serial += 1
         folder = self.folder / str(self.serial)
         files = media.gather(candidates, folder, set(st["media"]), limit + 3)
+        if channel.get("unique_video"):
+            files = media.drop_repeats(files, self.known_videos(channel, st))
         if post.get("object_photo"):  # показати саму річ, про яку новина
             try:
                 files += media.gather(media.stock(post["object_photo"], exact=True)[:2],
@@ -276,6 +280,21 @@ class Run:
             files = media.gather(media.stock(post["photo_query"]), folder / "stock", set(st["media"]), 3)
             good = self.check(channel, post, files, folder)[:1]
         return good
+
+    def known_videos(self, channel, st):
+        """Відбитки відео, які вже були в каналі. Першого разу збирає їх із самого каналу."""
+        if "prints" not in st:
+            st["prints"] = []
+            try:
+                posts = sources.fetch_tg({"tg": channel["chat"].lstrip("@"), "name": channel["name"], "pages": 2})
+                old = [m for p in posts for m in p["media"] if m["type"] == "video"]
+                for f in media.gather(old, self.folder / "old", set(), 40, 40):
+                    st["prints"].append(media.fingerprint(f["path"]))
+                    Path(f["path"]).unlink(missing_ok=True)
+            except Exception as e:
+                print(f"  ! відео з каналу: {type(e).__name__}")
+            print(f"  запам'ятав відео, які вже були в каналі: {len(st['prints'])}")
+        return st["prints"]
 
     def videos_for(self, about, date, skip=(), official_only=False):
         """Відео цієї самої події з усіх джерел мережі."""
@@ -317,6 +336,8 @@ class Run:
                 continue
             del p["follow"]
             st["media"] = (st["media"] + [good[0]["url"].split("?")[0]])[-300:]
+            if good[0].get("print"):
+                st["prints"] = (st["prints"] + [good[0]["print"]])[-150:]
             save_state(self.state)
             print(f"  додано відео до поста: {p['title'][:80]}")
 
@@ -345,6 +366,9 @@ class Run:
         st["count"] += 1
         st["last"] = ts
         st["media"] = (st["media"] + [f["url"].split("?")[0] for f in files])[-300:]
+        fresh = [f["print"] for f in files if f.get("print")]
+        if fresh:
+            st["prints"] = (st["prints"] + fresh)[-150:]
         self.state["published"].append(
             {"ch": channel["name"], "title": post.get("event") or post["headline"], "ts": ts})
         if follow and sent and not any(f["type"] == "video" for f in files):
@@ -615,7 +639,7 @@ class Run:
             floor = max(floor, URGENT)
             if not channel.get("breaking"):
                 return
-        self.news(channel, st, items, floor, 2 if floor == URGENT else 1)
+        self.news(channel, st, items, floor, 2 if floor == URGENT and not channel.get("urgent_gap_minutes") else 1)
 
 
 # ---------- перегляд без публікації ----------

@@ -118,6 +118,46 @@ def load_video(url, path):
     return {"type": "video", "path": path, "url": url, "seconds": info["seconds"], "w": w, "h": h}
 
 
+def fingerprint(path):
+    """Відбиток відео: по одному числу на кожну секунду. Не залежить від адреси файлу, стиснення й розміру."""
+    raw = subprocess.run([FFMPEG, "-hide_banner", "-nostdin", "-i", str(path), "-vf",
+                          "fps=1,scale=9:8:flags=area,format=gray", "-frames:v", "60", "-f", "rawvideo", "-"],
+                         capture_output=True, timeout=120).stdout
+    out = []
+    for i in range(0, len(raw) - 71, 72):
+        f = raw[i:i + 72]
+        if max(f) - min(f) < 24:  # чорний чи однотонний кадр є в будь-якому відео
+            continue
+        bits = 0
+        for y in range(8):
+            for x in range(8):
+                bits = bits << 1 | (f[y * 9 + x] > f[y * 9 + x + 1])
+        out.append(f"{bits:016x}")
+    return out
+
+
+def same_video(a, b):
+    """Те саме відео, навіть якщо його обрізали або на ньому інший логотип."""
+    if not a or not b:
+        return False
+    a, b = sorted(([int(x, 16) for x in v] for v in (a, b)), key=len)
+    return sum(any((x ^ y).bit_count() <= 9 for y in b) for x in a) / len(a) >= 0.5
+
+
+def drop_repeats(files, prints):
+    """Прибирає відео, які вже були в каналі або повторюються серед знайдених."""
+    out, seen = [], list(prints)
+    for f in files:
+        if f["type"] == "video":
+            f["print"] = fingerprint(f["path"])
+            if any(same_video(f["print"], p) for p in seen):
+                print("  відео вже було, не беру")
+                continue
+            seen.append(f["print"])
+        out.append(f)
+    return out
+
+
 def gather(candidates, folder, used, limit=8, max_videos=4):
     """Завантажує те, що вийде, із запасом: частину відкине перевірка. Відео йдуть першими."""
     folder.mkdir(parents=True, exist_ok=True)
