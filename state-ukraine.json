@@ -9527,6 +9527,34 @@
     "https://www.aljazeera.com/video/newsfeed/2027/1/2/2-01-clip-palestinians-killed-in-gazacity?traffic_source=rss": [
      0,
      1798903173.41027
+    ],
+    "https://t.me/ssternenko/68043": [
+     8,
+     1798903473.539604
+    ],
+    "https://t.me/truexanewsua/151484": [
+     7,
+     1798903473.539604
+    ],
+    "https://styler.rbc.ua/rus/horoscopes/romantika-spilne-zhitlo-ta-simeyni-plani-1798630511.html": [
+     0,
+     1798903473.539604
+    ],
+    "https://suspilne.media/crimea/1472848-u-sevastopoli-za-2026-rik-povitranu-trivogu-ogolosuvali-majze-500-raziv-razvozaev/": [
+     0,
+     1798903473.539604
+    ],
+    "https://www.rbc.ua/rus/news/ssha-gotuyutsya-novoyi-ataki-kubu-wsj-1798898506.html": [
+     8,
+     1798903473.539604
+    ],
+    "https://t.me/uniannet/211432": [
+     6,
+     1798903473.539604
+    ],
+    "https://t.me/suspilnenews/82081": [
+     7,
+     1798903473.539604
     ]
    },
    "media": [
@@ -9884,18 +9912,7 @@
   {
    "ch": "Ukraine Tribune | Новини України",
    "title": "WSJ: США готуються до можливого другого раунду ударів по Кубі, Трамп ще не вирішив (2 січня 2027)",
-   "ts": 1798885470.516346,
-   "follow": {
-    "about": "США готуються до можливого другого раунду ударів по Кубі, — WSJ. WSJ: США готуються до можливого другого раунду ударів по Кубі, Трамп ще не вирішив (2 січня 2027)",
-    "official_only": false,
-    "seen": [
-     "https://www.ukrinform.ua/rubric-world/4201133-ssa-gotuutsa-do-mozlivogo-drugogo-raundu-udariv-po-kubi-wsj.html",
-     "https://t.me/novynylive/226369",
-     "https://t.me/novynylive/226384"
-    ],
-    "msg": 341,
-    "text": "⚡️ <b>США готуються до можливого другого раунду ударів по Кубі, — WSJ</b>\n\nЗа даними видання, США перекидають додаткову техніку, а біля острова помітили плавучу базу USS Hershel «Woody» Williams. <b>Остаточного рішення Трамп ще не ухвалив</b> і хоче залишити простір для дипломатії.\n\nВід Куби вимагають масштабних реформ і припинення безпекової співпраці з росією та Китаєм. Деяким високопосадовцям режиму запропонували виїхати у вигнання.\n\n<a href=\"https://t.me/ukraine_tribune\">Ukraine Tribune | Підписатись</a>"
-   }
+   "ts": 1798885470.516346
   },
   {
    "ch": "Ukraine Tribune | Новини України",
@@ -9939,7 +9956,8 @@
      "https://t.me/TCH_channel/239865",
      "https://t.me/voynareal/149333",
      "https://t.me/voynareal/149324",
-     "https://t.me/novynylive/226397"
+     "https://t.me/novynylive/226397",
+     "https://t.me/ssternenko/68043"
     ],
     "msg": 344,
     "text": "⚡️ <b>По ядерному об'єкту Фордо в Ірані завдали ударів, — МАГАТЕ</b>\n\nАгентство отримало інформацію від іранського ядерного регулятора про повітряні та ракетні атаки. За його даними, <b>підвищення рівня радіації за межами об'єкта не зафіксовано</b>.\n\nФордо — підземний завод зі збагачення урану неподалік міста Кум. МАГАТЕ продовжує стежити за ситуацією.\n\n<a href=\"https://t.me/ukraine_tribune\">Ukraine Tribune | Підписатись</a>"
@@ -10050,7 +10068,9 @@
      "https://t.me/OSINTLive/609537",
      "https://t.me/englishabuali/84215",
      "https://t.me/voynareal/149349",
-     "https://t.me/wfwitness/128347"
+     "https://t.me/wfwitness/128347",
+     "https://t.me/englishabuali/84234",
+     "https://t.me/TCH_channel/239909"
     ],
     "msg": 354,
     "text": null
