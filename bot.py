@@ -434,18 +434,33 @@ class Run:
             score += 1
         return score
 
+    def by_coverage(self, pool):
+        """Про що пишуть усі, те важливіше: 3 джерела +1, 5 джерел +2, але терміновою новина від цього не стає."""
+        pool = sorted(pool, key=lambda i: (i["score"], i["date"]), reverse=True)
+        pool = sources.coverage(pool, self.everything)
+        for i in pool:
+            bonus = 2 if i["coverage"] >= 5 else 1 if i["coverage"] >= 3 else 0
+            if i["score"] < GOOD:
+                i["score"] = min(GOOD, i["score"] + bonus)
+        return pool
+
     def news(self, channel, st, items, floor, limit):
         pool = [dict(i, score=self.score(channel, st, i)) for i in items]
+        if channel.get("coverage"):
+            pool = [i for i in pool if i["score"] >= 5]  # дрібниці не піднімаємо, навіть якщо про них пишуть усі
+            pool = self.by_coverage(pool)
         pool = [i for i in pool if i["score"] >= floor]
         if st["deals"] >= channel.get("deals_per_day", 0):
             pool = [i for i in pool if i["kind"] != "deal"]
-        pool = sorted(pool, key=lambda i: (i["score"], i["date"]), reverse=True)[:20]
+        pool = sorted(pool, key=lambda i: (i["score"], i.get("coverage", 0), i["date"]), reverse=True)
+        pool = pool[:40 if channel.get("coverage") else 20]
         if not pool:
             print("  вартих новин зараз немає")
             return 0
         picks, dups = editor.pick(self.ai, channel, pool, self.history())
         for d in dups:
-            st["scores"][d["link"]][0] = 0
+            for link in [d["link"], *d.get("copies", [])]:
+                st["scores"][link][0] = 0
         done = 0
         for item in picks[:4]:
             if done >= limit or self.late():

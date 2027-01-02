@@ -332,6 +332,51 @@ def similar(about, date, everything, skip=(), hours=10, top=8, video=True):
     return list(found.values())[:top]
 
 
+def coverage(items, everything, hours=8):
+    """Скільки різних джерел пишуть про ту саму подію. Записує в кожну новину coverage і склеює копії.
+
+    Рідкісні слова («імпічмент», «Багдад») важать більше за часті («США», «удар»).
+    Однаковий текст у кількох каналах (репост) рахується як одне джерело.
+    Повертає новини по одній на подію в тому ж порядку, решта копій лежить у copies.
+    """
+    def words(item):
+        return frozenset(stems(item["title"].lower().translate(SAME_LETTERS)))
+    unique = {o["link"]: o for o in everything}.values()
+    bags = [(o, words(o)) for o in unique]
+    often = Counter(w for _, bag in bags for w in bag)
+    weight = {w: math.log((len(bags) + 1) / (1 + n)) for w, n in often.items()}
+
+    def size(bag):
+        return sum(weight.get(w, 0) for w in bag)
+
+    def alike(one, two):
+        common = one & two
+        return 2 * size(common) / (size(one) + size(two) or 1) if len(common) >= 2 else 0
+
+    for it in items:
+        mine = words(it)
+        names, texts = {it["source"].removesuffix(" TG")}, {mine}
+        for o, bag in bags:
+            name = o["source"].removesuffix(" TG")
+            if name in names or bag in texts or abs((o["date"] - it["date"]).total_seconds()) > hours * 3600:
+                continue
+            if alike(mine, bag) >= 0.3:
+                names.add(name)
+                texts.add(bag)
+        it["coverage"] = len(names)
+    events = []
+    for it in items:  # склеюємо обережніше, ніж рахуємо: різні події не мають злитися
+        mine = words(it)
+        twin = next((e for e, bag in events if alike(mine, bag) >= 0.4), None)
+        if twin:
+            twin["copies"].append(it["link"])
+            twin["coverage"] = max(twin["coverage"], it["coverage"])
+        else:
+            it["copies"] = []
+            events.append((it, mine))
+    return [e for e, _ in events]
+
+
 def related(item, everything, hours=8):
     """Та сама подія в інших джерелах: для перевірки й додаткових деталей."""
     mine, out = stems(item["title"]), []

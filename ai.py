@@ -122,7 +122,9 @@ def triage(ai, channel, items):
 
 def pick(ai, channel, items, published):
     """Порядок публікації без повторів того, що вже вийшло в будь-якому з каналів."""
-    listing = "\n".join(f"{i}. [{it['score']}/10, {it['date']:%H:%M}, {it['source']}] {mark(it)}{it['title'][:200]}"
+    def wide(it):
+        return f", джерел: {it['coverage']}" if it.get("coverage") else ""
+    listing = "\n".join(f"{i}. [{it['score']}/10, {it['date']:%H:%M}, {it['source']}{wide(it)}] {mark(it)}{it['title'][:200]}"
                         for i, it in enumerate(items))
     data = ai.ask("select", f"Ти випусковий редактор Telegram-каналу. {DATA}",
         f"Канал: {channel['name']}\nТема: {channel['topic']}\n\n"
@@ -136,7 +138,11 @@ def pick(ai, channel, items, published):
         "picks: решта вартих номерів від найкращого. Якщо кілька кандидатів про одну подію, "
         "візьми один найповніший, інші додай до duplicates. Стеж за різноманіттям тем. "
         "Позначка [відео]: до новини є відео. За схожої важливості став таку вище, а з кількох "
-        "кандидатів про одну подію бери той, що з відео.",
+        "кандидатів про одну подію бери той, що з відео.\n"
+        + ("«джерел: N» це скільки різних джерел пишуть про подію. Велика подія, про яку пишуть усі, а в "
+           "каналі її ще не було, має стояти першою: вище за нові подробиці, заяви й уточнення кількості "
+           "постраждалих у подіях, які вже вийшли. Удар по іншому місту, країні чи посольству це нова "
+           "подія, а не повтор.\n" if channel.get("coverage") else ""),
         obj(picks=many(INT), duplicates=many(INT)))
     ok = [i for i in dict.fromkeys(data["picks"]) if 0 <= i < len(items)]
     dup = {i for i in data["duplicates"] if 0 <= i < len(items)} - set(ok)
