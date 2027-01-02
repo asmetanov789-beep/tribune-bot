@@ -3,238 +3,6 @@
  "channels": {
   "ukraine": {
    "scores": {
-    "https://t.me/operativnoZSU/229859": [
-     0,
-     1798755909.579399
-    ],
-    "https://interfax.com.ua/news/general/1260682.html": [
-     5,
-     1798755909.579399
-    ],
-    "https://t.me/novynylive/226267": [
-     6,
-     1798755909.579399
-    ],
-    "https://www.ukrinform.ua/rubric-ato/4200827-ukraina-domovlaetsa-zi-ssa-pro-100-novih-f16-zelenskij.html": [
-     7,
-     1798755909.579399
-    ],
-    "https://interfax.com.ua/news/general/1260680.html": [
-     6,
-     1798755909.579399
-    ],
-    "https://nv.ua/ukr/ukraine/events/privitannya-volodimira-zelenskogo-z-novim-rokom-2027-povniy-tekst-onlayn-novini-ukrajini-50672433.html": [
-     5,
-     1798755909.579399
-    ],
-    "https://www.ukrinform.ua/rubric-ato/4200618-sili-oboroni-za-rik-zneskodili-ponad-560-tisac-rosijskih-droniv.html": [
-     5,
-     1798755909.579399
-    ],
-    "https://t.me/novynylive/226266": [
-     0,
-     1798755909.579399
-    ],
-    "https://t.me/zaxidnet/46288": [
-     0,
-     1798755909.579399
-    ],
-    "https://tsn.ua/other/ne-riatuyte-zalyshky-sviatkovoho-stolu-iaka-pomylka-zi-zberihanniam-strav-zahrozuye-otruyenniam-3253983.html": [
-     0,
-     1798755909.579399
-    ],
-    "https://interfax.com.ua/news/general/1260677.html": [
-     6,
-     1798755909.579399
-    ],
-    "https://nv.ua/ukr/ukraine/events/ukrajinska-balistichna-raketa-2026-vrazhaye-cili-voroga-skoro-regulyarne-zastosuvannya-50672432.html": [
-     6,
-     1798755909.579399
-    ],
-    "https://t.me/novynylive/226265": [
-     6,
-     1798755909.579399
-    ],
-    "https://t.me/dsns_telegram/84475": [
-     0,
-     1798755909.579399
-    ],
-    "https://interfax.com.ua/news/general/1260684.html": [
-     0,
-     1798755909.579399
-    ],
-    "https://nv.ua/ukr/ukraine/events/obmini-polonenimi-zvilneno-3738-ukrajinciv-u-2026-roci-11-745-za-chas-viyni-50672430.html": [
-     7,
-     1798755909.579399
-    ],
-    "https://nv.ua/ukr/ukraine/events/gripen-i-f-16-dlya-ukrajini-zelenskiy-anonsuvav-postachannya-vinishchuvachiv-u-2027-50672431.html": [
-     7,
-     1798755909.579399
-    ],
-    "https://t.me/operativnoZSU/229858": [
-     0,
-     1798755909.579399
-    ],
-    "https://t.me/UA_National_Police/85665": [
-     0,
-     1798755909.579399
-    ],
-    "https://t.me/mvs_ukraine/71948": [
-     0,
-     1798755909.579399
-    ],
-    "https://t.me/operativnoZSU/229857": [
-     5,
-     1798755909.579399
-    ],
-    "https://t.me/uniannet/211320": [
-     0,
-     1798755909.579399
-    ],
-    "https://t.me/suspilnenews/82010": [
-     0,
-     1798755909.579399
-    ],
-    "https://t.me/verkhovnaradaukrainy/90135": [
-     0,
-     1798755909.579399
-    ],
-    "https://www.ukrinform.ua/rubric-polytics/4200825-zelenskij-privitav-ukrainciv-z-novim-rokom-treba-viriti-u-svoi-sili-i-buti-silnimi.html": [
-     0,
-     1798755909.579399
-    ],
-    "https://tsn.ua/ukrayina/novorichne-zvernennia-zelenskoho-shcho-skazav-prezydent-ukrayinskomu-narodovi-3257283.html": [
-     0,
-     1798755909.579399
-    ],
-    "https://tsn.ua/other/imenyny-1-sichnia-khto-sviatkuye-den-anhela-ta-naykrashchi-pryvitannia-3246259.html": [
-     0,
-     1798755909.579399
-    ],
-    "https://t.me/truexanewsua/151424": [
-     0,
-     1798755909.579399
-    ],
-    "https://interfax.com.ua/news/general/1260674.html": [
-     6,
-     1798755909.579399
-    ],
-    "https://t.me/dnipropetrovskaODA/34388": [
-     0,
-     1798755909.579399
-    ],
-    "https://t.me/novynylive/226264": [
-     0,
-     1798755909.579399
-    ],
-    "https://tsn.ua/other/imenyny-8-sichnia-khto-sviatkuye-den-anhela-ta-naykrashchi-pryvitannia-3251807.html": [
-     0,
-     1798755909.579399
-    ],
-    "https://tsn.ua/other/iake-tserkovne-sviato-v-ukrayini-8-sichnia-3251687.html": [
-     0,
-     1798755909.579399
-    ],
-    "https://tsn.ua/other/8-sichnia-iake-sviato-derzavne-tserkovne-miznarodne-3251647.html": [
-     0,
-     1798755909.579399
-    ],
-    "https://tsn.ua/other/pryvitannia-z-obrizanniam-hospodnim-2027-dushevni-pobazannia-kartynky-ta-lystivky-3244187.html": [
-     0,
-     1798755909.579399
-    ],
-    "https://tsn.ua/ukrayina/z-dnem-angela-vasilya-originalni-privitannya-z-imeninami-u-virshah-listivkah-i-kartinkah-1952332.html": [
-     0,
-     1798755909.579399
-    ],
-    "https://t.me/insiderUKR/141678": [
-     0,
-     1798755909.579399
-    ],
-    "https://t.me/insiderUKR/141677": [
-     0,
-     1798755909.579399
-    ],
-    "https://interfax.com.ua/news/general/1260672.html": [
-     7,
-     1798755909.579399
-    ],
-    "https://www.pravda.com.ua/news/2026/12/31/8070301/": [
-     7,
-     1798755909.579399
-    ],
-    "https://t.me/novynylive/226263": [
-     6,
-     1798755909.579399
-    ],
-    "https://t.me/truexanewsua/151421": [
-     5,
-     1798755909.579399
-    ],
-    "https://suspilne.media/1472385-ukraina-domovlaetsa-z-amerikancami-pro-100-novih-f-16-zelenskij/": [
-     7,
-     1798755909.579399
-    ],
-    "https://tsn.ua/other/iak-nazvaty-divchynku-2027-roku-chotyry-imeni-shcho-biut-rekordy-populiarnosti-u-sviti-3255447.html": [
-     0,
-     1798755909.579399
-    ],
-    "https://t.me/operativnoZSU/229856": [
-     6,
-     1798755909.579399
-    ],
-    "https://www.pravda.com.ua/news/2026/12/31/8070303/": [
-     5,
-     1798755909.579399
-    ],
-    "https://t.me/operativnoZSU/229855": [
-     5,
-     1798755909.579399
-    ],
-    "https://interfax.com.ua/news/general/1260675.html": [
-     7,
-     1798755909.579399
-    ],
-    "https://www.pravda.com.ua/news/2026/12/31/8070300/": [
-     0,
-     1798755909.579399
-    ],
-    "https://t.me/novynylive/226262": [
-     0,
-     1798755909.579399
-    ],
-    "https://t.me/operativnoZSU/229854": [
-     7,
-     1798755909.579399
-    ],
-    "https://suspilne.media/1472383-zelenskij-privitav-ukrainciv-iz-novim-2027-rokom/": [
-     0,
-     1798755909.579399
-    ],
-    "https://t.me/truexanewsua/151420": [
-     5,
-     1798755909.579399
-    ],
-    "https://www.pravda.com.ua/news/2026/12/31/8070304/": [
-     0,
-     1798755909.579399
-    ],
-    "https://www.ukrinform.ua/rubric-ato/4200813-budanov-nastupnogo-roku-ukrainskoi-balistiki-tocno-bude-bilse.html": [
-     5,
-     1798755909.579399
-    ],
-    "https://t.me/ukrpravda_news/88691": [
-     0,
-     1798755909.579399
-    ],
-    "https://www.rbc.ua/rus/news/si-tszinpin-novorichnomu-zvernenni-zaklikav-1798753182.html": [
-     6,
-     1798755909.579399
-    ],
-    "https://tsn.ua/zdorovya/zuby-skazut-diakuiu-ucheni-nazvaly-sik-korysnyy-proty-kariyesu-3253391.html": [
-     0,
-     1798755909.579399
-    ],
     "https://suspilne.media/1472386-ukraina-domovlaetsa-pro-novi-f-16-trivae-drugij-den-peremira-1773-den-vijni/": [
      7,
      1798758743.244338
@@ -9363,6 +9131,66 @@
     "https://www.eurointegration.com.ua/news/2027/01/2/7253185/": [
      6,
      1798899573.084013
+    ],
+    "https://t.me/zaxidnet/46303": [
+     0,
+     1798899873.299683
+    ],
+    "https://t.me/novynylive/226401": [
+     6,
+     1798899873.299683
+    ],
+    "https://www.ukrinform.ua/rubric-polytics/4201205-zelenskij-obgovoriv-iz-trampom-nove-pripinenna-vognu-ta-postacanna-perehopluvaciv-ppo.html": [
+     7,
+     1798899873.299683
+    ],
+    "https://www.radiosvoboda.org/a/news-zelenskiy-tramp-peregovori-ssha/33932216.html": [
+     6,
+     1798899873.299683
+    ],
+    "https://www.nytimes.com/2027/01/02/world/europe/turkey-investment-funds-tera-erdogan.html": [
+     5,
+     1798899873.299683
+    ],
+    "https://t.me/dsns_telegram/84566": [
+     8,
+     1798900173.599285
+    ],
+    "https://t.me/suspilnenews/82079": [
+     7,
+     1798900173.599285
+    ],
+    "https://t.me/operativnoZSU/229920": [
+     7,
+     1798900173.599285
+    ],
+    "https://styler.rbc.ua/rus/people/trenerka-zvazhenih-marina-borzhemska-pokazala-1798899958.html": [
+     0,
+     1798900173.599285
+    ],
+    "https://t.me/uniannet/211428": [
+     0,
+     1798900173.599285
+    ],
+    "https://nv.ua/ukr/opinion/amerikanci-strazhdayut-na-maniyu-velichi-olga-duhnich-pro-shans-na-dopomogu-ukrajini-50672160.html": [
+     0,
+     1798900173.599285
+    ],
+    "https://t.me/novynylive/226402": [
+     8,
+     1798900473.663058
+    ],
+    "https://t.me/mvs_ukraine/71988": [
+     9,
+     1798900473.663058
+    ],
+    "https://interfax.com.ua/news/general/1261100.html": [
+     8,
+     1798900473.663058
+    ],
+    "https://www.ukrinform.ua/rubric-regions/4201207-udar-po-zaporizzu-rosiani-zastosuvali-12-kabami-zrujnovanij-selter-dla-malomobilnih-ludej.html": [
+     8,
+     1798900473.663058
     ]
    },
    "media": [
@@ -9834,7 +9662,8 @@
      "https://t.me/operativnoZSU/229918",
      "https://t.me/TCH_channel/239904",
      "https://t.me/UA_National_Police/85743",
-     "https://t.me/OSINTLive/609537"
+     "https://t.me/OSINTLive/609537",
+     "https://t.me/wfwitness/128311"
     ],
     "msg": 349,
     "text": "❗️ <b>Іранська ракетна атака на Саудівську Аравію: щонайменше 12 загиблих</b>\n\nЩе <b>13 людей поранені</b>, повідомила служба цивільної оборони королівства. Ракети летіли в напрямку Ер-Ріяда, уламки пошкодили цивільні об'єкти, зокрема цехи на півдні столиці.\n\nЗа даними The Times of Israel, це <b>найбільше загиблих за один день</b> від іранських ударів з початку війни на Близькому Сході. Тим часом авіакомпанії почали скасовувати рейси через країни Перської затоки.\n\n<a href=\"https://t.me/ukraine_tribune\">Ukraine Tribune | Підписатись</a>"
